@@ -25,6 +25,10 @@ a timezone suffix. Legacy timezone-naive timestamps are interpreted as UTC,
 matching the stored API fixture dates; timezone-aware timestamps are converted
 to UTC. No fixture tables are rewritten by this normalization.
 
+Leading and trailing whitespace is removed from home and away team names in
+prepared datasets and sequence alignment. Existing prepared datasets are
+normalized during alignment; genuinely different team names still fail.
+
 All expected feature tables must exist and have consistent feature schemas
 across seasons. Missing tables, duplicate feature IDs and schema mismatches
 fail explicitly. A missing feature row remains NULL after the left join and

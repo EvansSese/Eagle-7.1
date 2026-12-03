@@ -2744,7 +2744,7 @@
         {
             "fixture": {
                 "id": 1557402,
-                "referee": "M. Salisbury",
+                "referee": "Michael Salisbury, England",
                 "timezone": "UTC",
                 "date": "2026-09-14T19:00:00+00:00",
                 "timestamp": 1789412400,
@@ -7014,7 +7014,7 @@
         {
             "fixture": {
                 "id": 1557474,
-                "referee": null,
+                "referee": "Thomas Bramall",
                 "timezone": "UTC",
                 "date": "2026-11-21T12:30:00+00:00",
                 "timestamp": 1795264200,
@@ -7028,9 +7028,9 @@
                     "city": "Manchester"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7059,17 +7059,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -7084,7 +7084,7 @@
         {
             "fixture": {
                 "id": 1557468,
-                "referee": null,
+                "referee": "Adam Herczeg",
                 "timezone": "UTC",
                 "date": "2026-11-21T15:00:00+00:00",
                 "timestamp": 1795273200,
@@ -7093,14 +7093,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 504,
                     "name": "Vitality Stadium",
                     "city": "Bournemouth"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7119,27 +7119,27 @@
                     "id": 35,
                     "name": "Bournemouth",
                     "logo": "https://media.api-sports.io/football/teams/35.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 65,
                     "name": "Nottingham Forest",
                     "logo": "https://media.api-sports.io/football/teams/65.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7154,7 +7154,7 @@
         {
             "fixture": {
                 "id": 1557476,
-                "referee": null,
+                "referee": "Robert Jones",
                 "timezone": "UTC",
                 "date": "2026-11-21T15:00:00+00:00",
                 "timestamp": 1795273200,
@@ -7168,9 +7168,9 @@
                     "city": "London"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7189,27 +7189,27 @@
                     "id": 47,
                     "name": "Tottenham",
                     "logo": "https://media.api-sports.io/football/teams/47.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 57,
                     "name": "Ipswich",
                     "logo": "https://media.api-sports.io/football/teams/57.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7224,7 +7224,7 @@
         {
             "fixture": {
                 "id": 1557470,
-                "referee": null,
+                "referee": "Michael Oliver",
                 "timezone": "UTC",
                 "date": "2026-11-21T15:00:00+00:00",
                 "timestamp": 1795273200,
@@ -7238,9 +7238,9 @@
                     "city": "London"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7259,27 +7259,27 @@
                     "id": 49,
                     "name": "Chelsea",
                     "logo": "https://media.api-sports.io/football/teams/49.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 63,
                     "name": "Leeds",
                     "logo": "https://media.api-sports.io/football/teams/63.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -7294,7 +7294,7 @@
         {
             "fixture": {
                 "id": 1557467,
-                "referee": null,
+                "referee": "Andrew Madley",
                 "timezone": "UTC",
                 "date": "2026-11-21T15:00:00+00:00",
                 "timestamp": 1795273200,
@@ -7308,9 +7308,9 @@
                     "city": "Birmingham"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7339,17 +7339,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7364,7 +7364,7 @@
         {
             "fixture": {
                 "id": 1557471,
-                "referee": null,
+                "referee": "Darren England",
                 "timezone": "UTC",
                 "date": "2026-11-21T15:00:00+00:00",
                 "timestamp": 1795273200,
@@ -7373,14 +7373,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 11896,
                     "name": "Coventry Building Society Arena",
                     "city": "Coventry"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7399,27 +7399,27 @@
                     "id": 1346,
                     "name": "Coventry",
                     "logo": "https://media.api-sports.io/football/teams/1346.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 52,
                     "name": "Crystal Palace",
                     "logo": "https://media.api-sports.io/football/teams/52.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -7434,7 +7434,7 @@
         {
             "fixture": {
                 "id": 1557475,
-                "referee": null,
+                "referee": "Chris Kavanagh",
                 "timezone": "UTC",
                 "date": "2026-11-21T17:30:00+00:00",
                 "timestamp": 1795282200,
@@ -7444,13 +7444,13 @@
                 },
                 "venue": {
                     "id": 562,
-                    "name": "St. James' Park",
-                    "city": "Newcastle"
+                    "name": "St James' Park",
+                    "city": "Newcastle upon Tyne"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7479,17 +7479,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -7504,7 +7504,7 @@
         {
             "fixture": {
                 "id": 1557472,
-                "referee": null,
+                "referee": "Peter Bankes",
                 "timezone": "UTC",
                 "date": "2026-11-22T14:00:00+00:00",
                 "timestamp": 1795356000,
@@ -7513,14 +7513,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 12051,
                     "name": "MKM Stadium",
                     "city": "Hull"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7539,27 +7539,27 @@
                     "id": 64,
                     "name": "Hull City",
                     "logo": "https://media.api-sports.io/football/teams/64.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 51,
                     "name": "Brighton",
                     "logo": "https://media.api-sports.io/football/teams/51.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7574,7 +7574,7 @@
         {
             "fixture": {
                 "id": 1557473,
-                "referee": null,
+                "referee": "Samuel Barrott",
                 "timezone": "UTC",
                 "date": "2026-11-22T16:30:00+00:00",
                 "timestamp": 1795365000,
@@ -7588,9 +7588,9 @@
                     "city": "Liverpool"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7609,27 +7609,27 @@
                     "id": 40,
                     "name": "Liverpool",
                     "logo": "https://media.api-sports.io/football/teams/40.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 33,
                     "name": "Manchester United",
                     "logo": "https://media.api-sports.io/football/teams/33.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7644,7 +7644,7 @@
         {
             "fixture": {
                 "id": 1557469,
-                "referee": null,
+                "referee": "Craig Pawson",
                 "timezone": "UTC",
                 "date": "2026-11-23T20:00:00+00:00",
                 "timestamp": 1795464000,
@@ -7653,14 +7653,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Brentford Community Stadium",
+                    "id": 10503,
+                    "name": "Gtech Community Stadium",
                     "city": "London"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7679,27 +7679,27 @@
                     "id": 55,
                     "name": "Brentford",
                     "logo": "https://media.api-sports.io/football/teams/55.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 45,
                     "name": "Everton",
                     "logo": "https://media.api-sports.io/football/teams/45.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7714,7 +7714,7 @@
         {
             "fixture": {
                 "id": 1557485,
-                "referee": null,
+                "referee": "Andrew Madley",
                 "timezone": "UTC",
                 "date": "2026-11-27T20:00:00+00:00",
                 "timestamp": 1795809600,
@@ -7723,14 +7723,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 566,
                     "name": "City Ground",
                     "city": "Nottingham"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7749,27 +7749,27 @@
                     "id": 65,
                     "name": "Nottingham Forest",
                     "logo": "https://media.api-sports.io/football/teams/65.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 49,
                     "name": "Chelsea",
                     "logo": "https://media.api-sports.io/football/teams/49.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -7784,7 +7784,7 @@
         {
             "fixture": {
                 "id": 1557484,
-                "referee": null,
+                "referee": "Robert Jones",
                 "timezone": "UTC",
                 "date": "2026-11-28T15:00:00+00:00",
                 "timestamp": 1795878000,
@@ -7798,9 +7798,9 @@
                     "city": "Manchester"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7819,27 +7819,27 @@
                     "id": 33,
                     "name": "Manchester United",
                     "logo": "https://media.api-sports.io/football/teams/33.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 55,
                     "name": "Brentford",
                     "logo": "https://media.api-sports.io/football/teams/55.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -7854,7 +7854,7 @@
         {
             "fixture": {
                 "id": 1557483,
-                "referee": null,
+                "referee": "Paul Tierney",
                 "timezone": "UTC",
                 "date": "2026-11-28T15:00:00+00:00",
                 "timestamp": 1795878000,
@@ -7863,14 +7863,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 546,
                     "name": "Elland Road",
                     "city": "Leeds"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7889,27 +7889,27 @@
                     "id": 63,
                     "name": "Leeds",
                     "logo": "https://media.api-sports.io/football/teams/63.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 1346,
                     "name": "Coventry",
                     "logo": "https://media.api-sports.io/football/teams/1346.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7924,7 +7924,7 @@
         {
             "fixture": {
                 "id": 1557482,
-                "referee": null,
+                "referee": "Michael Salisbury",
                 "timezone": "UTC",
                 "date": "2026-11-28T17:30:00+00:00",
                 "timestamp": 1795887000,
@@ -7933,14 +7933,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Portman Road",
+                    "id": 545,
+                    "name": "Portman Road Stadium",
                     "city": "Ipswich"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -7969,17 +7969,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -7994,7 +7994,7 @@
         {
             "fixture": {
                 "id": 1557480,
-                "referee": null,
+                "referee": "Michael Oliver",
                 "timezone": "UTC",
                 "date": "2026-11-29T12:00:00+00:00",
                 "timestamp": 1795953600,
@@ -8003,14 +8003,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 22033,
                     "name": "Hill Dickinson Stadium",
                     "city": "Liverpool"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -8039,17 +8039,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -8064,7 +8064,7 @@
         {
             "fixture": {
                 "id": 1557481,
-                "referee": null,
+                "referee": "Stuart Attwell",
                 "timezone": "UTC",
                 "date": "2026-11-29T14:05:00+00:00",
                 "timestamp": 1795961100,
@@ -8078,9 +8078,9 @@
                     "city": "London"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -8099,27 +8099,27 @@
                     "id": 36,
                     "name": "Fulham",
                     "logo": "https://media.api-sports.io/football/teams/36.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 35,
                     "name": "Bournemouth",
                     "logo": "https://media.api-sports.io/football/teams/35.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -8134,7 +8134,7 @@
         {
             "fixture": {
                 "id": 1557478,
-                "referee": null,
+                "referee": "Simon Hooper",
                 "timezone": "UTC",
                 "date": "2026-11-29T14:05:00+00:00",
                 "timestamp": 1795961100,
@@ -8143,14 +8143,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Amex Stadium",
-                    "city": "Brighton"
+                    "id": 508,
+                    "name": "American Express Stadium",
+                    "city": "Falmer"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -8169,27 +8169,27 @@
                     "id": 51,
                     "name": "Brighton",
                     "logo": "https://media.api-sports.io/football/teams/51.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 34,
                     "name": "Newcastle",
                     "logo": "https://media.api-sports.io/football/teams/34.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -8204,7 +8204,7 @@
         {
             "fixture": {
                 "id": 1557479,
-                "referee": null,
+                "referee": "Jarred Gillett",
                 "timezone": "UTC",
                 "date": "2026-11-29T14:05:00+00:00",
                 "timestamp": 1795961100,
@@ -8218,9 +8218,9 @@
                     "city": "London"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -8239,27 +8239,27 @@
                     "id": 52,
                     "name": "Crystal Palace",
                     "logo": "https://media.api-sports.io/football/teams/52.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 64,
                     "name": "Hull City",
                     "logo": "https://media.api-sports.io/football/teams/64.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -8274,7 +8274,7 @@
         {
             "fixture": {
                 "id": 1557486,
-                "referee": null,
+                "referee": "Peter Bankes",
                 "timezone": "UTC",
                 "date": "2026-11-29T14:05:00+00:00",
                 "timestamp": 1795961100,
@@ -8288,9 +8288,9 @@
                     "city": "Sunderland"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -8309,27 +8309,27 @@
                     "id": 746,
                     "name": "Sunderland",
                     "logo": "https://media.api-sports.io/football/teams/746.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 47,
                     "name": "Tottenham",
                     "logo": "https://media.api-sports.io/football/teams/47.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -8344,7 +8344,7 @@
         {
             "fixture": {
                 "id": 1557477,
-                "referee": null,
+                "referee": "John Brooks",
                 "timezone": "UTC",
                 "date": "2026-11-29T16:30:00+00:00",
                 "timestamp": 1795969800,
@@ -8358,9 +8358,9 @@
                     "city": "London"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -8389,17 +8389,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -8414,7 +8414,7 @@
         {
             "fixture": {
                 "id": 1557491,
-                "referee": null,
+                "referee": "Andrew Kitchen",
                 "timezone": "UTC",
                 "date": "2026-12-01T20:00:00+00:00",
                 "timestamp": 1796155200,
@@ -8423,7 +8423,7 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 11896,
                     "name": "Coventry Building Society Arena",
                     "city": "Coventry"
                 },
@@ -8703,7 +8703,7 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 12051,
                     "name": "MKM Stadium",
                     "city": "Hull"
                 },
@@ -8774,8 +8774,8 @@
                 },
                 "venue": {
                     "id": 562,
-                    "name": "St. James' Park",
-                    "city": "Newcastle"
+                    "name": "St James' Park",
+                    "city": "Newcastle upon Tyne"
                 },
                 "status": {
                     "long": "Not Started",
@@ -8843,7 +8843,7 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 504,
                     "name": "Vitality Stadium",
                     "city": "Bournemouth"
                 },
@@ -8913,8 +8913,8 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Brentford Community Stadium",
+                    "id": 10503,
+                    "name": "Gtech Community Stadium",
                     "city": "London"
                 },
                 "status": {

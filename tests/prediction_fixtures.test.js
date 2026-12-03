@@ -13,7 +13,34 @@ class Element {
   append(...children) { this.children.push(...children); }
   replaceChildren(...children) { this.children = children; }
   setAttribute(name, value) { this.attributes[name] = value; }
+  querySelector() { return null; }
+  querySelectorAll() { return []; }
 }
+
+test("evaluates saved market results in round badges and fixture indicators", () => {
+  const market = (prediction, probabilities) => ({
+    target: "result", prediction, probabilities,
+  });
+  const fixture = (id, status, home, away, markets) => ({
+    fixture_id: id, status, home_goals: home, away_goals: away, round: "Round 1",
+    home_team: "Home", away_team: "Away", prediction: null, market_predictions: markets,
+  });
+  const fixtures = [
+    fixture(1, "FT", 2, 1, [market("H", { H: 0.6, D: 0.3, A: 0.1, "1X": 0.9, X2: 0.4, "12": 0.7 })]),
+    fixture(2, "FT", 0, 1, [market("H", { H: 0.5, D: 0.2, A: 0.3, "1X": 0.7, X2: 0.5, "12": 0.8 })]),
+    fixture(3, "FT", 0, 0, [market("D", { H: 0.2, D: 0.6, A: 0.2 })]),
+    fixture(4, "FT", 1, 0, []),
+    fixture(5, "NS", null, null, [market("H", { "1X": 0.9, X2: 0.4, "12": 0.7 })]),
+  ];
+  const all = render("all", fixtures);
+  assert.equal(all.list.children[0].children[0].children[2].textContent, "3W-(2/3)");
+  assert.equal(all.list.children[0].children[0].children[3].textContent, "DC-(2/2)");
+  const indicators = all.list.children[0].children[1].children[0].children[3].children[0];
+  assert.deepEqual(indicators.children.map((item) => item.textContent), ["3W", "DC"]);
+  const upcoming = render("upcoming", fixtures);
+  assert.equal(upcoming.list.children[0].children[0].children[2].textContent, "3W-(2/3)");
+  assert.equal(upcoming.list.children[0].children[0].children[3].textContent, "DC-(2/2)");
+});
 
 const shared = fs.readFileSync("app/static/shared.js", "utf8");
 const source = fs.readFileSync("app/static/predictions.js", "utf8");
@@ -41,6 +68,7 @@ function render(filter, fixtures) {
     formatFixtureDate: (date) => date,
     formatFixtureTime: (date) => date,
     formatConfidence: (value) => String(value),
+    marketLabel: (value) => value,
   };
   vm.createContext(context);
   vm.runInContext(script, context);

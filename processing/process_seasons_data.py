@@ -1,3 +1,4 @@
+import hashlib
 import duckdb
 import pandas as pd
 import time
@@ -33,6 +34,59 @@ except ImportError:
 FEATURE_PROCESSING_DELAY_SECONDS = 0
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
+# Bump when the structure or computation of any processed feature changes so
+# every league is fully reprocessed once.
+PROCESSING_VERSION = 1
+FINGERPRINT_COLUMNS = (
+    "fixture_id", "date", "round", "home_team", "away_team",
+    "home_goals", "away_goals", "status",
+)
+SEASON_TABLE_SUFFIXES = (
+    "goals", "points", "xg", "rho", "odds", "outcome-probability", "power-ratings", "h2h",
+    *(f"{metric}-l{window}" for metric in ("goals", "points", "xg", "odds") for window in (3, 5, 10)),
+)
+H2H_STATE_KEY = "h2h"
+
+
+def _season_fingerprints(fixtures: pd.DataFrame) -> dict[str, str]:
+    """Hash the fixture inputs that drive features, per season."""
+    columns = [column for column in FINGERPRINT_COLUMNS if column in fixtures.columns]
+    seasons = pd.to_numeric(fixtures["season"], errors="coerce")
+    result = {}
+    for season in sorted(seasons.dropna().unique()):
+        rows = fixtures.loc[seasons == season, columns].sort_values("fixture_id")
+        payload = rows.astype(str).to_csv(index=False).encode("utf-8")
+        result[str(int(season))] = hashlib.sha256(payload).hexdigest()
+    return result
+
+
+def _state_table(league_id: int) -> str:
+    return f"{int(league_id)}-processing-state"
+
+
+def _read_processing_state(connection, league_id: int) -> dict[str, tuple[str, int]]:
+    table = _state_table(league_id)
+    exists = connection.execute(
+        "SELECT COUNT(*) FROM information_schema.tables WHERE table_name = ?", [table]
+    ).fetchone()[0]
+    if not exists:
+        return {}
+    rows = connection.execute(f'SELECT season, fingerprint, version FROM "{table}"').fetchall()
+    return {str(season): (fingerprint, version) for season, fingerprint, version in rows}
+
+
+def _write_processing_state(connection, league_id: int, season_key: str, fingerprint: str) -> None:
+    table = _state_table(league_id)
+    connection.execute(
+        f'CREATE TABLE IF NOT EXISTS "{table}" '
+        "(season VARCHAR, fingerprint VARCHAR, version INTEGER, processed_at TIMESTAMP)"
+    )
+    connection.execute(f'DELETE FROM "{table}" WHERE season = ?', [season_key])
+    connection.execute(
+        f'INSERT INTO "{table}" VALUES (?, ?, ?, current_timestamp)',
+        [season_key, fingerprint, PROCESSING_VERSION],
+    )
+
 
 def process_seasons_data(
     league_id: int,
@@ -41,7 +95,16 @@ def process_seasons_data(
     country_db_path: str | Path | None = None,
     delay_seconds: float = FEATURE_PROCESSING_DELAY_SECONDS,
     progress_callback: Callable[[int, int, str], None] | None = None,
-) -> None:
+    reprocess_all: bool = False,
+) -> dict:
+    """Process only seasons whose fixtures changed since they were last processed.
+
+    A season is skipped when its stored fixture fingerprint and processing
+    version match and all of its feature tables exist. Features of a season
+    depend on earlier seasons, so once one season is reprocessed every later
+    season is too. Pass ``reprocess_all=True`` after changing how features are
+    computed.
+    """
     with connect_existing_database(leagues_db_path) as league_con:
         league_details = league_con.execute(
             "SELECT country_name, league_name, seasons FROM leagues WHERE league_id = ?",
@@ -52,30 +115,11 @@ def process_seasons_data(
     country_name, league_name, available_seasons = league_details
     print(f"Processing seasons data for {country_name} - {league_name} for seasons {available_seasons}")
 
-    seasons = seasons_to_process if seasons_to_process else available_seasons
-    total_steps = len(seasons) * 11 + 1
-    completed_steps = 0
-
-    def report_progress(message: str) -> None:
-        nonlocal completed_steps
-        completed_steps += 1
-        if progress_callback is not None:
-            progress_callback(
-                completed_steps,
-                total_steps,
-                f"{message} ({completed_steps}/{total_steps}).",
-            )
+    seasons = sorted(seasons_to_process if seasons_to_process else available_seasons, key=int)
 
     def pause() -> None:
         if delay_seconds != 0:
             time.sleep(delay_seconds)
-
-    if progress_callback is not None:
-        progress_callback(
-            0,
-            total_steps,
-            f"Starting feature processing for {len(seasons)} seasons…",
-        )
 
     database_path = Path(country_db_path) if country_db_path else (
         PROJECT_ROOT / "storage" / "database" / "leagues" / f"{country_name}.ddb"
@@ -89,7 +133,55 @@ def process_seasons_data(
         if all_fixtures.empty:
             raise ValueError(f"No fixtures found for league {league_id}")
 
+        fingerprints = _season_fingerprints(all_fixtures)
+        state = _read_processing_state(connection, league_id)
+        existing_tables = {row[0] for row in connection.execute(
+            "SELECT table_name FROM information_schema.tables"
+        ).fetchall()}
+        to_process, skipped = [], []
+        cascade = reprocess_all
         for season in seasons:
+            key = str(int(season))
+            current = fingerprints.get(key)
+            complete = all(
+                f"{league_id}-{key}-{suffix}" in existing_tables for suffix in SEASON_TABLE_SUFFIXES
+            )
+            if not cascade and current is not None and complete \
+                    and state.get(key) == (current, PROCESSING_VERSION):
+                skipped.append(season)
+            else:
+                cascade = True
+                to_process.append(season)
+        combined_fingerprint = hashlib.sha256(
+            "|".join(f"{key}:{value}" for key, value in sorted(fingerprints.items())).encode()
+        ).hexdigest()
+        h2h_current = (
+            not reprocess_all and not to_process
+            and f"{league_id}-h2h" in existing_tables
+            and state.get(H2H_STATE_KEY) == (combined_fingerprint, PROCESSING_VERSION)
+        )
+
+        total_steps = len(to_process) * 11 + 1
+        completed_steps = 0
+
+        def report_progress(message: str) -> None:
+            nonlocal completed_steps
+            completed_steps += 1
+            if progress_callback is not None:
+                progress_callback(
+                    completed_steps,
+                    total_steps,
+                    f"{message} ({completed_steps}/{total_steps}).",
+                )
+
+        if progress_callback is not None:
+            progress_callback(
+                0,
+                total_steps,
+                f"Processing {len(to_process)} seasons; {len(skipped)} unchanged seasons skipped…",
+            )
+
+        for season in to_process:
             print(f"Processing season: {season} - {league_name} - {country_name}")
             history = all_fixtures[
                 (all_fixtures["league_id"].astype(str) == str(league_id))
@@ -170,17 +262,26 @@ def process_seasons_data(
             process_recent_fair_odds_data(league_id=league_id, season=season, country_name=country_name, database_path=database_path, connection=connection)
             report_progress(f"Processed recent fair odds for season {season}")
             pause()
+            _write_processing_state(connection, league_id, str(int(season)), fingerprints.get(str(int(season)), ""))
 
-        # Process head-to-head data
-        process_head_to_head_data(
-            league_id=league_id,
-            country_name=country_name,
-            seasons_to_process=seasons,
-            database_path=database_path,
-            connection=connection,
-            combined=all_fixtures,
-        )
-        report_progress("Processed head-to-head data")
+        if h2h_current:
+            report_progress("Head-to-head data is up to date")
+        else:
+            process_head_to_head_data(
+                league_id=league_id,
+                country_name=country_name,
+                seasons_to_process=seasons,
+                database_path=database_path,
+                connection=connection,
+                combined=all_fixtures,
+            )
+            _write_processing_state(connection, league_id, H2H_STATE_KEY, combined_fingerprint)
+            report_progress("Processed head-to-head data")
+    return {
+        "processed_seasons": to_process,
+        "skipped_seasons": skipped,
+        "head_to_head_processed": not h2h_current,
+    }
 
 
 def process_goals_data(league_id: int, country_name: str, season: int, database_path=None, connection=None) -> None:

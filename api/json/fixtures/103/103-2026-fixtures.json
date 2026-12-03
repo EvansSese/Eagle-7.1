@@ -10659,18 +10659,18 @@
                 "date": "2026-09-12T14:00:00+00:00",
                 "timestamp": 1789221600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789221600,
+                    "second": 1789225200
                 },
                 "venue": {
                     "id": null,
-                    "name": null,
-                    "city": null
+                    "name": "Åråsen",
+                    "city": "Lillestrøm"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10689,27 +10689,27 @@
                     "id": 321,
                     "name": "Lillestrom",
                     "logo": "https://media.api-sports.io/football/teams/321.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 326,
                     "name": "Valerenga",
                     "logo": "https://media.api-sports.io/football/teams/326.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -10729,8 +10729,8 @@
                 "date": "2026-09-12T16:00:00+00:00",
                 "timestamp": 1789228800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789228800,
+                    "second": 1789232400
                 },
                 "venue": {
                     "id": 1190,
@@ -10738,9 +10738,9 @@
                     "city": "Trondheim"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10759,27 +10759,27 @@
                     "id": 331,
                     "name": "Rosenborg",
                     "logo": "https://media.api-sports.io/football/teams/331.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 325,
                     "name": "Tromso",
                     "logo": "https://media.api-sports.io/football/teams/325.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 5,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 5,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -10799,8 +10799,8 @@
                 "date": "2026-09-13T12:30:00+00:00",
                 "timestamp": 1789302600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789302600,
+                    "second": 1789306200
                 },
                 "venue": {
                     "id": 21732,
@@ -10808,9 +10808,9 @@
                     "city": "Stavanger"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10829,27 +10829,27 @@
                     "id": 759,
                     "name": "Viking",
                     "logo": "https://media.api-sports.io/football/teams/759.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 320,
                     "name": "Kristiansund BK",
                     "logo": "https://media.api-sports.io/football/teams/320.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 8,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 5,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 8,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -10869,18 +10869,18 @@
                 "date": "2026-09-13T15:00:00+00:00",
                 "timestamp": 1789311600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789311600,
+                    "second": 1789315200
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
+                    "id": 1197,
+                    "name": "Sparebanken Sør Arena",
                     "city": "Kristiansand"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10899,27 +10899,27 @@
                     "id": 334,
                     "name": "Start",
                     "logo": "https://media.api-sports.io/football/teams/334.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 319,
                     "name": "Brann",
                     "logo": "https://media.api-sports.io/football/teams/319.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -10939,8 +10939,8 @@
                 "date": "2026-09-13T15:00:00+00:00",
                 "timestamp": 1789311600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789311600,
+                    "second": 1789315200
                 },
                 "venue": {
                     "id": 1179,
@@ -10948,9 +10948,9 @@
                     "city": "Oslo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10969,27 +10969,27 @@
                     "id": 2143,
                     "name": "KFUM Oslo",
                     "logo": "https://media.api-sports.io/football/teams/2143.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 757,
                     "name": "Aalesund",
                     "logo": "https://media.api-sports.io/football/teams/757.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -11009,8 +11009,8 @@
                 "date": "2026-09-13T15:00:00+00:00",
                 "timestamp": 1789311600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789311600,
+                    "second": 1789315200
                 },
                 "venue": {
                     "id": 1177,
@@ -11018,9 +11018,9 @@
                     "city": "Hamar"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11039,27 +11039,27 @@
                     "id": 2159,
                     "name": "Ham-Kam",
                     "logo": "https://media.api-sports.io/football/teams/2159.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 329,
                     "name": "Molde",
                     "logo": "https://media.api-sports.io/football/teams/329.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 5
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 5
                 },
                 "extratime": {
                     "home": null,
@@ -11079,8 +11079,8 @@
                 "date": "2026-09-13T17:15:00+00:00",
                 "timestamp": 1789319700,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789319700,
+                    "second": 1789323300
                 },
                 "venue": {
                     "id": null,
@@ -11088,9 +11088,9 @@
                     "city": "Fredrikstad"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11119,17 +11119,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -11149,18 +11149,18 @@
                 "date": "2026-09-14T17:00:00+00:00",
                 "timestamp": 1789405200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789405200,
+                    "second": 1789408800
                 },
                 "venue": {
-                    "id": null,
+                    "id": 1175,
                     "name": "Aspmyra Stadion",
-                    "city": null
+                    "city": "Bodø"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11179,27 +11179,27 @@
                     "id": 327,
                     "name": "Bodo/Glimt",
                     "logo": "https://media.api-sports.io/football/teams/327.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 332,
                     "name": "Sandefjord",
                     "logo": "https://media.api-sports.io/football/teams/332.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -11214,13 +11214,13 @@
         {
             "fixture": {
                 "id": 1494768,
-                "referee": null,
+                "referee": "J. Haugen",
                 "timezone": "UTC",
                 "date": "2026-09-18T17:00:00+00:00",
                 "timestamp": 1789750800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789750800,
+                    "second": 1789754400
                 },
                 "venue": {
                     "id": 1193,
@@ -11228,9 +11228,9 @@
                     "city": "Sarpsborg"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11249,27 +11249,27 @@
                     "id": 333,
                     "name": "Sarpsborg 08 FF",
                     "logo": "https://media.api-sports.io/football/teams/333.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 2143,
                     "name": "KFUM Oslo",
                     "logo": "https://media.api-sports.io/football/teams/2143.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -11284,23 +11284,23 @@
         {
             "fixture": {
                 "id": 1494765,
-                "referee": null,
+                "referee": "M. Lien",
                 "timezone": "UTC",
                 "date": "2026-09-19T14:00:00+00:00",
                 "timestamp": 1789826400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789826400,
+                    "second": 1789830000
                 },
                 "venue": {
-                    "id": null,
+                    "id": 19680,
                     "name": "Kristiansund Stadion",
                     "city": "Kristiansund"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11319,27 +11319,27 @@
                     "id": 320,
                     "name": "Kristiansund BK",
                     "logo": "https://media.api-sports.io/football/teams/320.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 331,
                     "name": "Rosenborg",
                     "logo": "https://media.api-sports.io/football/teams/331.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -11354,13 +11354,13 @@
         {
             "fixture": {
                 "id": 1494766,
-                "referee": null,
+                "referee": "R. Saggi",
                 "timezone": "UTC",
                 "date": "2026-09-19T16:00:00+00:00",
                 "timestamp": 1789833600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789833600,
+                    "second": 1789837200
                 },
                 "venue": {
                     "id": 1184,
@@ -11368,9 +11368,9 @@
                     "city": "Molde"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11389,27 +11389,27 @@
                     "id": 329,
                     "name": "Molde",
                     "logo": "https://media.api-sports.io/football/teams/329.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 757,
                     "name": "Aalesund",
                     "logo": "https://media.api-sports.io/football/teams/757.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -11424,13 +11424,13 @@
         {
             "fixture": {
                 "id": 1494770,
-                "referee": null,
+                "referee": "S. Kringstad",
                 "timezone": "UTC",
                 "date": "2026-09-20T12:30:00+00:00",
                 "timestamp": 1789907400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789907400,
+                    "second": 1789911000
                 },
                 "venue": {
                     "id": 1203,
@@ -11438,9 +11438,9 @@
                     "city": "Oslo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11469,17 +11469,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -11494,23 +11494,23 @@
         {
             "fixture": {
                 "id": 1494769,
-                "referee": null,
+                "referee": "M. Stofringshaug",
                 "timezone": "UTC",
                 "date": "2026-09-20T15:00:00+00:00",
                 "timestamp": 1789916400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789916400,
+                    "second": 1789920000
                 },
                 "venue": {
-                    "id": null,
+                    "id": 19681,
                     "name": "Romssa Arena",
-                    "city": null
+                    "city": "Tromso"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11529,27 +11529,27 @@
                     "id": 325,
                     "name": "Tromso",
                     "logo": "https://media.api-sports.io/football/teams/325.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 2159,
                     "name": "Ham-Kam",
                     "logo": "https://media.api-sports.io/football/teams/2159.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -11564,13 +11564,13 @@
         {
             "fixture": {
                 "id": 1494767,
-                "referee": null,
+                "referee": "E. Eskas",
                 "timezone": "UTC",
                 "date": "2026-09-20T15:00:00+00:00",
                 "timestamp": 1789916400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789916400,
+                    "second": 1789920000
                 },
                 "venue": {
                     "id": 20418,
@@ -11578,9 +11578,9 @@
                     "city": "Sandefjord"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11599,27 +11599,27 @@
                     "id": 332,
                     "name": "Sandefjord",
                     "logo": "https://media.api-sports.io/football/teams/332.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 334,
                     "name": "Start",
                     "logo": "https://media.api-sports.io/football/teams/334.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -11634,13 +11634,13 @@
         {
             "fixture": {
                 "id": 1494771,
-                "referee": null,
+                "referee": "S. Sletner",
                 "timezone": "UTC",
                 "date": "2026-09-20T15:00:00+00:00",
                 "timestamp": 1789916400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789916400,
+                    "second": 1789920000
                 },
                 "venue": {
                     "id": 21732,
@@ -11648,9 +11648,9 @@
                     "city": "Stavanger"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11669,27 +11669,27 @@
                     "id": 759,
                     "name": "Viking",
                     "logo": "https://media.api-sports.io/football/teams/759.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 321,
                     "name": "Lillestrom",
                     "logo": "https://media.api-sports.io/football/teams/321.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -11704,13 +11704,13 @@
         {
             "fixture": {
                 "id": 1494764,
-                "referee": null,
+                "referee": "M. Grotta",
                 "timezone": "UTC",
                 "date": "2026-09-20T17:15:00+00:00",
                 "timestamp": 1789924500,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1789924500,
+                    "second": 1789928100
                 },
                 "venue": {
                     "id": 1176,
@@ -11718,9 +11718,9 @@
                     "city": "Bergen"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11739,27 +11739,27 @@
                     "id": 319,
                     "name": "Brann",
                     "logo": "https://media.api-sports.io/football/teams/319.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 327,
                     "name": "Bodo/Glimt",
                     "logo": "https://media.api-sports.io/football/teams/327.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -11774,13 +11774,13 @@
         {
             "fixture": {
                 "id": 1494774,
-                "referee": null,
+                "referee": "T. Hansen",
                 "timezone": "UTC",
                 "date": "2026-10-09T17:00:00+00:00",
                 "timestamp": 1791565200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791565200,
+                    "second": 1791568800
                 },
                 "venue": {
                     "id": 1176,
@@ -11788,9 +11788,9 @@
                     "city": "Bergen"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11809,27 +11809,27 @@
                     "id": 319,
                     "name": "Brann",
                     "logo": "https://media.api-sports.io/football/teams/319.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 759,
                     "name": "Viking",
                     "logo": "https://media.api-sports.io/football/teams/759.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -11844,23 +11844,23 @@
         {
             "fixture": {
                 "id": 1494773,
-                "referee": null,
+                "referee": "M. S. Kringstad",
                 "timezone": "UTC",
                 "date": "2026-10-10T14:00:00+00:00",
                 "timestamp": 1791640800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791640800,
+                    "second": 1791644400
                 },
                 "venue": {
-                    "id": null,
+                    "id": 1175,
                     "name": "Aspmyra Stadion",
-                    "city": null
+                    "city": "Hakata"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11879,27 +11879,27 @@
                     "id": 327,
                     "name": "Bodo/Glimt",
                     "logo": "https://media.api-sports.io/football/teams/327.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 320,
                     "name": "Kristiansund BK",
                     "logo": "https://media.api-sports.io/football/teams/320.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -11914,13 +11914,13 @@
         {
             "fixture": {
                 "id": 1494778,
-                "referee": null,
+                "referee": "C. Moen",
                 "timezone": "UTC",
                 "date": "2026-10-10T16:00:00+00:00",
                 "timestamp": 1791648000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791648000,
+                    "second": 1791651600
                 },
                 "venue": {
                     "id": 1190,
@@ -11928,9 +11928,9 @@
                     "city": "Trondheim"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11959,17 +11959,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -11984,23 +11984,23 @@
         {
             "fixture": {
                 "id": 1494775,
-                "referee": null,
+                "referee": "O. Nilsen",
                 "timezone": "UTC",
                 "date": "2026-10-11T12:30:00+00:00",
                 "timestamp": 1791721800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791721800,
+                    "second": 1791725400
                 },
                 "venue": {
-                    "id": null,
+                    "id": 2792,
                     "name": "Fredrikstad Stadion",
                     "city": "Fredrikstad"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12029,17 +12029,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -12054,23 +12054,23 @@
         {
             "fixture": {
                 "id": 1494779,
-                "referee": null,
+                "referee": "U. Aslam",
                 "timezone": "UTC",
                 "date": "2026-10-11T15:00:00+00:00",
                 "timestamp": 1791730800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791730800,
+                    "second": 1791734400
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
+                    "id": 1197,
+                    "name": "Sør Arena",
                     "city": "Kristiansand"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12089,27 +12089,27 @@
                     "id": 334,
                     "name": "Start",
                     "logo": "https://media.api-sports.io/football/teams/334.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 2159,
                     "name": "Ham-Kam",
                     "logo": "https://media.api-sports.io/football/teams/2159.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -12124,23 +12124,23 @@
         {
             "fixture": {
                 "id": 1494772,
-                "referee": null,
+                "referee": "S. T. Sinnes",
                 "timezone": "UTC",
                 "date": "2026-10-11T15:00:00+00:00",
                 "timestamp": 1791730800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791730800,
+                    "second": 1791734400
                 },
                 "venue": {
-                    "id": null,
+                    "id": 1174,
                     "name": "Color Line Stadion",
-                    "city": null
+                    "city": "Ålesund"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12159,27 +12159,27 @@
                     "id": 757,
                     "name": "Aalesund",
                     "logo": "https://media.api-sports.io/football/teams/757.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 333,
                     "name": "Sarpsborg 08 FF",
                     "logo": "https://media.api-sports.io/football/teams/333.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -12194,23 +12194,23 @@
         {
             "fixture": {
                 "id": 1494777,
-                "referee": null,
+                "referee": "E. Eskas",
                 "timezone": "UTC",
                 "date": "2026-10-11T17:15:00+00:00",
                 "timestamp": 1791738900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791738900,
+                    "second": 1791742500
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
-                    "city": null
+                    "id": 1182,
+                    "name": "Åråsen Stadion",
+                    "city": "Lillestrom"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12239,17 +12239,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -12264,13 +12264,13 @@
         {
             "fixture": {
                 "id": 1494776,
-                "referee": null,
+                "referee": "M. Lien",
                 "timezone": "UTC",
                 "date": "2026-10-12T17:00:00+00:00",
                 "timestamp": 1791824400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791824400,
+                    "second": 1791828000
                 },
                 "venue": {
                     "id": 1179,
@@ -12278,9 +12278,9 @@
                     "city": "Oslo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12299,27 +12299,27 @@
                     "id": 2143,
                     "name": "KFUM Oslo",
                     "logo": "https://media.api-sports.io/football/teams/2143.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 326,
                     "name": "Valerenga",
                     "logo": "https://media.api-sports.io/football/teams/326.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -12334,13 +12334,13 @@
         {
             "fixture": {
                 "id": 1494780,
-                "referee": null,
+                "referee": "J. Haugen",
                 "timezone": "UTC",
                 "date": "2026-10-17T12:00:00+00:00",
                 "timestamp": 1792238400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792238400,
+                    "second": 1792242000
                 },
                 "venue": {
                     "id": 1177,
@@ -12348,9 +12348,9 @@
                     "city": "Hamar"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12369,27 +12369,27 @@
                     "id": 2159,
                     "name": "Ham-Kam",
                     "logo": "https://media.api-sports.io/football/teams/2159.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 327,
                     "name": "Bodo/Glimt",
                     "logo": "https://media.api-sports.io/football/teams/327.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -12404,23 +12404,23 @@
         {
             "fixture": {
                 "id": 1494781,
-                "referee": null,
+                "referee": "M. Kellerhals",
                 "timezone": "UTC",
                 "date": "2026-10-17T14:00:00+00:00",
                 "timestamp": 1792245600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792245600,
+                    "second": 1792249200
                 },
                 "venue": {
-                    "id": null,
+                    "id": 19680,
                     "name": "Kristiansund Stadion",
                     "city": "Kristiansund"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12439,27 +12439,27 @@
                     "id": 320,
                     "name": "Kristiansund BK",
                     "logo": "https://media.api-sports.io/football/teams/320.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 757,
                     "name": "Aalesund",
                     "logo": "https://media.api-sports.io/football/teams/757.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -12474,13 +12474,13 @@
         {
             "fixture": {
                 "id": 1494787,
-                "referee": null,
+                "referee": "M. Grotta",
                 "timezone": "UTC",
                 "date": "2026-10-17T16:00:00+00:00",
                 "timestamp": 1792252800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792252800,
+                    "second": 1792256400
                 },
                 "venue": {
                     "id": 21732,
@@ -12488,9 +12488,9 @@
                     "city": "Stavanger"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12509,27 +12509,27 @@
                     "id": 759,
                     "name": "Viking",
                     "logo": "https://media.api-sports.io/football/teams/759.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 2149,
                     "name": "Fredrikstad",
                     "logo": "https://media.api-sports.io/football/teams/2149.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -12544,13 +12544,13 @@
         {
             "fixture": {
                 "id": 1494784,
-                "referee": null,
+                "referee": "E. Eskas",
                 "timezone": "UTC",
                 "date": "2026-10-18T12:30:00+00:00",
                 "timestamp": 1792326600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792326600,
+                    "second": 1792330200
                 },
                 "venue": {
                     "id": 1193,
@@ -12558,9 +12558,9 @@
                     "city": "Sarpsborg"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12579,27 +12579,27 @@
                     "id": 333,
                     "name": "Sarpsborg 08 FF",
                     "logo": "https://media.api-sports.io/football/teams/333.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 331,
                     "name": "Rosenborg",
                     "logo": "https://media.api-sports.io/football/teams/331.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -12614,13 +12614,13 @@
         {
             "fixture": {
                 "id": 1494786,
-                "referee": null,
+                "referee": "R. Saggi",
                 "timezone": "UTC",
                 "date": "2026-10-18T15:00:00+00:00",
                 "timestamp": 1792335600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792335600,
+                    "second": 1792339200
                 },
                 "venue": {
                     "id": 1203,
@@ -12628,9 +12628,9 @@
                     "city": "Oslo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12649,27 +12649,27 @@
                     "id": 326,
                     "name": "Valerenga",
                     "logo": "https://media.api-sports.io/football/teams/326.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 319,
                     "name": "Brann",
                     "logo": "https://media.api-sports.io/football/teams/319.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -12684,13 +12684,13 @@
         {
             "fixture": {
                 "id": 1494782,
-                "referee": null,
+                "referee": "S. Sletner",
                 "timezone": "UTC",
                 "date": "2026-10-18T15:00:00+00:00",
                 "timestamp": 1792335600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792335600,
+                    "second": 1792339200
                 },
                 "venue": {
                     "id": 1184,
@@ -12698,9 +12698,9 @@
                     "city": "Molde"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12719,27 +12719,27 @@
                     "id": 329,
                     "name": "Molde",
                     "logo": "https://media.api-sports.io/football/teams/329.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 334,
                     "name": "Start",
                     "logo": "https://media.api-sports.io/football/teams/334.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 6,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 6,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -12754,13 +12754,13 @@
         {
             "fixture": {
                 "id": 1494783,
-                "referee": null,
+                "referee": "T. Hansen",
                 "timezone": "UTC",
                 "date": "2026-10-18T15:00:00+00:00",
                 "timestamp": 1792335600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792335600,
+                    "second": 1792339200
                 },
                 "venue": {
                     "id": 20418,
@@ -12768,9 +12768,9 @@
                     "city": "Sandefjord"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12789,27 +12789,27 @@
                     "id": 332,
                     "name": "Sandefjord",
                     "logo": "https://media.api-sports.io/football/teams/332.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 321,
                     "name": "Lillestrom",
                     "logo": "https://media.api-sports.io/football/teams/321.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -12824,23 +12824,23 @@
         {
             "fixture": {
                 "id": 1494785,
-                "referee": null,
+                "referee": "M. S. Kringstad",
                 "timezone": "UTC",
                 "date": "2026-10-18T17:15:00+00:00",
                 "timestamp": 1792343700,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792343700,
+                    "second": 1792347300
                 },
                 "venue": {
-                    "id": null,
+                    "id": 19681,
                     "name": "Romssa Arena",
-                    "city": null
+                    "city": "Tromso"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12869,17 +12869,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -12894,23 +12894,23 @@
         {
             "fixture": {
                 "id": 1494684,
-                "referee": null,
+                "referee": "T. Hansen",
                 "timezone": "UTC",
                 "date": "2026-10-24T14:00:00+00:00",
                 "timestamp": 1792850400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792850400,
+                    "second": 1792854000
                 },
                 "venue": {
-                    "id": null,
+                    "id": 1175,
                     "name": "Aspmyra Stadion",
-                    "city": null
+                    "city": "Hakata"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12929,27 +12929,27 @@
                     "id": 327,
                     "name": "Bodo/Glimt",
                     "logo": "https://media.api-sports.io/football/teams/327.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 326,
                     "name": "Valerenga",
                     "logo": "https://media.api-sports.io/football/teams/326.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -12964,13 +12964,13 @@
         {
             "fixture": {
                 "id": 1494685,
-                "referee": null,
+                "referee": "S. Sletner",
                 "timezone": "UTC",
                 "date": "2026-10-24T16:00:00+00:00",
                 "timestamp": 1792857600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792857600,
+                    "second": 1792861200
                 },
                 "venue": {
                     "id": 1177,
@@ -12978,9 +12978,9 @@
                     "city": "Hamar"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -12999,27 +12999,27 @@
                     "id": 2159,
                     "name": "Ham-Kam",
                     "logo": "https://media.api-sports.io/football/teams/2159.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 331,
                     "name": "Rosenborg",
                     "logo": "https://media.api-sports.io/football/teams/331.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -13034,13 +13034,13 @@
         {
             "fixture": {
                 "id": 1494691,
-                "referee": null,
+                "referee": "M. Lien",
                 "timezone": "UTC",
                 "date": "2026-10-25T13:30:00+00:00",
                 "timestamp": 1792935000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792935000,
+                    "second": 1792938600
                 },
                 "venue": {
                     "id": 21732,
@@ -13048,9 +13048,9 @@
                     "city": "Stavanger"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13069,27 +13069,27 @@
                     "id": 759,
                     "name": "Viking",
                     "logo": "https://media.api-sports.io/football/teams/759.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 325,
                     "name": "Tromso",
                     "logo": "https://media.api-sports.io/football/teams/325.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -13104,23 +13104,23 @@
         {
             "fixture": {
                 "id": 1494686,
-                "referee": null,
+                "referee": "S. T. Sinnes",
                 "timezone": "UTC",
                 "date": "2026-10-25T16:00:00+00:00",
                 "timestamp": 1792944000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792944000,
+                    "second": 1792947600
                 },
                 "venue": {
-                    "id": null,
+                    "id": 19680,
                     "name": "Kristiansund Stadion",
                     "city": "Kristiansund"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13149,17 +13149,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -13174,23 +13174,23 @@
         {
             "fixture": {
                 "id": 1494687,
-                "referee": null,
+                "referee": "U. Aslam",
                 "timezone": "UTC",
                 "date": "2026-10-25T16:00:00+00:00",
                 "timestamp": 1792944000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792944000,
+                    "second": 1792947600
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
-                    "city": null
+                    "id": 1182,
+                    "name": "Åråsen Stadion",
+                    "city": "Lillestrom"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13209,27 +13209,27 @@
                     "id": 321,
                     "name": "Lillestrom",
                     "logo": "https://media.api-sports.io/football/teams/321.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 319,
                     "name": "Brann",
                     "logo": "https://media.api-sports.io/football/teams/319.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -13244,13 +13244,13 @@
         {
             "fixture": {
                 "id": 1494689,
-                "referee": null,
+                "referee": "M. Kellerhals",
                 "timezone": "UTC",
                 "date": "2026-10-25T16:00:00+00:00",
                 "timestamp": 1792944000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792944000,
+                    "second": 1792947600
                 },
                 "venue": {
                     "id": 1193,
@@ -13258,9 +13258,9 @@
                     "city": "Sarpsborg"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13279,27 +13279,27 @@
                     "id": 333,
                     "name": "Sarpsborg 08 FF",
                     "logo": "https://media.api-sports.io/football/teams/333.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 757,
                     "name": "Aalesund",
                     "logo": "https://media.api-sports.io/football/teams/757.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -13314,23 +13314,23 @@
         {
             "fixture": {
                 "id": 1494690,
-                "referee": null,
+                "referee": "R. Saggi",
                 "timezone": "UTC",
                 "date": "2026-10-25T16:00:00+00:00",
                 "timestamp": 1792944000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792944000,
+                    "second": 1792947600
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
+                    "id": 1197,
+                    "name": "Sør Arena",
                     "city": "Kristiansand"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13349,27 +13349,27 @@
                     "id": 334,
                     "name": "Start",
                     "logo": "https://media.api-sports.io/football/teams/334.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 332,
                     "name": "Sandefjord",
                     "logo": "https://media.api-sports.io/football/teams/332.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -13384,13 +13384,13 @@
         {
             "fixture": {
                 "id": 1494688,
-                "referee": null,
+                "referee": "O. Nilsen",
                 "timezone": "UTC",
                 "date": "2026-10-25T18:15:00+00:00",
                 "timestamp": 1792952100,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792952100,
+                    "second": 1792955700
                 },
                 "venue": {
                     "id": 1184,
@@ -13398,9 +13398,9 @@
                     "city": "Molde"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13419,27 +13419,27 @@
                     "id": 329,
                     "name": "Molde",
                     "logo": "https://media.api-sports.io/football/teams/329.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 2149,
                     "name": "Fredrikstad",
                     "logo": "https://media.api-sports.io/football/teams/2149.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 5,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 5,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -13454,23 +13454,23 @@
         {
             "fixture": {
                 "id": 1494789,
-                "referee": null,
+                "referee": "E. Eskas",
                 "timezone": "UTC",
                 "date": "2026-10-30T18:00:00+00:00",
                 "timestamp": 1793383200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793383200,
+                    "second": 1793386800
                 },
                 "venue": {
-                    "id": null,
+                    "id": 1175,
                     "name": "Aspmyra Stadion",
-                    "city": null
+                    "city": "Hakata"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13489,27 +13489,27 @@
                     "id": 327,
                     "name": "Bodo/Glimt",
                     "logo": "https://media.api-sports.io/football/teams/327.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 759,
                     "name": "Viking",
                     "logo": "https://media.api-sports.io/football/teams/759.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -13524,23 +13524,23 @@
         {
             "fixture": {
                 "id": 1494791,
-                "referee": null,
+                "referee": "S. Kringstad",
                 "timezone": "UTC",
                 "date": "2026-10-31T15:00:00+00:00",
                 "timestamp": 1793458800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793458800,
+                    "second": 1793462400
                 },
                 "venue": {
-                    "id": null,
+                    "id": 2792,
                     "name": "Fredrikstad Stadion",
                     "city": "Fredrikstad"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13559,27 +13559,27 @@
                     "id": 2149,
                     "name": "Fredrikstad",
                     "logo": "https://media.api-sports.io/football/teams/2149.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 331,
                     "name": "Rosenborg",
                     "logo": "https://media.api-sports.io/football/teams/331.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -13594,23 +13594,23 @@
         {
             "fixture": {
                 "id": 1494788,
-                "referee": null,
+                "referee": "T. Hansen",
                 "timezone": "UTC",
                 "date": "2026-10-31T17:00:00+00:00",
                 "timestamp": 1793466000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793466000,
+                    "second": 1793469600
                 },
                 "venue": {
-                    "id": null,
+                    "id": 1174,
                     "name": "Color Line Stadion",
-                    "city": null
+                    "city": "Ålesund"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13629,27 +13629,27 @@
                     "id": 757,
                     "name": "Aalesund",
                     "logo": "https://media.api-sports.io/football/teams/757.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 332,
                     "name": "Sandefjord",
                     "logo": "https://media.api-sports.io/football/teams/332.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -13664,13 +13664,13 @@
         {
             "fixture": {
                 "id": 1494790,
-                "referee": null,
+                "referee": "M. Kellerhals",
                 "timezone": "UTC",
                 "date": "2026-11-01T13:30:00+00:00",
                 "timestamp": 1793539800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793539800,
+                    "second": 1793543400
                 },
                 "venue": {
                     "id": 1176,
@@ -13678,9 +13678,9 @@
                     "city": "Bergen"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13699,27 +13699,27 @@
                     "id": 319,
                     "name": "Brann",
                     "logo": "https://media.api-sports.io/football/teams/319.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 329,
                     "name": "Molde",
                     "logo": "https://media.api-sports.io/football/teams/329.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -13734,13 +13734,13 @@
         {
             "fixture": {
                 "id": 1494793,
-                "referee": null,
+                "referee": "M. Stofringshaug",
                 "timezone": "UTC",
                 "date": "2026-11-01T16:00:00+00:00",
                 "timestamp": 1793548800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793548800,
+                    "second": 1793552400
                 },
                 "venue": {
                     "id": 1193,
@@ -13748,9 +13748,9 @@
                     "city": "Sarpsborg"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13769,27 +13769,27 @@
                     "id": 333,
                     "name": "Sarpsborg 08 FF",
                     "logo": "https://media.api-sports.io/football/teams/333.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 320,
                     "name": "Kristiansund BK",
                     "logo": "https://media.api-sports.io/football/teams/320.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 3
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -13804,23 +13804,23 @@
         {
             "fixture": {
                 "id": 1494794,
-                "referee": null,
+                "referee": "O. Nilsen",
                 "timezone": "UTC",
                 "date": "2026-11-01T16:00:00+00:00",
                 "timestamp": 1793548800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793548800,
+                    "second": 1793552400
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
+                    "id": 1197,
+                    "name": "Sør Arena",
                     "city": "Kristiansand"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13839,27 +13839,27 @@
                     "id": 334,
                     "name": "Start",
                     "logo": "https://media.api-sports.io/football/teams/334.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 321,
                     "name": "Lillestrom",
                     "logo": "https://media.api-sports.io/football/teams/321.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -13874,13 +13874,13 @@
         {
             "fixture": {
                 "id": 1494792,
-                "referee": null,
+                "referee": "U. Aslam",
                 "timezone": "UTC",
                 "date": "2026-11-01T16:00:00+00:00",
                 "timestamp": 1793548800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793548800,
+                    "second": 1793552400
                 },
                 "venue": {
                     "id": 1179,
@@ -13888,9 +13888,9 @@
                     "city": "Oslo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13919,17 +13919,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -13944,13 +13944,13 @@
         {
             "fixture": {
                 "id": 1494795,
-                "referee": null,
+                "referee": "M. Grotta",
                 "timezone": "UTC",
                 "date": "2026-11-01T18:15:00+00:00",
                 "timestamp": 1793556900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793556900,
+                    "second": 1793560500
                 },
                 "venue": {
                     "id": 1203,
@@ -13958,9 +13958,9 @@
                     "city": "Oslo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -13979,97 +13979,27 @@
                     "id": 326,
                     "name": "Valerenga",
                     "logo": "https://media.api-sports.io/football/teams/326.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 325,
                     "name": "Tromso",
                     "logo": "https://media.api-sports.io/football/teams/325.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1494798,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-11-07T15:00:00+00:00",
-                "timestamp": 1794063600,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": "Kristiansund Stadion",
-                    "city": "Kristiansund"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 103,
-                "name": "Eliteserien",
-                "country": "Norway",
-                "logo": "https://media.api-sports.io/football/leagues/103.png",
-                "flag": "https://media.api-sports.io/flags/no.svg",
-                "season": 2026,
-                "round": "Regular Season - 26",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 320,
-                    "name": "Kristiansund BK",
-                    "logo": "https://media.api-sports.io/football/teams/320.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 326,
-                    "name": "Valerenga",
-                    "logo": "https://media.api-sports.io/football/teams/326.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -14084,13 +14014,13 @@
         {
             "fixture": {
                 "id": 1494800,
-                "referee": null,
+                "referee": "E. Eskas",
                 "timezone": "UTC",
                 "date": "2026-11-07T17:00:00+00:00",
                 "timestamp": 1794070800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794070800,
+                    "second": 1794074400
                 },
                 "venue": {
                     "id": 1190,
@@ -14098,9 +14028,9 @@
                     "city": "Trondheim"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14119,27 +14049,27 @@
                     "id": 331,
                     "name": "Rosenborg",
                     "logo": "https://media.api-sports.io/football/teams/331.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 334,
                     "name": "Start",
                     "logo": "https://media.api-sports.io/football/teams/334.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -14154,23 +14084,23 @@
         {
             "fixture": {
                 "id": 1494802,
-                "referee": null,
+                "referee": "Ola Hobber Nilsen",
                 "timezone": "UTC",
                 "date": "2026-11-08T13:30:00+00:00",
                 "timestamp": 1794144600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794144600,
+                    "second": 1794148200
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Romssa Arena",
-                    "city": null
+                    "id": 19681,
+                    "name": "Alfheim",
+                    "city": "Tromso"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14189,27 +14119,27 @@
                     "id": 325,
                     "name": "Tromso",
                     "logo": "https://media.api-sports.io/football/teams/325.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 327,
                     "name": "Bodo/Glimt",
                     "logo": "https://media.api-sports.io/football/teams/327.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -14224,23 +14154,23 @@
         {
             "fixture": {
                 "id": 1494799,
-                "referee": null,
+                "referee": "Stian Rovig Sletner",
                 "timezone": "UTC",
                 "date": "2026-11-08T16:00:00+00:00",
                 "timestamp": 1794153600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794153600,
+                    "second": 1794157200
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
-                    "city": null
+                    "id": 1182,
+                    "name": "Åråsen Stadion",
+                    "city": "Lillestrom"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14259,27 +14189,27 @@
                     "id": 321,
                     "name": "Lillestrom",
                     "logo": "https://media.api-sports.io/football/teams/321.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 757,
                     "name": "Aalesund",
                     "logo": "https://media.api-sports.io/football/teams/757.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -14294,23 +14224,23 @@
         {
             "fixture": {
                 "id": 1494801,
-                "referee": null,
+                "referee": "Mohammad Usman Aslam",
                 "timezone": "UTC",
                 "date": "2026-11-08T16:00:00+00:00",
                 "timestamp": 1794153600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794153600,
+                    "second": 1794157200
                 },
                 "venue": {
                     "id": 20418,
-                    "name": "Jotun Arena",
+                    "name": "Sandefjord Arena",
                     "city": "Sandefjord"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14339,17 +14269,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 5,
+                "away": 5
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 4
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 5,
+                    "away": 5
                 },
                 "extratime": {
                     "home": null,
@@ -14364,23 +14294,23 @@
         {
             "fixture": {
                 "id": 1494803,
-                "referee": null,
+                "referee": "Rohit Saggi",
                 "timezone": "UTC",
                 "date": "2026-11-08T16:00:00+00:00",
                 "timestamp": 1794153600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794153600,
+                    "second": 1794157200
                 },
                 "venue": {
                     "id": 21732,
-                    "name": "Lyse Arena",
+                    "name": "SR-Bank Arena",
                     "city": "Stavanger"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14399,27 +14329,27 @@
                     "id": 759,
                     "name": "Viking",
                     "logo": "https://media.api-sports.io/football/teams/759.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 2143,
                     "name": "KFUM Oslo",
                     "logo": "https://media.api-sports.io/football/teams/2143.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 5,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 5,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -14434,23 +14364,23 @@
         {
             "fixture": {
                 "id": 1494797,
-                "referee": null,
+                "referee": "Tore Hansen",
                 "timezone": "UTC",
                 "date": "2026-11-08T16:00:00+00:00",
                 "timestamp": 1794153600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794153600,
+                    "second": 1794157200
                 },
                 "venue": {
                     "id": 1177,
-                    "name": "Briskeby Arena",
+                    "name": "Briskeby",
                     "city": "Hamar"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14469,27 +14399,27 @@
                     "id": 2159,
                     "name": "Ham-Kam",
                     "logo": "https://media.api-sports.io/football/teams/2159.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 333,
                     "name": "Sarpsborg 08 FF",
                     "logo": "https://media.api-sports.io/football/teams/333.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -14504,23 +14434,23 @@
         {
             "fixture": {
                 "id": 1494796,
-                "referee": null,
+                "referee": "Jorgen Haugen",
                 "timezone": "UTC",
                 "date": "2026-11-08T18:15:00+00:00",
                 "timestamp": 1794161700,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794161700,
+                    "second": 1794165300
                 },
                 "venue": {
-                    "id": null,
+                    "id": 2792,
                     "name": "Fredrikstad Stadion",
                     "city": "Fredrikstad"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14549,17 +14479,87 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
                     "home": null,
                     "away": null
                 },
-                "fulltime": {
+                "penalty": {
                     "home": null,
                     "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1494798,
+                "referee": "Marius Lien",
+                "timezone": "UTC",
+                "date": "2026-11-09T18:00:00+00:00",
+                "timestamp": 1794247200,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 19680,
+                    "name": "Kristiansund Stadion",
+                    "city": "Kristiansand"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 103,
+                "name": "Eliteserien",
+                "country": "Norway",
+                "logo": "https://media.api-sports.io/football/leagues/103.png",
+                "flag": "https://media.api-sports.io/flags/no.svg",
+                "season": 2026,
+                "round": "Regular Season - 26",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 320,
+                    "name": "Kristiansund BK",
+                    "logo": "https://media.api-sports.io/football/teams/320.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 326,
+                    "name": "Valerenga",
+                    "logo": "https://media.api-sports.io/football/teams/326.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -14574,7 +14574,7 @@
         {
             "fixture": {
                 "id": 1494808,
-                "referee": null,
+                "referee": "Rohit Saggi",
                 "timezone": "UTC",
                 "date": "2026-11-20T18:00:00+00:00",
                 "timestamp": 1795197600,
@@ -14588,9 +14588,9 @@
                     "city": "Molde"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14609,27 +14609,27 @@
                     "id": 329,
                     "name": "Molde",
                     "logo": "https://media.api-sports.io/football/teams/329.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 327,
                     "name": "Bodo/Glimt",
                     "logo": "https://media.api-sports.io/football/teams/327.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -14644,7 +14644,7 @@
         {
             "fixture": {
                 "id": 1494810,
-                "referee": null,
+                "referee": "Tore Hansen",
                 "timezone": "UTC",
                 "date": "2026-11-21T13:00:00+00:00",
                 "timestamp": 1795266000,
@@ -14653,14 +14653,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Romssa Arena",
-                    "city": null
+                    "id": 19681,
+                    "name": "Alfheim",
+                    "city": "Tromso"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14679,27 +14679,27 @@
                     "id": 325,
                     "name": "Tromso",
                     "logo": "https://media.api-sports.io/football/teams/325.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 759,
                     "name": "Viking",
                     "logo": "https://media.api-sports.io/football/teams/759.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -14714,7 +14714,7 @@
         {
             "fixture": {
                 "id": 1494805,
-                "referee": null,
+                "referee": "Christian Moen",
                 "timezone": "UTC",
                 "date": "2026-11-21T15:00:00+00:00",
                 "timestamp": 1795273200,
@@ -14724,13 +14724,13 @@
                 },
                 "venue": {
                     "id": 1177,
-                    "name": "Briskeby Arena",
+                    "name": "Briskeby",
                     "city": "Hamar"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14759,17 +14759,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -14784,7 +14784,7 @@
         {
             "fixture": {
                 "id": 1494811,
-                "referee": null,
+                "referee": "Mathias Stofringshaug",
                 "timezone": "UTC",
                 "date": "2026-11-21T17:00:00+00:00",
                 "timestamp": 1795280400,
@@ -14798,9 +14798,9 @@
                     "city": "Oslo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14819,27 +14819,27 @@
                     "id": 326,
                     "name": "Valerenga",
                     "logo": "https://media.api-sports.io/football/teams/326.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 334,
                     "name": "Start",
                     "logo": "https://media.api-sports.io/football/teams/334.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -14854,7 +14854,7 @@
         {
             "fixture": {
                 "id": 1494807,
-                "referee": null,
+                "referee": "Mischa Kellerhals",
                 "timezone": "UTC",
                 "date": "2026-11-22T16:00:00+00:00",
                 "timestamp": 1795363200,
@@ -14863,14 +14863,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 19680,
                     "name": "Kristiansund Stadion",
-                    "city": "Kristiansund"
+                    "city": "Kristiansand"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14899,17 +14899,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -14924,7 +14924,7 @@
         {
             "fixture": {
                 "id": 1494804,
-                "referee": null,
+                "referee": "Marius Hansen Grotta",
                 "timezone": "UTC",
                 "date": "2026-11-22T16:00:00+00:00",
                 "timestamp": 1795363200,
@@ -14933,14 +14933,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 1174,
                     "name": "Color Line Stadion",
-                    "city": null
+                    "city": "Ålesund"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -14969,17 +14969,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -14994,7 +14994,7 @@
         {
             "fixture": {
                 "id": 1494806,
-                "referee": null,
+                "referee": "Mohammad Usman Aslam",
                 "timezone": "UTC",
                 "date": "2026-11-22T16:00:00+00:00",
                 "timestamp": 1795363200,
@@ -15008,9 +15008,9 @@
                     "city": "Oslo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -15029,27 +15029,27 @@
                     "id": 2143,
                     "name": "KFUM Oslo",
                     "logo": "https://media.api-sports.io/football/teams/2143.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 319,
                     "name": "Brann",
                     "logo": "https://media.api-sports.io/football/teams/319.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -15064,7 +15064,7 @@
         {
             "fixture": {
                 "id": 1494809,
-                "referee": null,
+                "referee": "Ola Hobber Nilsen",
                 "timezone": "UTC",
                 "date": "2026-11-22T18:15:00+00:00",
                 "timestamp": 1795371300,
@@ -15075,12 +15075,12 @@
                 "venue": {
                     "id": 1193,
                     "name": "Sarpsborg Stadion",
-                    "city": "Sarpsborg"
+                    "city": "Sarpsberg"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -15099,27 +15099,27 @@
                     "id": 333,
                     "name": "Sarpsborg 08 FF",
                     "logo": "https://media.api-sports.io/football/teams/333.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 321,
                     "name": "Lillestrom",
                     "logo": "https://media.api-sports.io/football/teams/321.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -15143,9 +15143,9 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 1175,
                     "name": "Aspmyra Stadion",
-                    "city": null
+                    "city": "Hakata"
                 },
                 "status": {
                     "long": "Not Started",
@@ -15283,7 +15283,7 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 2792,
                     "name": "Fredrikstad Stadion",
                     "city": "Fredrikstad"
                 },
@@ -15424,7 +15424,7 @@
                 },
                 "venue": {
                     "id": 20418,
-                    "name": "Jotun Arena",
+                    "name": "Sandefjord Arena",
                     "city": "Sandefjord"
                 },
                 "status": {
@@ -15493,8 +15493,8 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
+                    "id": 1197,
+                    "name": "Sør Arena",
                     "city": "Kristiansand"
                 },
                 "status": {
@@ -15564,7 +15564,7 @@
                 },
                 "venue": {
                     "id": 21732,
-                    "name": "Lyse Arena",
+                    "name": "SR-Bank Arena",
                     "city": "Stavanger"
                 },
                 "status": {

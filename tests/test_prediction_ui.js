@@ -30,7 +30,7 @@ const document = {
   createElement: (tag) => new Element(tag),
 };
 const fixture = { fixture_id: 1, date: "2026-01-01", home_team: "A", away_team: "B",
-  status: "NS", round: "Round 1" };
+  status: "FT", home_goals: 2, away_goals: 1, round: "Round 1" };
 let savedMarkets = [];
 let timer;
 const context = vm.createContext({
@@ -38,7 +38,7 @@ const context = vm.createContext({
   window: { setInterval: (callback) => { timer = callback; } },
   createElement: (tag, css, text) => new Element(tag, text),
   addImage() {}, renderFavoriteFixtures() {},
-  hasFinalScore: () => false, formatFixtureDate: () => "", formatFixtureTime: () => "",
+  hasFinalScore: (item) => item.status === "FT", formatFixtureDate: () => "", formatFixtureTime: () => "",
   formatMetricName: (value) => value, formatMetricValue: (value) => value,
   requestJson: async (url) => url.startsWith("/api/market-predictions")
     ? { prediction_season: 2026, predictions: savedMarkets }
@@ -68,6 +68,16 @@ vm.runInContext(`
   assert.match(details, /Saved market models/);
   assert.match(details, /Home win/);
   assert.match(details, /1X: 80%/);
+  assert.match(details, /Saved market prediction result/);
+  assert.match(details, /3-way: Correct/);
+  assert.match(details, /Double chance: Unavailable/);
+  assert.match(JSON.stringify(document.querySelector("#prediction-fixture-list").children), /3W-\(1\/1\)/);
+  const playedEvaluation = vm.runInContext(`evaluatePrediction(
+    { status: "FT", home_goals: 1, away_goals: 1,
+      market_predictions: [{ target: "result", prediction: "D",
+        probabilities: { "1X": 0.8, "X2": 0.6, "12": 0.6 } }] }, null)`, context);
+  assert.equal(playedEvaluation.outcomeCorrect, true);
+  assert.equal(playedEvaluation.doubleChanceCorrect, true);
   assert.equal(vm.runInContext('marketValue("btts", "1")', context), "Yes");
   assert.equal(vm.runInContext('marketValue("over_2_5", "0")', context), "Under 2.5");
   assert.equal(vm.runInContext('marketLabel("over_2_5")', context), "Over / under 2.5");

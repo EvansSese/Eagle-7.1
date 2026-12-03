@@ -237,6 +237,14 @@
               <div id="model-league-tree" class="country-tree model-league-tree" aria-live="polite">
                 <div class="pane-placeholder"><span class="spinner" aria-hidden="true"></span> Loading leagues…</div>
               </div>
+              <section class="model-selected-leagues" aria-labelledby="model-selected-title">
+                <header>
+                  <h3 id="model-selected-title">Selected leagues</h3>
+                  <span id="model-selected-count" class="count-badge">0</span>
+                  <button id="model-selected-clear" class="text-button" type="button" disabled>Clear all</button>
+                </header>
+                <ul id="model-selected-list" class="model-selected-list"></ul>
+              </section>
               <select id="model-league" aria-label="Selected league" hidden>
                 <option value="">Select a league</option>
               </select>
@@ -250,6 +258,7 @@
                   <p>Select steps to run in order. A failure stops the queue.</p>
                 </div>
                 <div class="model-workflow-toolbar-actions">
+                  <label class="reprocess-option"><input type="checkbox" id="model-reprocess-all"> Reprocess all seasons</label>
                   <button id="model-run-selected" class="primary-button" type="button" disabled>Run selected</button>
                   <button id="model-run-all" class="primary-button" type="button" disabled>Run all</button>
                 </div>
@@ -352,6 +361,18 @@
                     <button class="primary-button model-action" data-action="train-market-models" type="button" disabled>Train market models</button>
                   </div>
                 </section>
+                <section class="model-card">
+                  <label class="model-workflow-select"><input type="checkbox" class="model-select" data-action="predict-market-models" aria-label="Select predict with trained market models"></label>
+                  <div class="model-card-copy">
+                    <span class="model-step">05</span>
+                    <span class="model-card-status" aria-live="polite"></span>
+                    <h2>Predict with trained market models</h2>
+                    <p>Refresh current-season predictions using the saved models after reprocessing or re-preparing data. No retraining.</p>
+                  </div>
+                  <div class="model-card-actions">
+                    <button class="primary-button model-action" data-action="predict-market-models" type="button" disabled>Predict current season</button>
+                  </div>
+                </section>
               </div>
               <div id="model-results" class="model-results" hidden></div>
               <section class="model-results" aria-labelledby="market-predictions-title">
@@ -371,6 +392,11 @@
                   <span id="model-job-progress-bar"></span>
                 </div>
                 <p id="model-job-progress-label" class="model-job-progress-label" hidden></p>
+                <div id="model-skipped-leagues" class="model-skipped-leagues" hidden>
+                  <strong>Skipped leagues</strong>
+                  <ul id="model-skipped-list"></ul>
+                  <button id="model-skipped-select" class="primary-button" type="button">Select skipped leagues to rerun</button>
+                </div>
               </section>
               <div class="model-lab-controls">
                 <div id="model-selection-status" class="model-selection-status" aria-live="polite">Select a league to see dataset readiness.</div>

@@ -1,0 +1,3445 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "season": "2020",
+        "league": "199"
+    },
+    "errors": [],
+    "results": 49,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 643971,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 4672,
+                    "name": "Dimotiko Stadio Kastorias",
+                    "city": "Kastoria"
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 6310,
+                    "name": "M. Alexandros Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/6310.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 15480,
+                    "name": "Falaniakos",
+                    "logo": "https://media.api-sports.io/football/teams/15480.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643962,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 3809,
+                    "name": "Stadio Xanthis",
+                    "city": "Xanthi"
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 6314,
+                    "name": "Orfeas Xanthi",
+                    "logo": "https://media.api-sports.io/football/teams/6314.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 15238,
+                    "name": "Ampelokipon Drama",
+                    "logo": "https://media.api-sports.io/football/teams/15238.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643966,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 6318,
+                    "name": "Panthiraikos",
+                    "logo": "https://media.api-sports.io/football/teams/6318.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 15483,
+                    "name": "Kokkino",
+                    "logo": "https://media.api-sports.io/football/teams/15483.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643975,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12412,
+                    "name": "PAO Vardas",
+                    "logo": "https://media.api-sports.io/football/teams/12412.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12409,
+                    "name": "Diavolitsi",
+                    "logo": "https://media.api-sports.io/football/teams/12409.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643970,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 10920,
+                    "name": "Dimotiko Stadio Didimoticho",
+                    "city": "Didimoticho"
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15240,
+                    "name": "Didymoteicho",
+                    "logo": "https://media.api-sports.io/football/teams/15240.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12367,
+                    "name": "Nestos Chrisoupolis",
+                    "logo": "https://media.api-sports.io/football/teams/12367.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643963,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15252,
+                    "name": "Asteras Kalirachis",
+                    "logo": "https://media.api-sports.io/football/teams/15252.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 15479,
+                    "name": "Eordaikos",
+                    "logo": "https://media.api-sports.io/football/teams/15479.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 645107,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-11-04T12:30:00+00:00",
+                "timestamp": 1604493000,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Dimotiko Gipedo Palama",
+                    "city": "Palamas"
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12379,
+                    "name": "Atromitos Palamas",
+                    "logo": "https://media.api-sports.io/football/teams/12379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 15229,
+                    "name": "Asteras Varis",
+                    "logo": "https://media.api-sports.io/football/teams/15229.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 645108,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-11-04T12:30:00+00:00",
+                "timestamp": 1604493000,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12386,
+                    "name": "Acheron Kanalaki",
+                    "logo": "https://media.api-sports.io/football/teams/12386.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12390,
+                    "name": "Missolonghi",
+                    "logo": "https://media.api-sports.io/football/teams/12390.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 645111,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-11-04T12:30:00+00:00",
+                "timestamp": 1604493000,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12395,
+                    "name": "Agios Ierotheos",
+                    "logo": "https://media.api-sports.io/football/teams/12395.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 6318,
+                    "name": "Panthiraikos",
+                    "logo": "https://media.api-sports.io/football/teams/6318.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 645109,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-11-04T12:30:00+00:00",
+                "timestamp": 1604493000,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15481,
+                    "name": "Hephaestus Vrontama",
+                    "logo": "https://media.api-sports.io/football/teams/15481.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 15482,
+                    "name": "Iraklis Xylokastro",
+                    "logo": "https://media.api-sports.io/football/teams/15482.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 645110,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-11-05T12:30:00+00:00",
+                "timestamp": 1604579400,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12417,
+                    "name": "Agios Nikolaos",
+                    "logo": "https://media.api-sports.io/football/teams/12417.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12400,
+                    "name": "Keratsini",
+                    "logo": "https://media.api-sports.io/football/teams/12400.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643960,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T11:45:00+00:00",
+                "timestamp": 1603885500,
+                "periods": {
+                    "first": 1603885500,
+                    "second": 1603889100
+                },
+                "venue": {
+                    "id": 19091,
+                    "name": "Gipedo EPS Kerkyras",
+                    "city": "Corfu"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15487,
+                    "name": "Paxoi",
+                    "logo": "https://media.api-sports.io/football/teams/15487.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12386,
+                    "name": "Acheron Kanalaki",
+                    "logo": "https://media.api-sports.io/football/teams/12386.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 8
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 8
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643965,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:00:00+00:00",
+                "timestamp": 1603886400,
+                "periods": {
+                    "first": 1603886400,
+                    "second": 1603890000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Gipedo Agios Leon",
+                    "city": "Agios Leon"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15475,
+                    "name": "Agiou Leonta",
+                    "logo": "https://media.api-sports.io/football/teams/15475.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 5060,
+                    "name": "Pallixouriakos",
+                    "logo": "https://media.api-sports.io/football/teams/5060.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643978,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:00:00+00:00",
+                "timestamp": 1603886400,
+                "periods": {
+                    "first": 1603886400,
+                    "second": 1603890000
+                },
+                "venue": {
+                    "id": 10907,
+                    "name": "Dimotiko Stadio Mytilene",
+                    "city": "Mytilene"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15485,
+                    "name": "Mesotopos",
+                    "logo": "https://media.api-sports.io/football/teams/15485.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12395,
+                    "name": "Agios Ierotheos",
+                    "logo": "https://media.api-sports.io/football/teams/12395.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643961,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": 1603889100,
+                    "second": 1603892700
+                },
+                "venue": {
+                    "id": 2735,
+                    "name": "OPAP-Dimotiko Gipedo Komotinis",
+                    "city": "Komotini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2090,
+                    "name": "Panthrakikos",
+                    "logo": "https://media.api-sports.io/football/teams/2090.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 15476,
+                    "name": "Anatoli Serron",
+                    "logo": "https://media.api-sports.io/football/teams/15476.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643972,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": 1603889100,
+                    "second": 1603892700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Athlitikó Kéntro Litochórou",
+                    "city": "Litochoro"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 6306,
+                    "name": "Karitsa",
+                    "logo": "https://media.api-sports.io/football/teams/6306.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 15247,
+                    "name": "Ethnikos Giannitsa",
+                    "logo": "https://media.api-sports.io/football/teams/15247.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643964,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": 1603889100,
+                    "second": 1603892700
+                },
+                "venue": {
+                    "id": 1806,
+                    "name": "Dimotiko Stadio Agion Anargyron",
+                    "city": "Arta"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12387,
+                    "name": "Anagennisi Artas",
+                    "logo": "https://media.api-sports.io/football/teams/12387.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 6321,
+                    "name": "Potamia",
+                    "logo": "https://media.api-sports.io/football/teams/6321.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643974,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": 1603889100,
+                    "second": 1603892700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Gipedo EPS Aitoloakarnanía",
+                    "city": "Mesolongi"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12390,
+                    "name": "Missolonghi",
+                    "logo": "https://media.api-sports.io/football/teams/12390.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 6298,
+                    "name": "Atromitos Patras",
+                    "logo": "https://media.api-sports.io/football/teams/6298.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643968,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": 1603889100,
+                    "second": 1603892700
+                },
+                "venue": {
+                    "id": 7918,
+                    "name": "Gipedo Panaiotis Salpeas",
+                    "city": "Keratsini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12400,
+                    "name": "Keratsini",
+                    "logo": "https://media.api-sports.io/football/teams/12400.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 15477,
+                    "name": "Aris Archangelou",
+                    "logo": "https://media.api-sports.io/football/teams/15477.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643977,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": 1603889100,
+                    "second": 1603892700
+                },
+                "venue": {
+                    "id": 7926,
+                    "name": "Ethniko Stadio Agiou Nikolaou",
+                    "city": "Agios Nikolaos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12417,
+                    "name": "Agios Nikolaos",
+                    "logo": "https://media.api-sports.io/football/teams/12417.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 15486,
+                    "name": "Minotavros",
+                    "logo": "https://media.api-sports.io/football/teams/15486.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643967,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": 1603889100,
+                    "second": 1603892700
+                },
+                "venue": {
+                    "id": 3811,
+                    "name": "Ethniko Stadio Chalkidas",
+                    "city": "Chalkida"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15478,
+                    "name": "Ellispontos NL",
+                    "logo": "https://media.api-sports.io/football/teams/15478.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 15481,
+                    "name": "Hephaestus Vrontama",
+                    "logo": "https://media.api-sports.io/football/teams/15481.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643976,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": 1603889100,
+                    "second": 1603892700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Sotíris Angelópoulos",
+                    "city": "Xylokastro"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15482,
+                    "name": "Iraklis Xylokastro",
+                    "logo": "https://media.api-sports.io/football/teams/15482.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 15264,
+                    "name": "Koronida Koiladas",
+                    "logo": "https://media.api-sports.io/football/teams/15264.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 1,
+                    "away": 0
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643973,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": 1603889100,
+                    "second": 1603892700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Gipedo Megala Kalyvia",
+                    "city": "Megala Kalyvia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15484,
+                    "name": "Megalon Kalyvion",
+                    "logo": "https://media.api-sports.io/football/teams/15484.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 12379,
+                    "name": "Atromitos Palamas",
+                    "logo": "https://media.api-sports.io/football/teams/12379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 643969,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-10-28T12:45:00+00:00",
+                "timestamp": 1603889100,
+                "periods": {
+                    "first": 1603889100,
+                    "second": 1603892700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Gipedo Melidoni Rethymni",
+                    "city": "Melidoni Rethymni"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15488,
+                    "name": "Talos Melidoniou",
+                    "logo": "https://media.api-sports.io/football/teams/15488.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 15229,
+                    "name": "Asteras Varis",
+                    "logo": "https://media.api-sports.io/football/teams/15229.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 8
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 8
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655798,
+                "referee": "A. Vatsios",
+                "timezone": "UTC",
+                "date": "2021-01-20T13:00:00+00:00",
+                "timestamp": 1611147600,
+                "periods": {
+                    "first": 1611147600,
+                    "second": 1611151200
+                },
+                "venue": {
+                    "id": 765,
+                    "name": "Stadio Harilaou Kleánthis Vikelídis",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655794,
+                "referee": "G. Vreskas",
+                "timezone": "UTC",
+                "date": "2021-01-20T13:00:00+00:00",
+                "timestamp": 1611147600,
+                "periods": {
+                    "first": 1611147600,
+                    "second": 1611151200
+                },
+                "venue": {
+                    "id": 1918,
+                    "name": "Panthessaliko Stadio",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655792,
+                "referee": "E. Gratsanis",
+                "timezone": "UTC",
+                "date": "2021-01-20T15:15:00+00:00",
+                "timestamp": 1611155700,
+                "periods": {
+                    "first": 1611155700,
+                    "second": 1611159300
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655802,
+                "referee": "K. Tsetsilas",
+                "timezone": "UTC",
+                "date": "2021-01-20T17:30:00+00:00",
+                "timestamp": 1611163800,
+                "periods": {
+                    "first": 1611163800,
+                    "second": 1611167400
+                },
+                "venue": {
+                    "id": 778,
+                    "name": "Stadio Panetolikou",
+                    "city": "Agrinio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655800,
+                "referee": "A. Tsakalidis",
+                "timezone": "UTC",
+                "date": "2021-01-20T19:30:00+00:00",
+                "timestamp": 1611171000,
+                "periods": {
+                    "first": 1611171000,
+                    "second": 1611174600
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Olympiako Stadio Spyros Louis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655796,
+                "referee": "S. Koubarakis",
+                "timezone": "UTC",
+                "date": "2021-01-21T17:30:00+00:00",
+                "timestamp": 1611250200,
+                "periods": {
+                    "first": 1611250200,
+                    "second": 1611253800
+                },
+                "venue": {
+                    "id": 781,
+                    "name": "Stadio Zosimades",
+                    "city": "Ioannina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655797,
+                "referee": "V. Fotias",
+                "timezone": "UTC",
+                "date": "2021-02-03T13:00:00+00:00",
+                "timestamp": 1612357200,
+                "periods": {
+                    "first": 1612357200,
+                    "second": 1612360800
+                },
+                "venue": {
+                    "id": 7804,
+                    "name": "Stadio Peristeriou",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655803,
+                "referee": "E. Gratsanis",
+                "timezone": "UTC",
+                "date": "2021-02-03T15:15:00+00:00",
+                "timestamp": 1612365300,
+                "periods": {
+                    "first": 1612365300,
+                    "second": 1612368900
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655793,
+                "referee": "A. Tsakalidis",
+                "timezone": "UTC",
+                "date": "2021-02-03T17:30:00+00:00",
+                "timestamp": 1612373400,
+                "periods": {
+                    "first": 1612373400,
+                    "second": 1612377000
+                },
+                "venue": {
+                    "id": 772,
+                    "name": "Stadio Alkazar",
+                    "city": "Larissa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655795,
+                "referee": "E. Manouhos",
+                "timezone": "UTC",
+                "date": "2021-02-04T13:00:00+00:00",
+                "timestamp": 1612443600,
+                "periods": {
+                    "first": 1612443600,
+                    "second": 1612447200
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655799,
+                "referee": "A. Sidiropoulos",
+                "timezone": "UTC",
+                "date": "2021-02-04T15:15:00+00:00",
+                "timestamp": 1612451700,
+                "periods": {
+                    "first": 1612451700,
+                    "second": 1612455300
+                },
+                "venue": {
+                    "id": 766,
+                    "name": "Stadio Theodoros Kolokotronis",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 655801,
+                "referee": "G. Tzovaras",
+                "timezone": "UTC",
+                "date": "2021-02-04T17:30:00+00:00",
+                "timestamp": 1612459800,
+                "periods": {
+                    "first": 1612459800,
+                    "second": 1612463400
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Georgios Kamaras",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 673889,
+                "referee": "V. Fotias",
+                "timezone": "UTC",
+                "date": "2021-02-10T15:00:00+00:00",
+                "timestamp": 1612969200,
+                "periods": {
+                    "first": 1612969200,
+                    "second": 1612972800
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Olympiako Stadio Spyros Louis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 673883,
+                "referee": "A. Vatsios",
+                "timezone": "UTC",
+                "date": "2021-02-10T17:00:00+00:00",
+                "timestamp": 1612976400,
+                "periods": {
+                    "first": 1612976400,
+                    "second": 1612980000
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 956,
+                    "name": "Lamia",
+                    "logo": "https://media.api-sports.io/football/teams/956.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 673887,
+                "referee": "D. Karantonis",
+                "timezone": "UTC",
+                "date": "2021-02-10T19:30:00+00:00",
+                "timestamp": 1612985400,
+                "periods": {
+                    "first": 1612985400,
+                    "second": 1612989000
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 673885,
+                "referee": "I. Papadopoulos",
+                "timezone": "UTC",
+                "date": "2021-02-18T13:00:00+00:00",
+                "timestamp": 1613653200,
+                "periods": {
+                    "first": 1613653200,
+                    "second": 1613656800
+                },
+                "venue": {
+                    "id": 778,
+                    "name": "Stadio Panetolikou",
+                    "city": "Agrinio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 673884,
+                "referee": "E. Manouhos",
+                "timezone": "UTC",
+                "date": "2021-03-03T16:00:00+00:00",
+                "timestamp": 1614787200,
+                "periods": {
+                    "first": 1614787200,
+                    "second": 1614790800
+                },
+                "venue": {
+                    "id": 771,
+                    "name": "Dimotiko Athlitiko Kentro Lamias",
+                    "city": "Lamia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 956,
+                    "name": "Lamia",
+                    "logo": "https://media.api-sports.io/football/teams/956.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 673886,
+                "referee": "K. Levnikov",
+                "timezone": "UTC",
+                "date": "2021-03-03T18:00:00+00:00",
+                "timestamp": 1614794400,
+                "periods": {
+                    "first": 1614794400,
+                    "second": 1614798000
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Stadio Apóstolos Nikolaidis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 673890,
+                "referee": "G. Tzovaras",
+                "timezone": "UTC",
+                "date": "2021-03-04T16:00:00+00:00",
+                "timestamp": 1614873600,
+                "periods": {
+                    "first": 1614873600,
+                    "second": 1614877200
+                },
+                "venue": {
+                    "id": 1918,
+                    "name": "Panthessaliko Stadio",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 673888,
+                "referee": "M. Gestranius",
+                "timezone": "UTC",
+                "date": "2021-03-04T18:00:00+00:00",
+                "timestamp": 1614880800,
+                "periods": {
+                    "first": 1614880800,
+                    "second": 1614884400
+                },
+                "venue": {
+                    "id": 765,
+                    "name": "Stadio Harilaou Kleánthis Vikelídis",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 686376,
+                "referee": "A. Treimanis",
+                "timezone": "UTC",
+                "date": "2021-04-07T15:00:00+00:00",
+                "timestamp": 1617807600,
+                "periods": {
+                    "first": 1617807600,
+                    "second": 1617811200
+                },
+                "venue": {
+                    "id": 781,
+                    "name": "Stadio Zosimades",
+                    "city": "Ioannina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 686378,
+                "referee": "G. Kabakov",
+                "timezone": "UTC",
+                "date": "2021-04-07T17:00:00+00:00",
+                "timestamp": 1617814800,
+                "periods": {
+                    "first": 1617814800,
+                    "second": 1617818400
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Olympiako Stadio Spyros Louis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 686377,
+                "referee": "P. Raczkowski",
+                "timezone": "UTC",
+                "date": "2021-04-28T16:00:00+00:00",
+                "timestamp": 1619625600,
+                "periods": {
+                    "first": 1619625600,
+                    "second": 1619629200
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 686379,
+                "referee": "D. Doveri",
+                "timezone": "UTC",
+                "date": "2021-04-29T16:00:00+00:00",
+                "timestamp": 1619712000,
+                "periods": {
+                    "first": 1619712000,
+                    "second": 1619715600
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 700886,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2021-05-22T18:00:00+00:00",
+                "timestamp": 1621706400,
+                "periods": {
+                    "first": 1621706400,
+                    "second": 1621710000
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Olympiako Stadio Spyros Louis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2020,
+                "round": "Final",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

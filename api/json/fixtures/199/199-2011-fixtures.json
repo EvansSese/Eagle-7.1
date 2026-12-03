@@ -1,0 +1,3935 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "season": "2011",
+        "league": "199"
+    },
+    "errors": [],
+    "results": 56,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 553065,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-09T12:15:00+00:00",
+                "timestamp": 1320840900,
+                "periods": {
+                    "first": 1320840900,
+                    "second": 1320844500
+                },
+                "venue": {
+                    "id": 3826,
+                    "name": "Dimotiko Stadio Tsaritsanis G. Mitsibonas",
+                    "city": "Tsaritsani"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5058,
+                    "name": "Oikonomos",
+                    "logo": "https://media.api-sports.io/football/teams/5058.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 5066,
+                    "name": "Tilikratis",
+                    "logo": "https://media.api-sports.io/football/teams/5066.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "penalty": {
+                    "home": 5,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553064,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-09T12:15:00+00:00",
+                "timestamp": 1320840900,
+                "periods": {
+                    "first": 1320840900,
+                    "second": 1320844500
+                },
+                "venue": {
+                    "id": 8630,
+                    "name": "Dimotiko Gipedo Rouf",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13931,
+                    "name": "PAO Rouf",
+                    "logo": "https://media.api-sports.io/football/teams/13931.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2088,
+                    "name": "Chania",
+                    "logo": "https://media.api-sports.io/football/teams/2088.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553066,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-09T15:00:00+00:00",
+                "timestamp": 1320850800,
+                "periods": {
+                    "first": 1320850800,
+                    "second": 1320854400
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Georgios Kamaras",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 12414,
+                    "name": "Paniliakos",
+                    "logo": "https://media.api-sports.io/football/teams/12414.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553067,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-09T15:30:00+00:00",
+                "timestamp": 1320852600,
+                "periods": {
+                    "first": 1320852600,
+                    "second": 1320856200
+                },
+                "venue": {
+                    "id": 8614,
+                    "name": "Dimotiko Stadio Magoulas",
+                    "city": "Magoula"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13915,
+                    "name": "Asteras Magoula",
+                    "logo": "https://media.api-sports.io/football/teams/13915.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 6304,
+                    "name": "Ilisiakos",
+                    "logo": "https://media.api-sports.io/football/teams/6304.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553068,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-13T12:15:00+00:00",
+                "timestamp": 1321186500,
+                "periods": {
+                    "first": 1321186500,
+                    "second": 1321190100
+                },
+                "venue": {
+                    "id": 2734,
+                    "name": "Dimotiko Stadio Serron",
+                    "city": "Serres"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13911,
+                    "name": "Ethnikos Gazoros",
+                    "logo": "https://media.api-sports.io/football/teams/13911.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 13928,
+                    "name": "Aetos Skydra",
+                    "logo": "https://media.api-sports.io/football/teams/13928.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553046,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-22T12:00:00+00:00",
+                "timestamp": 1321963200,
+                "periods": {
+                    "first": 1321963200,
+                    "second": 1321966800
+                },
+                "venue": {
+                    "id": 3826,
+                    "name": "Dimotiko Stadio Tsaritsanis G. Mitsibonas",
+                    "city": "Tsaritsani"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5058,
+                    "name": "Oikonomos",
+                    "logo": "https://media.api-sports.io/football/teams/5058.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "penalty": {
+                    "home": 4,
+                    "away": 5
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553047,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-22T12:00:00+00:00",
+                "timestamp": 1321963200,
+                "periods": {
+                    "first": 1321963200,
+                    "second": 1321966800
+                },
+                "venue": {
+                    "id": 8623,
+                    "name": "Dimotiko Stadio Nikaias",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13924,
+                    "name": "Proodeftiki",
+                    "logo": "https://media.api-sports.io/football/teams/13924.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 5043,
+                    "name": "Giannitsa",
+                    "logo": "https://media.api-sports.io/football/teams/5043.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553048,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-22T17:00:00+00:00",
+                "timestamp": 1321981200,
+                "periods": {
+                    "first": 1321981200,
+                    "second": 1321984800
+                },
+                "venue": {
+                    "id": 762,
+                    "name": "Stadio Kalamarias",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2102,
+                    "name": "Apollon Pontou",
+                    "logo": "https://media.api-sports.io/football/teams/2102.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 13919,
+                    "name": "Anagennisi Epanomis",
+                    "logo": "https://media.api-sports.io/football/teams/13919.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553052,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T12:00:00+00:00",
+                "timestamp": 1322049600,
+                "periods": {
+                    "first": 1322049600,
+                    "second": 1322053200
+                },
+                "venue": {
+                    "id": 3817,
+                    "name": "Gipedo Messiniakos",
+                    "city": "Kalamata"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5046,
+                    "name": "Kalamata",
+                    "logo": "https://media.api-sports.io/football/teams/5046.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 13912,
+                    "name": "Fokikos",
+                    "logo": "https://media.api-sports.io/football/teams/13912.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 3,
+                    "away": 0
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553055,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T12:00:00+00:00",
+                "timestamp": 1322049600,
+                "periods": {
+                    "first": 1322049600,
+                    "second": 1322053200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Pantelis Magoulas",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 13926,
+                    "name": "Thrasyvoulos",
+                    "logo": "https://media.api-sports.io/football/teams/13926.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553051,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T12:00:00+00:00",
+                "timestamp": 1322049600,
+                "periods": {
+                    "first": 1322049600,
+                    "second": 1322053200
+                },
+                "venue": {
+                    "id": 4680,
+                    "name": "Dimotiko Stadio Zakynthos",
+                    "city": "Zakynthos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 6326,
+                    "name": "Zakynthos",
+                    "logo": "https://media.api-sports.io/football/teams/6326.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12384,
+                    "name": "Pierikos",
+                    "logo": "https://media.api-sports.io/football/teams/12384.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553057,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T12:00:00+00:00",
+                "timestamp": 1322049600,
+                "periods": {
+                    "first": 1322049600,
+                    "second": 1322053200
+                },
+                "venue": {
+                    "id": 8613,
+                    "name": "Dimotiko Stadio Tyrnavos",
+                    "city": "Tyrnavos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13914,
+                    "name": "Tyrnavos",
+                    "logo": "https://media.api-sports.io/football/teams/13914.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 961,
+                    "name": "Veria",
+                    "logo": "https://media.api-sports.io/football/teams/961.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553053,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T12:00:00+00:00",
+                "timestamp": 1322049600,
+                "periods": {
+                    "first": 1322049600,
+                    "second": 1322053200
+                },
+                "venue": {
+                    "id": 8615,
+                    "name": "Gipedo Ellinikou",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13916,
+                    "name": "Glyfadas",
+                    "logo": "https://media.api-sports.io/football/teams/13916.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2087,
+                    "name": "AEL Kallonis",
+                    "logo": "https://media.api-sports.io/football/teams/2087.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "penalty": {
+                    "home": 4,
+                    "away": 5
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553049,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T12:00:00+00:00",
+                "timestamp": 1322049600,
+                "periods": {
+                    "first": 1322049600,
+                    "second": 1322053200
+                },
+                "venue": {
+                    "id": 8616,
+                    "name": "Gipedo Vataniakos",
+                    "city": "Katerini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13917,
+                    "name": "Vataniakos",
+                    "logo": "https://media.api-sports.io/football/teams/13917.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2093,
+                    "name": "Agrotikos Asteras",
+                    "logo": "https://media.api-sports.io/football/teams/2093.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553050,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T12:00:00+00:00",
+                "timestamp": 1322049600,
+                "periods": {
+                    "first": 1322049600,
+                    "second": 1322053200
+                },
+                "venue": {
+                    "id": 8619,
+                    "name": "Gipedo Kranoulas Dimos Peramatos",
+                    "city": "Kranoula"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13920,
+                    "name": "Doxa Kranoulas",
+                    "logo": "https://media.api-sports.io/football/teams/13920.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2106,
+                    "name": "Panachaiki FC",
+                    "logo": "https://media.api-sports.io/football/teams/2106.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "penalty": {
+                    "home": 3,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553056,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T12:00:00+00:00",
+                "timestamp": 1322049600,
+                "periods": {
+                    "first": 1322049600,
+                    "second": 1322053200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Dimotiko Stadio Skydras",
+                    "city": "Skydra"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13928,
+                    "name": "Aetos Skydra",
+                    "logo": "https://media.api-sports.io/football/teams/13928.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 13913,
+                    "name": "Iraklis Psachna",
+                    "logo": "https://media.api-sports.io/football/teams/13913.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553054,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T12:00:00+00:00",
+                "timestamp": 1322049600,
+                "periods": {
+                    "first": 1322049600,
+                    "second": 1322053200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Dimotiko Stadio Irakleias",
+                    "city": "Iraklia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13929,
+                    "name": "M. Alexandros Irakleia",
+                    "logo": "https://media.api-sports.io/football/teams/13929.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 13921,
+                    "name": "Ethnikos Asteras",
+                    "logo": "https://media.api-sports.io/football/teams/13921.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553058,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T13:00:00+00:00",
+                "timestamp": 1322053200,
+                "periods": {
+                    "first": 1322053200,
+                    "second": 1322056800
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13925,
+                    "name": "Rouvas",
+                    "logo": "https://media.api-sports.io/football/teams/13925.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553059,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T15:00:00+00:00",
+                "timestamp": 1322060400,
+                "periods": {
+                    "first": 1322060400,
+                    "second": 1322064000
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Georgios Kamaras",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2090,
+                    "name": "Panthrakikos",
+                    "logo": "https://media.api-sports.io/football/teams/2090.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553060,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T15:00:00+00:00",
+                "timestamp": 1322060400,
+                "periods": {
+                    "first": 1322060400,
+                    "second": 1322064000
+                },
+                "venue": {
+                    "id": 2736,
+                    "name": "Dimotiko Athlitiko Kentro Elefsinas",
+                    "city": "Elefsina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13915,
+                    "name": "Asteras Magoula",
+                    "logo": "https://media.api-sports.io/football/teams/13915.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": 2,
+                    "away": 4
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553061,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-23T15:00:00+00:00",
+                "timestamp": 1322060400,
+                "periods": {
+                    "first": 1322060400,
+                    "second": 1322064000
+                },
+                "venue": {
+                    "id": 7907,
+                    "name": "Stadio Katerinis",
+                    "city": "Katerini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13927,
+                    "name": "AEP Iraklis",
+                    "logo": "https://media.api-sports.io/football/teams/13927.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 13918,
+                    "name": "Vyzas",
+                    "logo": "https://media.api-sports.io/football/teams/13918.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553062,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-24T12:00:00+00:00",
+                "timestamp": 1322136000,
+                "periods": {
+                    "first": 1322136000,
+                    "second": 1322139600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Dimotiko Stadio",
+                    "city": "Anagennisi"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13930,
+                    "name": "Odysseas Anagennisi",
+                    "logo": "https://media.api-sports.io/football/teams/13930.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 3,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553063,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-11-24T12:00:00+00:00",
+                "timestamp": 1322136000,
+                "periods": {
+                    "first": 1322136000,
+                    "second": 1322139600
+                },
+                "venue": {
+                    "id": 8630,
+                    "name": "Dimotiko Gipedo Rouf",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13931,
+                    "name": "PAO Rouf",
+                    "logo": "https://media.api-sports.io/football/teams/13931.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 7510,
+                    "name": "Diagoras",
+                    "logo": "https://media.api-sports.io/football/teams/7510.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 2,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553044,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-12-07T12:00:00+00:00",
+                "timestamp": 1323259200,
+                "periods": {
+                    "first": 1323259200,
+                    "second": 1323262800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Dimotiko Stadio Skydras",
+                    "city": "Skydra"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13928,
+                    "name": "Aetos Skydra",
+                    "logo": "https://media.api-sports.io/football/teams/13928.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12384,
+                    "name": "Pierikos",
+                    "logo": "https://media.api-sports.io/football/teams/12384.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553045,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2011-12-07T14:00:00+00:00",
+                "timestamp": 1323266400,
+                "periods": {
+                    "first": 1323266400,
+                    "second": 1323270000
+                },
+                "venue": {
+                    "id": 2732,
+                    "name": "Stadio Kallitheas Grigóris Lamprákis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 961,
+                    "name": "Veria",
+                    "logo": "https://media.api-sports.io/football/teams/961.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553028,
+                "referee": "I. Delfakis",
+                "timezone": "UTC",
+                "date": "2011-12-20T12:00:00+00:00",
+                "timestamp": 1324382400,
+                "periods": {
+                    "first": 1324382400,
+                    "second": 1324386000
+                },
+                "venue": {
+                    "id": 2737,
+                    "name": "Gipedo Evosmou",
+                    "city": "Evosmos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2093,
+                    "name": "Agrotikos Asteras",
+                    "logo": "https://media.api-sports.io/football/teams/2093.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553029,
+                "referee": "I. Papadopoulos",
+                "timezone": "UTC",
+                "date": "2011-12-20T13:00:00+00:00",
+                "timestamp": 1324386000,
+                "periods": {
+                    "first": 1324386000,
+                    "second": 1324389600
+                },
+                "venue": {
+                    "id": 2738,
+                    "name": "Stadio Municipal",
+                    "city": "Mytilene"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2087,
+                    "name": "AEL Kallonis",
+                    "logo": "https://media.api-sports.io/football/teams/2087.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553030,
+                "referee": "D. Kalopoulos",
+                "timezone": "UTC",
+                "date": "2011-12-20T15:00:00+00:00",
+                "timestamp": 1324393200,
+                "periods": {
+                    "first": 1324393200,
+                    "second": 1324396800
+                },
+                "venue": {
+                    "id": 7907,
+                    "name": "Stadio Katerinis",
+                    "city": "Katerini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13927,
+                    "name": "AEP Iraklis",
+                    "logo": "https://media.api-sports.io/football/teams/13927.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553031,
+                "referee": "G. Ditsos",
+                "timezone": "UTC",
+                "date": "2011-12-20T16:00:00+00:00",
+                "timestamp": 1324396800,
+                "periods": {
+                    "first": 1324396800,
+                    "second": 1324400400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Dimotiko Stadio Fylis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13926,
+                    "name": "Thrasyvoulos",
+                    "logo": "https://media.api-sports.io/football/teams/13926.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "penalty": {
+                    "home": 5,
+                    "away": 3
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553033,
+                "referee": "G. Kominis",
+                "timezone": "UTC",
+                "date": "2011-12-21T12:00:00+00:00",
+                "timestamp": 1324468800,
+                "periods": {
+                    "first": 1324468800,
+                    "second": 1324472400
+                },
+                "venue": {
+                    "id": 8618,
+                    "name": "Stadio Nikos Sarafis",
+                    "city": "Epanomi"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13919,
+                    "name": "Anagennisi Epanomis",
+                    "logo": "https://media.api-sports.io/football/teams/13919.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553032,
+                "referee": "T. Mitsi",
+                "timezone": "UTC",
+                "date": "2011-12-21T12:00:00+00:00",
+                "timestamp": 1324468800,
+                "periods": {
+                    "first": 1324468800,
+                    "second": 1324472400
+                },
+                "venue": {
+                    "id": 8623,
+                    "name": "Dimotiko Stadio Nikaias",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13924,
+                    "name": "Proodeftiki",
+                    "logo": "https://media.api-sports.io/football/teams/13924.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 5
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553034,
+                "referee": "S. Tritsonis",
+                "timezone": "UTC",
+                "date": "2011-12-21T13:30:00+00:00",
+                "timestamp": 1324474200,
+                "periods": {
+                    "first": 1324474200,
+                    "second": 1324477800
+                },
+                "venue": {
+                    "id": 2734,
+                    "name": "Dimotiko Stadio Serron",
+                    "city": "Serres"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2105,
+                    "name": "Ergotelis",
+                    "logo": "https://media.api-sports.io/football/teams/2105.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553036,
+                "referee": "C. Kalogeropoulos",
+                "timezone": "UTC",
+                "date": "2011-12-21T14:00:00+00:00",
+                "timestamp": 1324476000,
+                "periods": {
+                    "first": 1324476000,
+                    "second": 1324479600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Maleme",
+                    "city": "Maleme"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2111,
+                    "name": "AOK Kerkyra",
+                    "logo": "https://media.api-sports.io/football/teams/2111.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553035,
+                "referee": "C. Mitsios",
+                "timezone": "UTC",
+                "date": "2011-12-21T14:00:00+00:00",
+                "timestamp": 1324476000,
+                "periods": {
+                    "first": 1324476000,
+                    "second": 1324479600
+                },
+                "venue": {
+                    "id": 2732,
+                    "name": "Stadio Kallitheas Grigóris Lamprákis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2104,
+                    "name": "Doxa Dramas",
+                    "logo": "https://media.api-sports.io/football/teams/2104.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553037,
+                "referee": "A. Koutsiaftis",
+                "timezone": "UTC",
+                "date": "2011-12-21T14:00:00+00:00",
+                "timestamp": 1324476000,
+                "periods": {
+                    "first": 1324476000,
+                    "second": 1324479600
+                },
+                "venue": {
+                    "id": 20340,
+                    "name": "Stadio Kaisarianis Michalis Kritikopoulos",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13921,
+                    "name": "Ethnikos Asteras",
+                    "logo": "https://media.api-sports.io/football/teams/13921.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553038,
+                "referee": "A. Koutsiaftis",
+                "timezone": "UTC",
+                "date": "2011-12-21T15:00:00+00:00",
+                "timestamp": 1324479600,
+                "periods": {
+                    "first": 1324479600,
+                    "second": 1324483200
+                },
+                "venue": {
+                    "id": 7907,
+                    "name": "Stadio Katerinis",
+                    "city": "Katerini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12384,
+                    "name": "Pierikos",
+                    "logo": "https://media.api-sports.io/football/teams/12384.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553039,
+                "referee": "P. Konstantineas",
+                "timezone": "UTC",
+                "date": "2011-12-21T16:00:00+00:00",
+                "timestamp": 1324483200,
+                "periods": {
+                    "first": 1324483200,
+                    "second": 1324486800
+                },
+                "venue": {
+                    "id": 772,
+                    "name": "AEL Arena",
+                    "city": "Larissa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": 9,
+                    "away": 10
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553040,
+                "referee": "G. Liahoudis",
+                "timezone": "UTC",
+                "date": "2011-12-22T12:05:00+00:00",
+                "timestamp": 1324555500,
+                "periods": {
+                    "first": 1324555500,
+                    "second": 1324559100
+                },
+                "venue": {
+                    "id": 5452,
+                    "name": "Stadio Diagora",
+                    "city": "Rodos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 7510,
+                    "name": "Diagoras",
+                    "logo": "https://media.api-sports.io/football/teams/7510.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553041,
+                "referee": "G. Daskalopoulos",
+                "timezone": "UTC",
+                "date": "2011-12-22T13:00:00+00:00",
+                "timestamp": 1324558800,
+                "periods": {
+                    "first": 1324558800,
+                    "second": 1324562400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Dimotiko Stadio Paralias",
+                    "city": "Kalamata"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5046,
+                    "name": "Kalamata",
+                    "logo": "https://media.api-sports.io/football/teams/5046.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553042,
+                "referee": "A. Kakos",
+                "timezone": "UTC",
+                "date": "2011-12-22T14:00:00+00:00",
+                "timestamp": 1324562400,
+                "periods": {
+                    "first": 1324562400,
+                    "second": 1324566000
+                },
+                "venue": {
+                    "id": 777,
+                    "name": "Stadio Kostas Davourlis",
+                    "city": "Patras"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2106,
+                    "name": "Panachaiki FC",
+                    "logo": "https://media.api-sports.io/football/teams/2106.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553043,
+                "referee": "A. Pappas",
+                "timezone": "UTC",
+                "date": "2011-12-22T17:00:00+00:00",
+                "timestamp": 1324573200,
+                "periods": {
+                    "first": 1324573200,
+                    "second": 1324576800
+                },
+                "venue": {
+                    "id": 2735,
+                    "name": "OPAP-Dimotiko Gipedo Komotinis",
+                    "city": "Komotini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "16th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2090,
+                    "name": "Panthrakikos",
+                    "logo": "https://media.api-sports.io/football/teams/2090.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553020,
+                "referee": "S. Tritsonis",
+                "timezone": "UTC",
+                "date": "2012-01-11T12:00:00+00:00",
+                "timestamp": 1326283200,
+                "periods": {
+                    "first": 1326283200,
+                    "second": 1326286800
+                },
+                "venue": {
+                    "id": 776,
+                    "name": "Stadio Kerkyras",
+                    "city": "Corfu"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "8th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2111,
+                    "name": "AOK Kerkyra",
+                    "logo": "https://media.api-sports.io/football/teams/2111.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2104,
+                    "name": "Doxa Dramas",
+                    "logo": "https://media.api-sports.io/football/teams/2104.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553021,
+                "referee": "P. Konstantineas",
+                "timezone": "UTC",
+                "date": "2012-01-11T14:00:00+00:00",
+                "timestamp": 1326290400,
+                "periods": {
+                    "first": 1326290400,
+                    "second": 1326294000
+                },
+                "venue": {
+                    "id": 781,
+                    "name": "Stadio Zosimades",
+                    "city": "Ioannina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "8th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553022,
+                "referee": "G. Kominis",
+                "timezone": "UTC",
+                "date": "2012-01-11T17:00:00+00:00",
+                "timestamp": 1326301200,
+                "periods": {
+                    "first": 1326301200,
+                    "second": 1326304800
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "8th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 13926,
+                    "name": "Thrasyvoulos",
+                    "logo": "https://media.api-sports.io/football/teams/13926.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553023,
+                "referee": "A. Kakos",
+                "timezone": "UTC",
+                "date": "2012-01-11T19:00:00+00:00",
+                "timestamp": 1326308400,
+                "periods": {
+                    "first": 1326308400,
+                    "second": 1326312000
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Néas Smírnis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "8th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": 4,
+                    "away": 3
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553024,
+                "referee": "A. Sidiropoulos",
+                "timezone": "UTC",
+                "date": "2012-01-12T18:00:00+00:00",
+                "timestamp": 1326391200,
+                "periods": {
+                    "first": 1326391200,
+                    "second": 1326394800
+                },
+                "venue": {
+                    "id": 7804,
+                    "name": "Stadio Peristeriou",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "8th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553025,
+                "referee": "D. Kirkos",
+                "timezone": "UTC",
+                "date": "2012-01-17T16:00:00+00:00",
+                "timestamp": 1326816000,
+                "periods": {
+                    "first": 1326816000,
+                    "second": 1326819600
+                },
+                "venue": {
+                    "id": 784,
+                    "name": "Xanthi FC Arena",
+                    "city": "Pigadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "8th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553026,
+                "referee": "A. Giachos",
+                "timezone": "UTC",
+                "date": "2012-01-18T18:00:00+00:00",
+                "timestamp": 1326909600,
+                "periods": {
+                    "first": 1326909600,
+                    "second": 1326913200
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "8th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553027,
+                "referee": "I. Spathas",
+                "timezone": "UTC",
+                "date": "2012-01-19T16:00:00+00:00",
+                "timestamp": 1326988800,
+                "periods": {
+                    "first": 1326988800,
+                    "second": 1326992400
+                },
+                "venue": {
+                    "id": 778,
+                    "name": "Stadio Panetolikou",
+                    "city": "Agrinio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "8th Finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553016,
+                "referee": "G. Kominis",
+                "timezone": "UTC",
+                "date": "2012-01-25T15:00:00+00:00",
+                "timestamp": 1327503600,
+                "periods": {
+                    "first": 1327503600,
+                    "second": 1327507200
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553017,
+                "referee": "A. Aretopoulos",
+                "timezone": "UTC",
+                "date": "2012-01-25T18:00:00+00:00",
+                "timestamp": 1327514400,
+                "periods": {
+                    "first": 1327514400,
+                    "second": 1327518000
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553018,
+                "referee": "I. Delfakis",
+                "timezone": "UTC",
+                "date": "2012-02-22T14:00:00+00:00",
+                "timestamp": 1329919200,
+                "periods": {
+                    "first": 1329919200,
+                    "second": 1329922800
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553019,
+                "referee": "G. Daskalopoulos",
+                "timezone": "UTC",
+                "date": "2012-02-22T17:00:00+00:00",
+                "timestamp": 1329930000,
+                "periods": {
+                    "first": 1329930000,
+                    "second": 1329933600
+                },
+                "venue": {
+                    "id": 766,
+                    "name": "Stadio Theodoros Kolokotronis",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2111,
+                    "name": "AOK Kerkyra",
+                    "logo": "https://media.api-sports.io/football/teams/2111.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553014,
+                "referee": "A. Giachos",
+                "timezone": "UTC",
+                "date": "2012-03-21T17:00:00+00:00",
+                "timestamp": 1332349200,
+                "periods": {
+                    "first": 1332349200,
+                    "second": 1332352800
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553013,
+                "referee": "A. Kakos",
+                "timezone": "UTC",
+                "date": "2012-04-04T13:30:00+00:00",
+                "timestamp": 1333546200,
+                "periods": {
+                    "first": 1333546200,
+                    "second": 1333549800
+                },
+                "venue": {
+                    "id": 766,
+                    "name": "Stadio Theodoros Kolokotronis",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 553015,
+                "referee": "I. Spathas",
+                "timezone": "UTC",
+                "date": "2012-04-04T16:00:00+00:00",
+                "timestamp": 1333555200,
+                "periods": {
+                    "first": 1333555200,
+                    "second": 1333558800
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2011,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

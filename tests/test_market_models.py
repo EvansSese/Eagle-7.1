@@ -264,6 +264,34 @@ class MarketModelTests(unittest.TestCase):
             self.assertEqual(len(prediction), 6)
             self.assertEqual(sequences["home_history"].shape[0], 6)
 
+    def test_sequence_and_prediction_alignment_strip_team_whitespace(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            country, dataset = create_databases(root)
+            with duckdb.connect(str(country)) as con:
+                con.execute('UPDATE "39-2020-fixtures" SET home_team = ? WHERE fixture_id IN (1, 31)', [" B "])
+                con.execute('UPDATE "39-2020-fixtures" SET away_team = ? WHERE fixture_id IN (2, 32)', [" B "])
+            with duckdb.connect(str(dataset)) as con:
+                con.execute('UPDATE "39-training-dataset" SET home_team = ? WHERE fixture_id = 1', [" B "])
+                con.execute('UPDATE "39-training-dataset" SET away_team = ? WHERE fixture_id = 2', [" B "])
+                con.execute('UPDATE "39-prediction-dataset" SET home_team = ? WHERE fixture_id = 31', [" B "])
+                con.execute('UPDATE "39-prediction-dataset" SET away_team = ? WHERE fixture_id = 32', [" B "])
+            frames = market.load_splits(dataset, 39)
+            self.assertEqual(len(market.sequence_splits(country, 39, frames)), 3)
+            prediction, sequences = market._load_prediction_data(dataset, country, 39)
+            self.assertEqual(len(prediction), 6)
+            self.assertEqual(sequences["home_history"].shape[0], 6)
+            frames[0].loc[0, "home_team"] = "Different team"
+            with self.assertRaisesRegex(ValueError, "differ in home_team"):
+                market.sequence_splits(country, 39, frames)
+            frames[0].loc[0, "home_team"] = None
+            with self.assertRaisesRegex(ValueError, "differ in home_team"):
+                market.sequence_splits(country, 39, frames)
+            with duckdb.connect(str(dataset)) as con:
+                con.execute('UPDATE "39-prediction-dataset" SET away_team = ? WHERE fixture_id = 32', ["Different team"])
+            with self.assertRaisesRegex(ValueError, "differ in away_team"):
+                market._load_prediction_data(dataset, country, 39)
+
     def test_progressive_predictions_replacement_and_rollback(self):
         from app import server
         from sklearn.ensemble import RandomForestClassifier
@@ -325,7 +353,19 @@ class MarketModelTests(unittest.TestCase):
                 con.execute('UPDATE "39-dataset-metadata" SET preparation_id = ?', ["new-generation"])
             with patch.object(server, "_read_league", return_value={"country_name": "England"}), \
                  patch.object(server, "get_dataset_database_path", return_value=dataset):
-                self.assertEqual(server.get_market_predictions(39)["predictions"], [])
+                self.assertEqual({r["target"] for r in server.get_market_predictions(39)["predictions"]},
+                                 {"result", "btts"})
+            with duckdb.connect(str(dataset)) as con:
+                con.execute('DELETE FROM "39-market-predictions"')
+            refreshed = market.predict_market_models(39, dataset, country)
+            self.assertEqual({m["target"] for m in refreshed["models"]}, {"result", "btts"})
+            with patch.object(server, "_read_league", return_value={"country_name": "England"}), \
+                 patch.object(server, "get_dataset_database_path", return_value=dataset):
+                rows = server.get_market_predictions(39)["predictions"]
+            self.assertEqual({r["target"] for r in rows}, {"result", "btts"})
+            market.predict_market_models(39, dataset, country)
+            with duckdb.connect(str(dataset)) as con:
+                self.assertEqual(con.execute('SELECT count(*) FROM "39-market-predictions"').fetchone()[0], len(rows))
 
     def test_derived_under_and_missing_result_class(self):
         row = market._prediction_rows("run", "over_2_5", [1], np.array([[0.3, 0.7]]),

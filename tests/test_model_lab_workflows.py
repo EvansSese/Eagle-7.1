@@ -162,7 +162,7 @@ class ModelLabWorkflowTests(unittest.TestCase):
         self.assertEqual(self.jobs["job"]["league_workflow_states"][2]["process"], "completed")
         self.assertEqual(self.jobs["job"]["status"], "completed")
 
-    def test_multi_league_fetch_failure_prevents_processing(self):
+    def test_failing_league_is_skipped_and_others_continue(self):
         self.jobs["job"] = {
             "status": "running", "workflow_states": {"fetch": "queued", "process": "queued"},
             "workflow_results": {},
@@ -176,11 +176,33 @@ class ModelLabWorkflowTests(unittest.TestCase):
 
         with patch.object(server, "_run_model_job", side_effect=run):
             server._run_model_workflow_batch("job", ["fetch", "process"], 1, 2024,
+                                             True, True, [(1, 2024), (2, 2025), (3, 2025)])
+        job = self.jobs["job"]
+        self.assertEqual(calls, [("fetch", 1), ("fetch", 2), ("fetch", 3), ("process", 1), ("process", 3)])
+        self.assertEqual(job["status"], "completed")
+        self.assertEqual([(s["league_id"], s["action"]) for s in job["skipped_leagues"]], [(2, "fetch")])
+        self.assertEqual(job["league_workflow_states"][2], {"fetch": "failed", "process": "skipped"})
+        self.assertEqual(job["league_workflow_states"][3]["process"], "completed")
+        self.assertIn("#2", job["message"])
+
+    def test_batch_fails_when_every_league_is_skipped(self):
+        self.jobs["job"] = {
+            "status": "running", "workflow_states": {"fetch": "queued", "process": "queued"},
+            "workflow_results": {},
+        }
+        calls = []
+
+        def run(job_id, action, league_id, season, **kwargs):
+            calls.append(action)
+            server._update_model_job(job_id, message="boom")
+            return False
+
+        with patch.object(server, "_run_model_job", side_effect=run):
+            server._run_model_workflow_batch("job", ["fetch", "process"], 1, 2024,
                                              True, True, [(1, 2024), (2, 2025)])
-        self.assertEqual(calls, [("fetch", 1), ("fetch", 2)])
+        self.assertEqual(calls, ["fetch", "fetch"])
         self.assertEqual(self.jobs["job"]["status"], "failed")
-        self.assertEqual(self.jobs["job"]["league_workflow_states"][1]["fetch"], "completed")
-        self.assertEqual(self.jobs["job"]["league_workflow_states"][2]["fetch"], "failed")
+        self.assertEqual(len(self.jobs["job"]["skipped_leagues"]), 2)
 
     def test_run_all_cards_match_backend_workflow_order(self):
         class WorkflowParser(HTMLParser):
@@ -197,7 +219,7 @@ class ModelLabWorkflowTests(unittest.TestCase):
         template = Path(server.__file__).parent / "templates" / "index.html"
         parser.feed(template.read_text(encoding="utf-8"))
         self.assertEqual(parser.actions, list(server.MODEL_WORKFLOW_ACTIONS))
-        self.assertEqual(len(parser.actions), 7)
+        self.assertEqual(len(parser.actions), 8)
 
     def test_market_workflow_invokes_chronological_trainer(self):
         from training import market_models
@@ -343,6 +365,33 @@ class ModelLabWorkflowTests(unittest.TestCase):
                 self.assertEqual(prepare_dataset.get_league_details(39, path), ([2024], "England"))
                 with database_connection(path, read_only=True) as reader:
                     self.assertEqual(reader.execute("SELECT COUNT(*) FROM leagues").fetchone()[0], 1)
+
+    def test_readiness_summary_is_created_on_demand_and_reused(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            league_db = root / "leagues.ddb"
+            country_db = root / "leagues" / "England.ddb"
+            (root / "datasets").mkdir()
+            country_db.parent.mkdir()
+            with duckdb.connect(str(league_db)) as connection:
+                connection.execute(
+                    "CREATE TABLE leagues (league_id INTEGER, league_name VARCHAR, "
+                    "country_name VARCHAR, seasons INTEGER[])"
+                )
+                connection.execute("INSERT INTO leagues VALUES (39, 'League', 'England', [2024])")
+            with duckdb.connect(str(country_db)) as connection:
+                connection.execute('CREATE TABLE "39-2024-points" (x INTEGER)')
+
+            first = server.get_league_readiness(39, league_db)
+            self.assertEqual(first["feature_tables"], {"available": 1, "total": 20})
+            with duckdb.connect(str(country_db)) as connection:
+                self.assertEqual(
+                    connection.execute('SELECT count(*) FROM "39-readiness-summary"').fetchone()[0], 1)
+                connection.execute('CREATE TABLE "39-2024-goals" (x INTEGER)')
+            with patch.object(server, "get_model_lab_status", side_effect=AssertionError):
+                self.assertEqual(server.get_league_readiness(39, league_db), first)
+            server.refresh_league_readiness(39, league_db)
+            self.assertEqual(server.get_league_readiness(39, league_db)["feature_tables"]["available"], 2)
 
     def test_status_and_processing_can_overlap_in_both_connection_orders(self):
         with tempfile.TemporaryDirectory() as directory:

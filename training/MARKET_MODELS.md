@@ -60,6 +60,10 @@ prediction dataset, even fixtures already played. Model Lab displays these
 predictions while the remaining models train. The Predictions screen displays
 the current-season saved markets on each fixture and refreshes them while
 open; it does not use legacy ensemble models for chronological datasets.
+Round accuracy badges and fixture indicators evaluate saved result picks
+against full-time scores. Double chance uses the highest of the saved 1X, X2
+and 12 probabilities. These counts can include predictions generated after
+kickoff, so they are not necessarily an evaluation of pre-match forecasts.
 Double-chance and under
 probabilities are included alongside the corresponding result and over
 probabilities. The prediction dataset must have unique fixture IDs and valid
@@ -69,10 +73,14 @@ Each market appends its selected model and validation/test metrics to
 `<league>-market-model-runs`, candidate validation scores to
 `<league>-market-model-candidates`, and predictions to
 `<league>-market-predictions` in the datasets database. Model Lab and
-`GET /api/market-predictions?league_id=39` display only predictions from the
-current dataset preparation. Re-preparing datasets invalidates the displayed
-predictions until markets are retrained. A dataset change during training
-causes publication to fail rather than associate predictions with new data.
+`GET /api/market-predictions?league_id=39` display the latest model per market.
+Models are trained on completed seasons only, so reprocessing or re-preparing
+datasets does not invalidate them. Run **Predict with trained market models**
+(`predict-market-models`, or `training.market_models.predict_market_models`) to
+refresh current-season predictions from the saved artifacts without retraining.
+It fails clearly if a model needs features missing from the prepared dataset,
+in which case retrain. A dataset change during training still causes
+publication to fail rather than associate a model with new data.
 
 Each current model is stored as
 `storage\trained_market_models\v4\<league_id>\<target>.joblib`, replacing the

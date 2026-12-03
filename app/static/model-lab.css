@@ -2,7 +2,22 @@
 .model-league-panel { display: flex; min-width: 0; min-height: 460px; max-height: calc(100vh - 220px); flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); box-shadow: 0 2px 6px #1c332109; }
 .model-league-panel .pane-heading { min-height: 61px; }
 .model-league-panel .pane-search { margin-top: 9px; }
-.model-league-tree { flex: 1 1 auto; }
+.model-league-tree { flex: 1 1 auto; min-height: 120px; }
+.model-selected-leagues { flex: 0 0 auto; max-height: 220px; display: flex; flex-direction: column; border-top: 1px solid var(--line); padding: 10px 12px; }
+.model-selected-leagues header { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.model-selected-leagues h3 { margin: 0; flex: 1; font-family: "Space Grotesk", sans-serif; font-size: 13px; }
+.model-selected-leagues .text-button { border: 0; background: none; color: var(--muted); font-size: 11px; cursor: pointer; text-decoration: underline; }
+.model-selected-leagues .text-button:disabled { opacity: .5; cursor: default; }
+.model-selected-list { margin: 0; padding: 0; overflow: auto; list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.model-selected-item { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 4px 4px 8px; border: 1px solid var(--line); border-radius: 6px; font-size: 12px; }
+.model-selected-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.model-selected-remove { flex: none; width: 22px; height: 22px; border: 0; border-radius: 4px; background: transparent; color: var(--muted); font-size: 16px; line-height: 1; cursor: pointer; }
+.model-selected-remove:hover:not(:disabled) { background: #edf2ee; color: #b3261e; }
+.model-selected-remove:disabled { opacity: .4; cursor: default; }
+.model-selected-empty { color: var(--muted); font-size: 11px; }
+.model-skipped-leagues { margin-top: 10px; padding: 10px; border: 1px solid #e0b4b0; border-radius: 8px; background: #fdf3f2; font-size: 12px; }
+.model-skipped-leagues ul { margin: 6px 0 8px; padding-left: 16px; }
+.model-skipped-leagues li { margin-bottom: 4px; overflow-wrap: anywhere; }
 .model-workspace { min-width: 0; }
 .model-lab-sidebar { position: sticky; top: 12px; display: flex; min-width: 0; max-height: calc(100vh - 24px); flex-direction: column; gap: 12px; }
 .model-score-panel { min-width: 0; min-height: 0; overflow: auto; padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); box-shadow: 0 2px 6px #1c332109; }

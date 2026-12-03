@@ -65,6 +65,8 @@ function updateModelActionButtons() {
   }
   for (const checkbox of modelWorkflowSelections) checkbox.disabled = !enabled;
   for (const checkbox of marketTargetSelections) checkbox.disabled = busy;
+  const reprocessOption = document.querySelector("#model-reprocess-all");
+  if (reprocessOption) reprocessOption.disabled = busy;
   const hasTargets = marketTargetSelections.some((input) => input.checked);
   const selectedTraining = modelWorkflowSelections.some((input) => input.checked && input.dataset.action === "train-market-models");
   modelRunSelected.disabled = !enabled || !modelWorkflowSelections.some((input) => input.checked) || (selectedTraining && !hasTargets);
@@ -490,6 +492,9 @@ function showModelJobResult(job) {
     table.append(body);
     modelResults.append(table);
     modelResults.hidden = false;
+  } else if (job.result?.model_type === "market-predictions") {
+    modelResults.append(createElement("p", "model-result-summary", job.result.message));
+    modelResults.hidden = false;
   } else if (job.result?.model_type === "all-model-predictions") {
     renderAllModelPredictions(job.result);
   } else if (job.result?.metrics) {
@@ -508,6 +513,35 @@ function showModelJobResult(job) {
     modelResults.hidden = false;
   }
 }
+
+function renderSkippedLeagues(skipped) {
+  const panel = document.querySelector("#model-skipped-leagues");
+  const list = document.querySelector("#model-skipped-list");
+  list.replaceChildren();
+  panel.hidden = !skipped.length;
+  panel.dataset.ids = JSON.stringify(skipped.map((item) => String(item.league_id)));
+  for (const item of skipped) {
+    const league = leagues.find((entry) => entry.league_id === Number(item.league_id));
+    const name = league ? `${league.league_name} · ${league.country_name}` : `League #${item.league_id}`;
+    const row = createElement("li", "", `${name} — ${modelActionLabels[item.action] || item.action}: ${item.message}`);
+    list.append(row);
+  }
+}
+
+document.querySelector("#model-skipped-select").addEventListener("click", () => {
+  if (modelJobId !== null) return;
+  const ids = JSON.parse(document.querySelector("#model-skipped-leagues").dataset.ids || "[]");
+  modelSelectedLeagues = new Set(ids);
+  if (ids.length && !modelSelectedLeagues.has(modelLeague.value)) {
+    modelLeague.value = ids[0];
+    modelRequestId += 1;
+    modelSeasonRequestId += 1;
+    void loadModelSeasons(ids[0]);
+  }
+  saveModelSelection();
+  renderModelLeagueTree();
+  updateModelActionButtons();
+});
 
 async function pollModelJob(jobId) {
   try {
@@ -560,6 +594,7 @@ async function pollModelJob(jobId) {
     }
     modelJobId = null;
     updateModelActionButtons();
+    renderSkippedLeagues(job.skipped_leagues || []);
     if (modelLeague.value === String(job.league_id)) {
       showModelJobResult(job);
       if (job.action === "batch" && job.result) {
@@ -603,6 +638,7 @@ async function startModelJob(action, actions = []) {
   if (!modelLeague.value || modelJobId !== null) return;
   if (action === "batch" && !actions.length) return;
   clearModelError();
+  renderSkippedLeagues([]);
   modelResults.replaceChildren();
   modelResults.hidden = true;
   modelJobId = "starting";
@@ -625,6 +661,7 @@ async function startModelJob(action, actions = []) {
         league_id: Number(modelSelectedLeagues.has(modelLeague.value) ? modelLeague.value : [...modelSelectedLeagues][0]),
         league_ids: [...modelSelectedLeagues].map(Number),
         market_targets: marketTargetSelections.filter((input) => input.checked).map((input) => input.value),
+        reprocess_all: Boolean(document.querySelector("#model-reprocess-all")?.checked),
       }),
     });
     modelJobId = response.job_id;
@@ -677,7 +714,54 @@ async function loadModelLeagues() {
   }
 }
 
+function renderSelectedLeagues() {
+  const list = document.querySelector("#model-selected-list");
+  const busy = modelJobId !== null;
+  const items = [...modelSelectedLeagues]
+    .map((id) => leagues.find((league) => String(league.league_id) === id))
+    .filter(Boolean)
+    .sort((a, b) => a.country_name.localeCompare(b.country_name, undefined, { sensitivity: "base" }) || a.league_id - b.league_id);
+  document.querySelector("#model-selected-count").textContent = String(items.length);
+  document.querySelector("#model-selected-clear").disabled = busy || !items.length;
+  list.replaceChildren();
+  if (!items.length) {
+    list.append(createElement("li", "model-selected-empty", "No leagues selected."));
+    return;
+  }
+  for (const league of items) {
+    const item = createElement("li", "model-selected-item");
+    const label = createElement("span", "model-selected-label", `${league.league_name} · ${league.country_name}`);
+    label.title = `#${league.league_id}`;
+    const remove = createElement("button", "model-selected-remove", "×");
+    remove.type = "button";
+    remove.disabled = busy;
+    remove.setAttribute("aria-label", `Unselect ${league.league_name} (${league.country_name})`);
+    remove.addEventListener("click", () => deselectModelLeagues([String(league.league_id)]));
+    item.append(label, remove);
+    list.append(item);
+  }
+}
+
+function deselectModelLeagues(ids) {
+  if (modelJobId !== null) return;
+  for (const id of ids) modelSelectedLeagues.delete(id);
+  if (modelLeague.value && !modelSelectedLeagues.has(modelLeague.value) && modelSelectedLeagues.size) {
+    modelLeague.value = [...modelSelectedLeagues][0];
+    modelRequestId += 1;
+    modelSeasonRequestId += 1;
+    void loadModelSeasons(modelLeague.value);
+  }
+  saveModelSelection();
+  renderModelLeagueTree();
+  updateModelActionButtons();
+}
+
+document.querySelector("#model-selected-clear").addEventListener("click", () => {
+  deselectModelLeagues([...modelSelectedLeagues]);
+});
+
 function renderModelLeagueTree() {
+  renderSelectedLeagues();
   const query = modelLeagueSearch.value.trim().toLocaleLowerCase();
   const filtered = leagues.filter((league) =>
     `${league.country_name} ${league.league_name}`.toLocaleLowerCase().includes(query),

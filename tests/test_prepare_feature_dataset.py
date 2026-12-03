@@ -102,6 +102,18 @@ class PrepareFeatureDatasetTests(unittest.TestCase):
             self.assertEqual(con.execute('SELECT date FROM "1-prediction-dataset" WHERE fixture_id = 21').fetchone()[0],
                              pd.Timestamp("2023-01-22"))
 
+    def test_preparation_normalizes_team_names_without_changing_source(self):
+        with duckdb.connect(str(self.source)) as con:
+            con.execute('UPDATE "1-2023-fixtures" SET home_team = ? WHERE fixture_id = 1', [" A "])
+            con.execute('UPDATE "1-2025-fixtures" SET away_team = ? WHERE fixture_id = 21', [" B "])
+        with self.assertLogs("training.prepare_feature_dataset", level="WARNING"):
+            prepare_datasets(1, self.source, self.target)
+        with duckdb.connect(str(self.target)) as con:
+            self.assertEqual(con.execute('SELECT home_team FROM "1-training-dataset" WHERE fixture_id = 1').fetchone()[0], "A")
+            self.assertEqual(con.execute('SELECT away_team FROM "1-prediction-dataset" WHERE fixture_id = 21').fetchone()[0], "B")
+        with duckdb.connect(str(self.source)) as con:
+            self.assertEqual(con.execute('SELECT home_team FROM "1-2023-fixtures" WHERE fixture_id = 1').fetchone()[0], " A ")
+
     def test_left_join_retains_unmatched_fixture(self):
         with duckdb.connect(str(self.source)) as con:
             con.execute('UPDATE "1-2023-points" SET fixture_id = 999 WHERE fixture_id = 1')

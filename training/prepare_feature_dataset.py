@@ -10,6 +10,7 @@ import pandas as pd
 
 from core.database import connect_existing_database
 from core.fixture_dates import fixture_dates_utc
+from core.fixture_teams import fixture_team_names
 
 
 LOGGER = logging.getLogger(__name__)
@@ -100,6 +101,8 @@ def join_season(connection, league_id, season):
     query = "SELECT " + ", ".join(projection) + f" FROM {base} f " + " ".join(joins)
     result = connection.execute(query).df()
     result["date"] = fixture_dates_utc(result["date"])
+    for column in ("home_team", "away_team"):
+        result[column] = fixture_team_names(result[column])
     if len(result) != fixture_count or result["fixture_id"].duplicated().any():
         raise ValueError("Feature joins changed fixture count or duplicated fixture IDs")
     return result

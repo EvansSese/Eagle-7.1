@@ -17,6 +17,7 @@ from sklearn.metrics import log_loss
 from core.get_league_details import get_league_details
 from core.database import connect_existing_database
 from core.fixture_dates import fixture_dates_utc, fixture_time_utc
+from core.fixture_teams import fixture_team_names
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 COMPLETED_STATUSES = {"FT", "AET", "PEN"}
@@ -101,8 +102,8 @@ def _read_fixture_tables(country_database: Path, league_id: int) -> pd.DataFrame
         & fixtures["home_team"].notna()
         & fixtures["away_team"].notna()
     ].copy()
-    fixtures["home_team"] = fixtures["home_team"].astype(str).str.strip()
-    fixtures["away_team"] = fixtures["away_team"].astype(str).str.strip()
+    fixtures["home_team"] = fixture_team_names(fixtures["home_team"])
+    fixtures["away_team"] = fixture_team_names(fixtures["away_team"])
     fixtures = fixtures.loc[
         fixtures["home_team"].ne("") & fixtures["away_team"].ne("")
     ].copy()

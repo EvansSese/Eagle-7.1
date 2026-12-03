@@ -1,0 +1,4495 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "season": "2025",
+        "league": "199"
+    },
+    "errors": [],
+    "results": 64,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 1435722,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-08-18T14:00:00+00:00",
+                "timestamp": 1755525600,
+                "periods": {
+                    "first": 1755525600,
+                    "second": 1755529200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Pantelis Magoulas",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1435721,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-08-18T14:00:00+00:00",
+                "timestamp": 1755525600,
+                "periods": {
+                    "first": 1755525600,
+                    "second": 1755529200
+                },
+                "venue": {
+                    "id": 7898,
+                    "name": "Gipedo Neas Efkarpias Makedonikou",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12372,
+                    "name": "Makedonikos Neapolis",
+                    "logo": "https://media.api-sports.io/football/teams/12372.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1435720,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-08-19T14:00:00+00:00",
+                "timestamp": 1755612000,
+                "periods": {
+                    "first": 1755612000,
+                    "second": 1755615600
+                },
+                "venue": {
+                    "id": 781,
+                    "name": "Stadio Zosimades",
+                    "city": "Ioannina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1435725,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-08-19T14:00:00+00:00",
+                "timestamp": 1755612000,
+                "periods": {
+                    "first": 1755612000,
+                    "second": 1755615600
+                },
+                "venue": {
+                    "id": 2731,
+                    "name": "Stadio Karditsas",
+                    "city": "Karditsa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2094,
+                    "name": "Anagennisi Karditsas",
+                    "logo": "https://media.api-sports.io/football/teams/2094.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 2,
+                    "away": 3
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1435724,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-08-19T14:00:00+00:00",
+                "timestamp": 1755612000,
+                "periods": {
+                    "first": 1755612000,
+                    "second": 1755615600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Dimotiko Stadio Paralias",
+                    "city": "Kalamata"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5046,
+                    "name": "Kalamata",
+                    "logo": "https://media.api-sports.io/football/teams/5046.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 953,
+                    "name": "AEL",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1435726,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-08-19T14:00:00+00:00",
+                "timestamp": 1755612000,
+                "periods": {
+                    "first": 1755612000,
+                    "second": 1755615600
+                },
+                "venue": {
+                    "id": 3820,
+                    "name": "Dimotiko Stadio Anthi Karagianni",
+                    "city": "Kavala"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5049,
+                    "name": "Kavala",
+                    "logo": "https://media.api-sports.io/football/teams/5049.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 5,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1435723,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-08-19T14:00:00+00:00",
+                "timestamp": 1755612000,
+                "periods": {
+                    "first": 1755612000,
+                    "second": 1755615600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Stavros Mavrothalassitis",
+                    "city": "Athína (Athens)"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 7511,
+                    "name": "Egaleo",
+                    "logo": "https://media.api-sports.io/football/teams/7511.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 6315,
+                    "name": "Panargiakos",
+                    "logo": "https://media.api-sports.io/football/teams/6315.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 6,
+                    "away": 5
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1435728,
+                "referee": "Dimitrios Moschou",
+                "timezone": "UTC",
+                "date": "2025-08-20T14:00:00+00:00",
+                "timestamp": 1755698400,
+                "periods": {
+                    "first": 1755698400,
+                    "second": 1755702000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Néas Smírnis",
+                    "city": "Athína (Athens)"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 17991,
+                    "name": "Iraklis 1908",
+                    "logo": "https://media.api-sports.io/football/teams/17991.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 2,
+                    "away": 3
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1435729,
+                "referee": "Konstantinos Foustanas",
+                "timezone": "UTC",
+                "date": "2025-08-20T14:00:00+00:00",
+                "timestamp": 1755698400,
+                "periods": {
+                    "first": 1755698400,
+                    "second": 1755702000
+                },
+                "venue": {
+                    "id": 2729,
+                    "name": "Stadio Verias",
+                    "city": "Veroia (Veria)"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2096,
+                    "name": "Kissamikos",
+                    "logo": "https://media.api-sports.io/football/teams/2096.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12403,
+                    "name": "Marko",
+                    "logo": "https://media.api-sports.io/football/teams/12403.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1435727,
+                "referee": "Giannis Tomaras",
+                "timezone": "UTC",
+                "date": "2025-08-20T14:00:00+00:00",
+                "timestamp": 1755698400,
+                "periods": {
+                    "first": 1755698400,
+                    "second": 1755702000
+                },
+                "venue": {
+                    "id": 19333,
+                    "name": "Gipedo Chalastras",
+                    "city": "Chalastra"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 20683,
+                    "name": "Kampaniakos Chalastra",
+                    "logo": "https://media.api-sports.io/football/teams/20683.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1436242,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-08-20T14:15:00+00:00",
+                "timestamp": 1755699300,
+                "periods": {
+                    "first": 1755699300,
+                    "second": 1755702900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Zirinio",
+                    "city": "Athína (Athens)"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 22244,
+                    "name": "Ellas Syros",
+                    "logo": "https://media.api-sports.io/football/teams/22244.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 12367,
+                    "name": "Nestos Chrisoupolis",
+                    "logo": "https://media.api-sports.io/football/teams/12367.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453530,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-16T13:00:00+00:00",
+                "timestamp": 1758027600,
+                "periods": {
+                    "first": 1758027600,
+                    "second": 1758031200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Ilioupolis",
+                    "city": "Athína (Athens)"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15235,
+                    "name": "Ilioupoli",
+                    "logo": "https://media.api-sports.io/football/teams/15235.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453524,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-17T12:00:00+00:00",
+                "timestamp": 1758110400,
+                "periods": {
+                    "first": 1758110400,
+                    "second": 1758114000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Panetolikos Stadium",
+                    "city": "Agrinio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453529,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-17T12:00:00+00:00",
+                "timestamp": 1758110400,
+                "periods": {
+                    "first": 1758110400,
+                    "second": 1758114000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Zirinio",
+                    "city": "Athína (Athens)"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453528,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-17T13:00:00+00:00",
+                "timestamp": 1758114000,
+                "periods": {
+                    "first": 1758114000,
+                    "second": 1758117600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Theodoros Vardinogiannis Stadium",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 5049,
+                    "name": "Kavala",
+                    "logo": "https://media.api-sports.io/football/teams/5049.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453531,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-17T13:00:00+00:00",
+                "timestamp": 1758114000,
+                "periods": {
+                    "first": 1758114000,
+                    "second": 1758117600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Stavros Mavrothalassitis",
+                    "city": "Athína (Athens)"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 7511,
+                    "name": "Egaleo",
+                    "logo": "https://media.api-sports.io/football/teams/7511.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453525,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-17T13:00:00+00:00",
+                "timestamp": 1758114000,
+                "periods": {
+                    "first": 1758114000,
+                    "second": 1758117600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Peristeri Stadium",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 22244,
+                    "name": "Ellas Syros",
+                    "logo": "https://media.api-sports.io/football/teams/22244.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453532,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-17T14:30:00+00:00",
+                "timestamp": 1758119400,
+                "periods": {
+                    "first": 1758119400,
+                    "second": 1758123000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Olympic Stadium of Athens",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453526,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-17T14:30:00+00:00",
+                "timestamp": 1758119400,
+                "periods": {
+                    "first": 1758119400,
+                    "second": 1758123000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Levadia Stadium",
+                    "city": "Levadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 13
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453527,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-17T14:30:00+00:00",
+                "timestamp": 1758119400,
+                "periods": {
+                    "first": 1758119400,
+                    "second": 1758123000
+                },
+                "venue": {
+                    "id": 2731,
+                    "name": "Stadio Karditsas",
+                    "city": "Karditsa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12403,
+                    "name": "Marko",
+                    "logo": "https://media.api-sports.io/football/teams/12403.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453534,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-23T12:00:00+00:00",
+                "timestamp": 1758628800,
+                "periods": {
+                    "first": 1758628800,
+                    "second": 1758632400
+                },
+                "venue": {
+                    "id": 767,
+                    "name": "Stadio Doxas Dramas",
+                    "city": "Drama"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5049,
+                    "name": "Kavala",
+                    "logo": "https://media.api-sports.io/football/teams/5049.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453535,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-23T17:00:00+00:00",
+                "timestamp": 1758646800,
+                "periods": {
+                    "first": 1758646800,
+                    "second": 1758650400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kleanthis Vikelidis Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 12403,
+                    "name": "Marko",
+                    "logo": "https://media.api-sports.io/football/teams/12403.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453537,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-24T12:00:00+00:00",
+                "timestamp": 1758715200,
+                "periods": {
+                    "first": 1758715200,
+                    "second": 1758718800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Grigoris Lambrakis Stadium",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453538,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-24T12:00:00+00:00",
+                "timestamp": 1758715200,
+                "periods": {
+                    "first": 1758715200,
+                    "second": 1758718800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Panthessaliko Stadium",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1471107,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-24T13:30:00+00:00",
+                "timestamp": 1758720600,
+                "periods": {
+                    "first": 1758720600,
+                    "second": 1758724200
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 22244,
+                    "name": "Ellas Syros",
+                    "logo": "https://media.api-sports.io/football/teams/22244.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 7511,
+                    "name": "Egaleo",
+                    "logo": "https://media.api-sports.io/football/teams/7511.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453540,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-24T14:00:00+00:00",
+                "timestamp": 1758722400,
+                "periods": {
+                    "first": 1758722400,
+                    "second": 1758726000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Theodoros Kolokotronis Stadium",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453539,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-24T16:00:00+00:00",
+                "timestamp": 1758729600,
+                "periods": {
+                    "first": 1758729600,
+                    "second": 1758733200
+                },
+                "venue": {
+                    "id": 19785,
+                    "name": "OPAP Arena",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453536,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-24T16:00:00+00:00",
+                "timestamp": 1758729600,
+                "periods": {
+                    "first": 1758729600,
+                    "second": 1758733200
+                },
+                "venue": {
+                    "id": 772,
+                    "name": "AEL Arena",
+                    "city": "Larissa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453533,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-09-25T12:00:00+00:00",
+                "timestamp": 1758801600,
+                "periods": {
+                    "first": 1758801600,
+                    "second": 1758805200
+                },
+                "venue": {
+                    "id": 769,
+                    "name": "Kaftanzoglio Stadio",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 17991,
+                    "name": "Iraklis 1908",
+                    "logo": "https://media.api-sports.io/football/teams/17991.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 15235,
+                    "name": "Ilioupoli",
+                    "logo": "https://media.api-sports.io/football/teams/15235.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453541,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-10-28T14:00:00+00:00",
+                "timestamp": 1761660000,
+                "periods": {
+                    "first": 1761660000,
+                    "second": 1761663600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pankritio Stadium",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 17991,
+                    "name": "Iraklis 1908",
+                    "logo": "https://media.api-sports.io/football/teams/17991.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453546,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-10-28T16:00:00+00:00",
+                "timestamp": 1761667200,
+                "periods": {
+                    "first": 1761667200,
+                    "second": 1761670800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Panetolikos Stadium",
+                    "city": "Agrinio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 22244,
+                    "name": "Ellas Syros",
+                    "logo": "https://media.api-sports.io/football/teams/22244.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453547,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-10-28T18:00:00+00:00",
+                "timestamp": 1761674400,
+                "periods": {
+                    "first": 1761674400,
+                    "second": 1761678000
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453545,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-10-29T13:00:00+00:00",
+                "timestamp": 1761742800,
+                "periods": {
+                    "first": 1761742800,
+                    "second": 1761746400
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 7511,
+                    "name": "Egaleo",
+                    "logo": "https://media.api-sports.io/football/teams/7511.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453542,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-10-29T13:30:00+00:00",
+                "timestamp": 1761744600,
+                "periods": {
+                    "first": 1761744600,
+                    "second": 1761748200
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 15235,
+                    "name": "Ilioupoli",
+                    "logo": "https://media.api-sports.io/football/teams/15235.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453544,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-10-29T15:30:00+00:00",
+                "timestamp": 1761751800,
+                "periods": {
+                    "first": 1761751800,
+                    "second": 1761755400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Georgios Karaiskakis Stadium",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 2
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1484463,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-10-29T16:30:00+00:00",
+                "timestamp": 1761755400,
+                "periods": {
+                    "first": 1761755400,
+                    "second": 1761759000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Levadia Stadium",
+                    "city": "Levadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1484464,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-10-29T17:30:00+00:00",
+                "timestamp": 1761759000,
+                "periods": {
+                    "first": 1761759000,
+                    "second": 1761762600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Peristeri Stadium",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453543,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-10-29T19:30:00+00:00",
+                "timestamp": 1761766200,
+                "periods": {
+                    "first": 1761766200,
+                    "second": 1761769800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Toumba Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453554,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-02T17:00:00+00:00",
+                "timestamp": 1764694800,
+                "periods": {
+                    "first": 1764694800,
+                    "second": 1764698400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Panthessaliko Stadium",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 7511,
+                    "name": "Egaleo",
+                    "logo": "https://media.api-sports.io/football/teams/7511.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 6,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 6,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453551,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-03T11:30:00+00:00",
+                "timestamp": 1764761400,
+                "periods": {
+                    "first": 1764761400,
+                    "second": 1764765000
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 22244,
+                    "name": "Ellas Syros",
+                    "logo": "https://media.api-sports.io/football/teams/22244.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453553,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-03T13:00:00+00:00",
+                "timestamp": 1764766800,
+                "periods": {
+                    "first": 1764766800,
+                    "second": 1764770400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Grigoris Lambrakis Stadium",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 5049,
+                    "name": "Kavala",
+                    "logo": "https://media.api-sports.io/football/teams/5049.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453555,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-03T13:00:00+00:00",
+                "timestamp": 1764766800,
+                "periods": {
+                    "first": 1764766800,
+                    "second": 1764770400
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12403,
+                    "name": "Marko",
+                    "logo": "https://media.api-sports.io/football/teams/12403.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453552,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-03T14:00:00+00:00",
+                "timestamp": 1764770400,
+                "periods": {
+                    "first": 1764770400,
+                    "second": 1764774000
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453557,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-03T15:00:00+00:00",
+                "timestamp": 1764774000,
+                "periods": {
+                    "first": 1764774000,
+                    "second": 1764777600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Theodoros Kolokotronis Stadium",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 15235,
+                    "name": "Ilioupoli",
+                    "logo": "https://media.api-sports.io/football/teams/15235.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453548,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-03T15:30:00+00:00",
+                "timestamp": 1764775800,
+                "periods": {
+                    "first": 1764775800,
+                    "second": 1764779400
+                },
+                "venue": {
+                    "id": 19785,
+                    "name": "OPAP Arena",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453550,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-03T17:30:00+00:00",
+                "timestamp": 1764783000,
+                "periods": {
+                    "first": 1764783000,
+                    "second": 1764786600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Olympic Stadium of Athens",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453556,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-03T19:30:00+00:00",
+                "timestamp": 1764790200,
+                "periods": {
+                    "first": 1764790200,
+                    "second": 1764793800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kleanthis Vikelidis Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453549,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-04T15:00:00+00:00",
+                "timestamp": 1764860400,
+                "periods": {
+                    "first": 1764860400,
+                    "second": 1764864000
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 17991,
+                    "name": "Iraklis 1908",
+                    "logo": "https://media.api-sports.io/football/teams/17991.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453560,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-17T14:00:00+00:00",
+                "timestamp": 1765980000,
+                "periods": {
+                    "first": 1765980000,
+                    "second": 1765983600
+                },
+                "venue": {
+                    "id": 3820,
+                    "name": "Dimotiko Stadio Anthi Karagianni",
+                    "city": "Kavala"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5049,
+                    "name": "Kavala",
+                    "logo": "https://media.api-sports.io/football/teams/5049.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453558,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-17T16:00:00+00:00",
+                "timestamp": 1765987200,
+                "periods": {
+                    "first": 1765987200,
+                    "second": 1765990800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Georgios Karaiskakis Stadium",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 2
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 17991,
+                    "name": "Iraklis 1908",
+                    "logo": "https://media.api-sports.io/football/teams/17991.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 6,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 6,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1453559,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-17T18:00:00+00:00",
+                "timestamp": 1765994400,
+                "periods": {
+                    "first": 1765994400,
+                    "second": 1765998000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Toumba Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "League Stage - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 12403,
+                    "name": "Marko",
+                    "logo": "https://media.api-sports.io/football/teams/12403.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1494067,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-01-06T13:00:00+00:00",
+                "timestamp": 1767704400,
+                "periods": {
+                    "first": 1767704400,
+                    "second": 1767708000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kleanthis Vikelidis Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Round of 16",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1494070,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-01-06T15:30:00+00:00",
+                "timestamp": 1767713400,
+                "periods": {
+                    "first": 1767713400,
+                    "second": 1767717000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Panthessaliko Stadium",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Round of 16",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1494069,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-01-06T18:00:00+00:00",
+                "timestamp": 1767722400,
+                "periods": {
+                    "first": 1767722400,
+                    "second": 1767726000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Toumba Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Round of 16",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 5,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1494068,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-01-07T15:00:00+00:00",
+                "timestamp": 1767798000,
+                "periods": {
+                    "first": 1767798000,
+                    "second": 1767801600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pankritio Stadium",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 1
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Round of 16",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1503187,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-01-14T13:00:00+00:00",
+                "timestamp": 1768395600,
+                "periods": {
+                    "first": 1768395600,
+                    "second": 1768399200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Levadia Stadium",
+                    "city": "Levadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1503638,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-01-14T15:00:00+00:00",
+                "timestamp": 1768402800,
+                "periods": {
+                    "first": 1768402800,
+                    "second": 1768406400
+                },
+                "venue": {
+                    "id": 19785,
+                    "name": "OPAP Arena",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 10
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1503188,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-01-14T16:30:00+00:00",
+                "timestamp": 1768408200,
+                "periods": {
+                    "first": 1768408200,
+                    "second": 1768411800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Georgios Karaiskakis Stadium",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1503189,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-01-14T18:30:00+00:00",
+                "timestamp": 1768415400,
+                "periods": {
+                    "first": 1768415400,
+                    "second": 1768419000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Olympic Stadium of Athens",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1507998,
+                "referee": "A. Tsakalidis",
+                "timezone": "UTC",
+                "date": "2026-02-04T15:00:00+00:00",
+                "timestamp": 1770217200,
+                "periods": {
+                    "first": 1770217200,
+                    "second": 1770220800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pankritio Stadium",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 10
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1507999,
+                "referee": "A. Evangelou",
+                "timezone": "UTC",
+                "date": "2026-02-04T18:30:00+00:00",
+                "timestamp": 1770229800,
+                "periods": {
+                    "first": 1770229800,
+                    "second": 1770233400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Apostolos Nikolaidis Stadium",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1508000,
+                "referee": "A. Papapetrou",
+                "timezone": "UTC",
+                "date": "2026-02-11T15:00:00+00:00",
+                "timestamp": 1770822000,
+                "periods": {
+                    "first": 1770822000,
+                    "second": 1770825600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Levadia Stadium",
+                    "city": "Levadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1508001,
+                "referee": "V. Fotias",
+                "timezone": "UTC",
+                "date": "2026-02-11T18:30:00+00:00",
+                "timestamp": 1770834600,
+                "periods": {
+                    "first": 1770834600,
+                    "second": 1770838200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Toumba Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1522325,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-04-25T17:30:00+00:00",
+                "timestamp": 1777138200,
+                "periods": {
+                    "first": 1777138200,
+                    "second": 1777141800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Toumba Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2025,
+                "round": "Final",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

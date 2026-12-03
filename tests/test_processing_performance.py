@@ -207,6 +207,45 @@ class ProcessingPerformanceTests(unittest.TestCase):
                     self.assertEqual(count, 8, suffix)
             self.assertEqual(progress[0], (0, 12))
             self.assertEqual(progress[-1], (12, 12))
+    def test_unchanged_seasons_are_skipped_and_changes_cascade(self):
+        data = fixtures()
+        with tempfile.TemporaryDirectory() as directory:
+            league_db = Path(directory) / "leagues.ddb"
+            country_db = Path(directory) / "country.ddb"
+            with duckdb.connect(str(league_db)) as connection:
+                connection.execute("CREATE TABLE leagues (league_id INTEGER, country_name VARCHAR, league_name VARCHAR, seasons INTEGER[])")
+                connection.execute("INSERT INTO leagues VALUES (39, 'England', 'League', [2022])")
+            with duckdb.connect(str(country_db)) as connection:
+                connection.register("fixture_data", data[data["season"] == "2022"].drop(
+                    columns=["season", "source_table"]
+                ))
+                connection.execute('CREATE TABLE "39-2022-fixtures" AS SELECT * FROM fixture_data')
+
+            def run(**kwargs):
+                progress = []
+                with patch.object(workflow, "process_goals_data", wraps=workflow.process_goals_data) as goals:
+                    summary = workflow.process_seasons_data(
+                        39, [2022], league_db, country_db,
+                        progress_callback=lambda done, total, message: progress.append((done, total)), **kwargs,
+                    )
+                return summary, goals.call_count, progress
+
+            summary, calls, _ = run()
+            self.assertEqual((summary["processed_seasons"], calls), ([2022], 1))
+            summary, calls, progress = run()
+            self.assertEqual((summary["skipped_seasons"], summary["processed_seasons"], calls), ([2022], [], 0))
+            self.assertFalse(summary["head_to_head_processed"])
+            self.assertEqual(progress[-1], (1, 1))
+            summary, calls, _ = run(reprocess_all=True)
+            self.assertEqual((summary["processed_seasons"], calls), ([2022], 1))
+            with duckdb.connect(str(country_db)) as connection:
+                connection.execute('UPDATE "39-2022-fixtures" SET home_goals = home_goals + 1 WHERE fixture_id = (SELECT min(fixture_id) FROM "39-2022-fixtures")')
+            summary, calls, _ = run()
+            self.assertEqual((summary["processed_seasons"], calls), ([2022], 1))
+            with duckdb.connect(str(country_db)) as connection:
+                connection.execute('DROP TABLE "39-2022-points"')
+            summary, calls, _ = run()
+            self.assertEqual((summary["processed_seasons"], calls), ([2022], 1))
 
 
 if __name__ == "__main__":

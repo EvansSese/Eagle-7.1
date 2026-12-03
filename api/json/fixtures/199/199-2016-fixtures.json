@@ -1,0 +1,5475 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "season": "2016",
+        "league": "199"
+    },
+    "errors": [],
+    "results": 78,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 552663,
+                "referee": "S. Stathopoulos",
+                "timezone": "UTC",
+                "date": "2016-09-14T13:00:00+00:00",
+                "timestamp": 1473858000,
+                "periods": {
+                    "first": 1473858000,
+                    "second": 1473861600
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 2086,
+                    "name": "Acharnaikos",
+                    "logo": "https://media.api-sports.io/football/teams/2086.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552661,
+                "referee": "G. Michailidis",
+                "timezone": "UTC",
+                "date": "2016-09-14T13:00:00+00:00",
+                "timestamp": 1473858000,
+                "periods": {
+                    "first": 1473858000,
+                    "second": 1473861600
+                },
+                "venue": {
+                    "id": 778,
+                    "name": "Stadio Panetolikou",
+                    "city": "Agrinio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2097,
+                    "name": "Panegialios",
+                    "logo": "https://media.api-sports.io/football/teams/2097.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2098,
+                    "name": "Sparti",
+                    "logo": "https://media.api-sports.io/football/teams/2098.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552662,
+                "referee": "M. Antipariotis",
+                "timezone": "UTC",
+                "date": "2016-09-17T12:00:00+00:00",
+                "timestamp": 1474113600,
+                "periods": {
+                    "first": 1474113600,
+                    "second": 1474117200
+                },
+                "venue": {
+                    "id": 773,
+                    "name": "Stadio Levadias",
+                    "city": "Levadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2098,
+                    "name": "Sparti",
+                    "logo": "https://media.api-sports.io/football/teams/2098.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 2097,
+                    "name": "Panegialios",
+                    "logo": "https://media.api-sports.io/football/teams/2097.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552664,
+                "referee": "K. Antoniou",
+                "timezone": "UTC",
+                "date": "2016-09-18T12:00:00+00:00",
+                "timestamp": 1474200000,
+                "periods": {
+                    "first": 1474200000,
+                    "second": 1474203600
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Néas Smírnis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2086,
+                    "name": "Acharnaikos",
+                    "logo": "https://media.api-sports.io/football/teams/2086.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552616,
+                "referee": "A. Zaravinos",
+                "timezone": "UTC",
+                "date": "2016-10-25T12:00:00+00:00",
+                "timestamp": 1477396800,
+                "periods": {
+                    "first": 1477396800,
+                    "second": 1477400400
+                },
+                "venue": {
+                    "id": 2738,
+                    "name": "Stadio Municipal",
+                    "city": "Mytilene"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2087,
+                    "name": "AEL Kallonis",
+                    "logo": "https://media.api-sports.io/football/teams/2087.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2093,
+                    "name": "Agrotikos Asteras",
+                    "logo": "https://media.api-sports.io/football/teams/2093.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552617,
+                "referee": "E. Gratsanis",
+                "timezone": "UTC",
+                "date": "2016-10-25T12:00:00+00:00",
+                "timestamp": 1477396800,
+                "periods": {
+                    "first": 1477396800,
+                    "second": 1477400400
+                },
+                "venue": {
+                    "id": 2729,
+                    "name": "Stadio Verias",
+                    "city": "Veria"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2100,
+                    "name": "Aiginiakos",
+                    "logo": "https://media.api-sports.io/football/teams/2100.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552618,
+                "referee": "N. Makripodis",
+                "timezone": "UTC",
+                "date": "2016-10-25T14:15:00+00:00",
+                "timestamp": 1477404900,
+                "periods": {
+                    "first": 1477404900,
+                    "second": 1477408500
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Georgios Kamaras",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552619,
+                "referee": "G. Vreskas",
+                "timezone": "UTC",
+                "date": "2016-10-25T14:15:00+00:00",
+                "timestamp": 1477404900,
+                "periods": {
+                    "first": 1477404900,
+                    "second": 1477408500
+                },
+                "venue": {
+                    "id": 2735,
+                    "name": "OPAP-Dimotiko Gipedo Komotinis",
+                    "city": "Komotini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2090,
+                    "name": "Panthrakikos",
+                    "logo": "https://media.api-sports.io/football/teams/2090.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552620,
+                "referee": "E. Kiotzenis",
+                "timezone": "UTC",
+                "date": "2016-10-25T16:30:00+00:00",
+                "timestamp": 1477413000,
+                "periods": {
+                    "first": 1477413000,
+                    "second": 1477416600
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Olympiako Stadio Spyros Louis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2111,
+                    "name": "AOK Kerkyra",
+                    "logo": "https://media.api-sports.io/football/teams/2111.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552622,
+                "referee": "N. Poulimas",
+                "timezone": "UTC",
+                "date": "2016-10-26T12:00:00+00:00",
+                "timestamp": 1477483200,
+                "periods": {
+                    "first": 1477483200,
+                    "second": 1477486800
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Néas Smírnis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552621,
+                "referee": "I. Papadopoulos",
+                "timezone": "UTC",
+                "date": "2016-10-26T12:00:00+00:00",
+                "timestamp": 1477483200,
+                "periods": {
+                    "first": 1477483200,
+                    "second": 1477486800
+                },
+                "venue": {
+                    "id": 781,
+                    "name": "Stadio Zosimades",
+                    "city": "Ioannina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552623,
+                "referee": "A. Fotiadis",
+                "timezone": "UTC",
+                "date": "2016-10-26T14:15:00+00:00",
+                "timestamp": 1477491300,
+                "periods": {
+                    "first": 1477491300,
+                    "second": 1477494900
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552624,
+                "referee": "M. Labropoulos",
+                "timezone": "UTC",
+                "date": "2016-10-26T14:15:00+00:00",
+                "timestamp": 1477491300,
+                "periods": {
+                    "first": 1477491300,
+                    "second": 1477494900
+                },
+                "venue": {
+                    "id": 7804,
+                    "name": "Stadio Peristeriou",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552625,
+                "referee": "A. Evangelou",
+                "timezone": "UTC",
+                "date": "2016-10-26T16:30:00+00:00",
+                "timestamp": 1477499400,
+                "periods": {
+                    "first": 1477499400,
+                    "second": 1477503000
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552626,
+                "referee": "A. Gamaris",
+                "timezone": "UTC",
+                "date": "2016-10-27T12:00:00+00:00",
+                "timestamp": 1477569600,
+                "periods": {
+                    "first": 1477569600,
+                    "second": 1477573200
+                },
+                "venue": {
+                    "id": 2736,
+                    "name": "Dimotiko Athlitiko Kentro Elefsinas",
+                    "city": "Elefsina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2089,
+                    "name": "Panelefsiniakos",
+                    "logo": "https://media.api-sports.io/football/teams/2089.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2091,
+                    "name": "Trikala",
+                    "logo": "https://media.api-sports.io/football/teams/2091.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552627,
+                "referee": "S. Michelis",
+                "timezone": "UTC",
+                "date": "2016-10-27T12:00:00+00:00",
+                "timestamp": 1477569600,
+                "periods": {
+                    "first": 1477569600,
+                    "second": 1477573200
+                },
+                "venue": {
+                    "id": 4677,
+                    "name": "Dimotiko Stadio Spartis",
+                    "city": "Sparti"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2098,
+                    "name": "Sparti",
+                    "logo": "https://media.api-sports.io/football/teams/2098.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2088,
+                    "name": "Chania",
+                    "logo": "https://media.api-sports.io/football/teams/2088.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552628,
+                "referee": "L. Papargiriou",
+                "timezone": "UTC",
+                "date": "2016-10-27T12:00:00+00:00",
+                "timestamp": 1477569600,
+                "periods": {
+                    "first": 1477569600,
+                    "second": 1477573200
+                },
+                "venue": {
+                    "id": 2734,
+                    "name": "Dimotiko Stadio Serron",
+                    "city": "Serres"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2096,
+                    "name": "Kissamikos",
+                    "logo": "https://media.api-sports.io/football/teams/2096.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552629,
+                "referee": "M. Skoulas",
+                "timezone": "UTC",
+                "date": "2016-10-27T14:15:00+00:00",
+                "timestamp": 1477577700,
+                "periods": {
+                    "first": 1477577700,
+                    "second": 1477581300
+                },
+                "venue": {
+                    "id": 771,
+                    "name": "Dimotiko Athlitiko Kentro Lamias",
+                    "city": "Lamia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 956,
+                    "name": "Lamia",
+                    "logo": "https://media.api-sports.io/football/teams/956.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2094,
+                    "name": "Anagennisi Karditsas",
+                    "logo": "https://media.api-sports.io/football/teams/2094.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552630,
+                "referee": "D. Karantonis",
+                "timezone": "UTC",
+                "date": "2016-10-27T16:30:00+00:00",
+                "timestamp": 1477585800,
+                "periods": {
+                    "first": 1477585800,
+                    "second": 1477589400
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Stadio Apóstolos Nikolaidis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 2109,
+                    "name": "Iraklis",
+                    "logo": "https://media.api-sports.io/football/teams/2109.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552631,
+                "referee": "I. Mourtzakis",
+                "timezone": "UTC",
+                "date": "2016-11-29T13:00:00+00:00",
+                "timestamp": 1480424400,
+                "periods": {
+                    "first": 1480424400,
+                    "second": 1480428000
+                },
+                "venue": {
+                    "id": 782,
+                    "name": "Dimotiko Stadio Perivolion",
+                    "city": "Perivolia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2098,
+                    "name": "Sparti",
+                    "logo": "https://media.api-sports.io/football/teams/2098.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552632,
+                "referee": "E. Kiotzenis",
+                "timezone": "UTC",
+                "date": "2016-11-29T13:00:00+00:00",
+                "timestamp": 1480424400,
+                "periods": {
+                    "first": 1480424400,
+                    "second": 1480428000
+                },
+                "venue": {
+                    "id": 2737,
+                    "name": "Gipedo Evosmou",
+                    "city": "Evosmos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2093,
+                    "name": "Agrotikos Asteras",
+                    "logo": "https://media.api-sports.io/football/teams/2093.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552634,
+                "referee": "K. Balatsoukas",
+                "timezone": "UTC",
+                "date": "2016-11-29T15:15:00+00:00",
+                "timestamp": 1480432500,
+                "periods": {
+                    "first": 1480432500,
+                    "second": 1480436100
+                },
+                "venue": {
+                    "id": 2729,
+                    "name": "Stadio Verias",
+                    "city": "Veria"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 961,
+                    "name": "Veria",
+                    "logo": "https://media.api-sports.io/football/teams/961.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2100,
+                    "name": "Aiginiakos",
+                    "logo": "https://media.api-sports.io/football/teams/2100.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552633,
+                "referee": "D. Karantonis",
+                "timezone": "UTC",
+                "date": "2016-11-29T15:15:00+00:00",
+                "timestamp": 1480432500,
+                "periods": {
+                    "first": 1480432500,
+                    "second": 1480436100
+                },
+                "venue": {
+                    "id": 765,
+                    "name": "Stadio Harilaou Kleánthis Vikelídis",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552635,
+                "referee": "A. Vatsios",
+                "timezone": "UTC",
+                "date": "2016-11-29T17:30:00+00:00",
+                "timestamp": 1480440600,
+                "periods": {
+                    "first": 1480440600,
+                    "second": 1480444200
+                },
+                "venue": {
+                    "id": 2731,
+                    "name": "Stadio Karditsas",
+                    "city": "Karditsa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2094,
+                    "name": "Anagennisi Karditsas",
+                    "logo": "https://media.api-sports.io/football/teams/2094.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552638,
+                "referee": "N. Poulimas",
+                "timezone": "UTC",
+                "date": "2016-11-30T13:00:00+00:00",
+                "timestamp": 1480510800,
+                "periods": {
+                    "first": 1480510800,
+                    "second": 1480514400
+                },
+                "venue": {
+                    "id": 778,
+                    "name": "Stadio Panetolikou",
+                    "city": "Agrinio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2090,
+                    "name": "Panthrakikos",
+                    "logo": "https://media.api-sports.io/football/teams/2090.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552636,
+                "referee": "M. Skoulas",
+                "timezone": "UTC",
+                "date": "2016-11-30T13:00:00+00:00",
+                "timestamp": 1480510800,
+                "periods": {
+                    "first": 1480510800,
+                    "second": 1480514400
+                },
+                "venue": {
+                    "id": 772,
+                    "name": "AEL Arena",
+                    "city": "Larissa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2089,
+                    "name": "Panelefsiniakos",
+                    "logo": "https://media.api-sports.io/football/teams/2089.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552637,
+                "referee": "N. Roussos-Bekerdzis",
+                "timezone": "UTC",
+                "date": "2016-11-30T13:00:00+00:00",
+                "timestamp": 1480510800,
+                "periods": {
+                    "first": 1480510800,
+                    "second": 1480514400
+                },
+                "venue": {
+                    "id": 776,
+                    "name": "Stadio Kerkyras",
+                    "city": "Corfu"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2111,
+                    "name": "AOK Kerkyra",
+                    "logo": "https://media.api-sports.io/football/teams/2111.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 956,
+                    "name": "Lamia",
+                    "logo": "https://media.api-sports.io/football/teams/956.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552639,
+                "referee": "S. Koubarakis",
+                "timezone": "UTC",
+                "date": "2016-11-30T15:15:00+00:00",
+                "timestamp": 1480518900,
+                "periods": {
+                    "first": 1480518900,
+                    "second": 1480522500
+                },
+                "venue": {
+                    "id": 769,
+                    "name": "Kaftanzoglio Stadio",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2109,
+                    "name": "Iraklis",
+                    "logo": "https://media.api-sports.io/football/teams/2109.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552640,
+                "referee": "I. Papadopoulos",
+                "timezone": "UTC",
+                "date": "2016-11-30T17:30:00+00:00",
+                "timestamp": 1480527000,
+                "periods": {
+                    "first": 1480527000,
+                    "second": 1480530600
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552642,
+                "referee": "K. Antoniou",
+                "timezone": "UTC",
+                "date": "2016-12-01T13:00:00+00:00",
+                "timestamp": 1480597200,
+                "periods": {
+                    "first": 1480597200,
+                    "second": 1480600800
+                },
+                "venue": {
+                    "id": 773,
+                    "name": "Stadio Levadias",
+                    "city": "Levadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552641,
+                "referee": "A. Fotiadis",
+                "timezone": "UTC",
+                "date": "2016-12-01T13:00:00+00:00",
+                "timestamp": 1480597200,
+                "periods": {
+                    "first": 1480597200,
+                    "second": 1480600800
+                },
+                "venue": {
+                    "id": 784,
+                    "name": "Xanthi FC Arena",
+                    "city": "Pigadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2087,
+                    "name": "AEL Kallonis",
+                    "logo": "https://media.api-sports.io/football/teams/2087.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552643,
+                "referee": "A. Katsikogiannis",
+                "timezone": "UTC",
+                "date": "2016-12-01T15:15:00+00:00",
+                "timestamp": 1480605300,
+                "periods": {
+                    "first": 1480605300,
+                    "second": 1480608900
+                },
+                "venue": {
+                    "id": 783,
+                    "name": "Dimotiko Stadio Tríkalon",
+                    "city": "Trikala"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2091,
+                    "name": "Trikala",
+                    "logo": "https://media.api-sports.io/football/teams/2091.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552644,
+                "referee": "A. Diamantopoulos",
+                "timezone": "UTC",
+                "date": "2016-12-01T15:15:00+00:00",
+                "timestamp": 1480605300,
+                "periods": {
+                    "first": 1480605300,
+                    "second": 1480608900
+                },
+                "venue": {
+                    "id": 2732,
+                    "name": "Stadio Kallitheas Grigóris Lamprákis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552645,
+                "referee": "S. Selimos",
+                "timezone": "UTC",
+                "date": "2016-12-01T17:30:00+00:00",
+                "timestamp": 1480613400,
+                "periods": {
+                    "first": 1480613400,
+                    "second": 1480617000
+                },
+                "venue": {
+                    "id": 782,
+                    "name": "Dimotiko Stadio Perivolion",
+                    "city": "Perivolia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2088,
+                    "name": "Chania",
+                    "logo": "https://media.api-sports.io/football/teams/2088.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552646,
+                "referee": "G. Foukakis",
+                "timezone": "UTC",
+                "date": "2016-12-07T13:00:00+00:00",
+                "timestamp": 1481115600,
+                "periods": {
+                    "first": 1481115600,
+                    "second": 1481119200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Maleme",
+                    "city": "Maleme"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2096,
+                    "name": "Kissamikos",
+                    "logo": "https://media.api-sports.io/football/teams/2096.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552648,
+                "referee": "D. Zougras",
+                "timezone": "UTC",
+                "date": "2016-12-13T13:00:00+00:00",
+                "timestamp": 1481634000,
+                "periods": {
+                    "first": 1481634000,
+                    "second": 1481637600
+                },
+                "venue": {
+                    "id": 765,
+                    "name": "Stadio Harilaou Kleánthis Vikelídis",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 961,
+                    "name": "Veria",
+                    "logo": "https://media.api-sports.io/football/teams/961.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552647,
+                "referee": "A. Aretopoulos",
+                "timezone": "UTC",
+                "date": "2016-12-13T13:00:00+00:00",
+                "timestamp": 1481634000,
+                "periods": {
+                    "first": 1481634000,
+                    "second": 1481637600
+                },
+                "venue": {
+                    "id": 2737,
+                    "name": "Gipedo Evosmou",
+                    "city": "Evosmos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2093,
+                    "name": "Agrotikos Asteras",
+                    "logo": "https://media.api-sports.io/football/teams/2093.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552650,
+                "referee": "C. Sotiriadis",
+                "timezone": "UTC",
+                "date": "2016-12-13T13:00:00+00:00",
+                "timestamp": 1481634000,
+                "periods": {
+                    "first": 1481634000,
+                    "second": 1481637600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Maleme",
+                    "city": "Maleme"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2096,
+                    "name": "Kissamikos",
+                    "logo": "https://media.api-sports.io/football/teams/2096.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552649,
+                "referee": "A. Fotiadis",
+                "timezone": "UTC",
+                "date": "2016-12-13T13:00:00+00:00",
+                "timestamp": 1481634000,
+                "periods": {
+                    "first": 1481634000,
+                    "second": 1481637600
+                },
+                "venue": {
+                    "id": 1775,
+                    "name": "Dimotiko Gipedo Aiginiou",
+                    "city": "Aiginio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2100,
+                    "name": "Aiginiakos",
+                    "logo": "https://media.api-sports.io/football/teams/2100.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552651,
+                "referee": "I. Mourtzakis",
+                "timezone": "UTC",
+                "date": "2016-12-14T13:00:00+00:00",
+                "timestamp": 1481720400,
+                "periods": {
+                    "first": 1481720400,
+                    "second": 1481724000
+                },
+                "venue": {
+                    "id": 782,
+                    "name": "Dimotiko Stadio Perivolion",
+                    "city": "Perivolia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2088,
+                    "name": "Chania",
+                    "logo": "https://media.api-sports.io/football/teams/2088.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552653,
+                "referee": "E. Kiotzenis",
+                "timezone": "UTC",
+                "date": "2016-12-14T13:00:00+00:00",
+                "timestamp": 1481720400,
+                "periods": {
+                    "first": 1481720400,
+                    "second": 1481724000
+                },
+                "venue": {
+                    "id": 2735,
+                    "name": "OPAP-Dimotiko Gipedo Komotinis",
+                    "city": "Komotini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2090,
+                    "name": "Panthrakikos",
+                    "logo": "https://media.api-sports.io/football/teams/2090.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552652,
+                "referee": "S. Selimos",
+                "timezone": "UTC",
+                "date": "2016-12-14T13:00:00+00:00",
+                "timestamp": 1481720400,
+                "periods": {
+                    "first": 1481720400,
+                    "second": 1481724000
+                },
+                "venue": {
+                    "id": 2732,
+                    "name": "Stadio Kallitheas Grigóris Lamprákis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552655,
+                "referee": "M. Skoulas",
+                "timezone": "UTC",
+                "date": "2016-12-14T15:15:00+00:00",
+                "timestamp": 1481728500,
+                "periods": {
+                    "first": 1481728500,
+                    "second": 1481732100
+                },
+                "venue": {
+                    "id": 771,
+                    "name": "Dimotiko Athlitiko Kentro Lamias",
+                    "city": "Lamia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 956,
+                    "name": "Lamia",
+                    "logo": "https://media.api-sports.io/football/teams/956.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552654,
+                "referee": "G. Tzovaras",
+                "timezone": "UTC",
+                "date": "2016-12-14T15:15:00+00:00",
+                "timestamp": 1481728500,
+                "periods": {
+                    "first": 1481728500,
+                    "second": 1481732100
+                },
+                "venue": {
+                    "id": 2731,
+                    "name": "Stadio Karditsas",
+                    "city": "Karditsa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2094,
+                    "name": "Anagennisi Karditsas",
+                    "logo": "https://media.api-sports.io/football/teams/2094.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2111,
+                    "name": "AOK Kerkyra",
+                    "logo": "https://media.api-sports.io/football/teams/2111.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 6
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 6
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552657,
+                "referee": "A. Gamaris",
+                "timezone": "UTC",
+                "date": "2016-12-14T17:30:00+00:00",
+                "timestamp": 1481736600,
+                "periods": {
+                    "first": 1481736600,
+                    "second": 1481740200
+                },
+                "venue": {
+                    "id": 2736,
+                    "name": "Dimotiko Athlitiko Kentro Elefsinas",
+                    "city": "Elefsina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2089,
+                    "name": "Panelefsiniakos",
+                    "logo": "https://media.api-sports.io/football/teams/2089.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 7
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 7
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552656,
+                "referee": "A. Vatsios",
+                "timezone": "UTC",
+                "date": "2016-12-14T17:30:00+00:00",
+                "timestamp": 1481736600,
+                "periods": {
+                    "first": 1481736600,
+                    "second": 1481740200
+                },
+                "venue": {
+                    "id": 783,
+                    "name": "Dimotiko Stadio Tríkalon",
+                    "city": "Trikala"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2091,
+                    "name": "Trikala",
+                    "logo": "https://media.api-sports.io/football/teams/2091.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552658,
+                "referee": "S. Michelis",
+                "timezone": "UTC",
+                "date": "2016-12-15T15:00:00+00:00",
+                "timestamp": 1481814000,
+                "periods": {
+                    "first": 1481814000,
+                    "second": 1481817600
+                },
+                "venue": {
+                    "id": 2738,
+                    "name": "Stadio Municipal",
+                    "city": "Mytilene"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2087,
+                    "name": "AEL Kallonis",
+                    "logo": "https://media.api-sports.io/football/teams/2087.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552660,
+                "referee": "T. Tzilos",
+                "timezone": "UTC",
+                "date": "2016-12-15T17:30:00+00:00",
+                "timestamp": 1481823000,
+                "periods": {
+                    "first": 1481823000,
+                    "second": 1481826600
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Georgios Kamaras",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552659,
+                "referee": "A. Tsamouris",
+                "timezone": "UTC",
+                "date": "2016-12-15T17:30:00+00:00",
+                "timestamp": 1481823000,
+                "periods": {
+                    "first": 1481823000,
+                    "second": 1481826600
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "2nd Round - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2109,
+                    "name": "Iraklis",
+                    "logo": "https://media.api-sports.io/football/teams/2109.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552600,
+                "referee": "G. Kominis",
+                "timezone": "UTC",
+                "date": "2017-01-10T15:15:00+00:00",
+                "timestamp": 1484061300,
+                "periods": {
+                    "first": 1484061300,
+                    "second": 1484064900
+                },
+                "venue": {
+                    "id": 783,
+                    "name": "Dimotiko Stadio Tríkalon",
+                    "city": "Trikala"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2091,
+                    "name": "Trikala",
+                    "logo": "https://media.api-sports.io/football/teams/2091.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552602,
+                "referee": "I. Neofitiadis",
+                "timezone": "UTC",
+                "date": "2017-01-11T15:15:00+00:00",
+                "timestamp": 1484147700,
+                "periods": {
+                    "first": 1484147700,
+                    "second": 1484151300
+                },
+                "venue": {
+                    "id": 778,
+                    "name": "Stadio Panetolikou",
+                    "city": "Agrinio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552604,
+                "referee": "N. Poulimas",
+                "timezone": "UTC",
+                "date": "2017-01-12T17:30:00+00:00",
+                "timestamp": 1484242200,
+                "periods": {
+                    "first": 1484242200,
+                    "second": 1484245800
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Stadio Apóstolos Nikolaidis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2096,
+                    "name": "Kissamikos",
+                    "logo": "https://media.api-sports.io/football/teams/2096.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552606,
+                "referee": "S. Koubarakis",
+                "timezone": "UTC",
+                "date": "2017-01-24T15:15:00+00:00",
+                "timestamp": 1485270900,
+                "periods": {
+                    "first": 1485270900,
+                    "second": 1485274500
+                },
+                "venue": {
+                    "id": 784,
+                    "name": "Xanthi FC Arena",
+                    "city": "Pigadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552608,
+                "referee": "A. Evangelou",
+                "timezone": "UTC",
+                "date": "2017-01-25T13:00:00+00:00",
+                "timestamp": 1485349200,
+                "periods": {
+                    "first": 1485349200,
+                    "second": 1485352800
+                },
+                "venue": {
+                    "id": 773,
+                    "name": "Stadio Levadias",
+                    "city": "Levadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552601,
+                "referee": "N. Ratsiatos",
+                "timezone": "UTC",
+                "date": "2017-01-25T15:15:00+00:00",
+                "timestamp": 1485357300,
+                "periods": {
+                    "first": 1485357300,
+                    "second": 1485360900
+                },
+                "venue": {
+                    "id": 766,
+                    "name": "Stadio Theodoros Kolokotronis",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2091,
+                    "name": "Trikala",
+                    "logo": "https://media.api-sports.io/football/teams/2091.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552610,
+                "referee": "A. Koutsiaftis",
+                "timezone": "UTC",
+                "date": "2017-01-25T15:15:00+00:00",
+                "timestamp": 1485357300,
+                "periods": {
+                    "first": 1485357300,
+                    "second": 1485360900
+                },
+                "venue": {
+                    "id": 771,
+                    "name": "Dimotiko Athlitiko Kentro Lamias",
+                    "city": "Lamia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 956,
+                    "name": "Lamia",
+                    "logo": "https://media.api-sports.io/football/teams/956.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552612,
+                "referee": "T. Tikas",
+                "timezone": "UTC",
+                "date": "2017-01-25T17:30:00+00:00",
+                "timestamp": 1485365400,
+                "periods": {
+                    "first": 1485365400,
+                    "second": 1485369000
+                },
+                "venue": {
+                    "id": 765,
+                    "name": "Stadio Harilaou Kleánthis Vikelídis",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552614,
+                "referee": "G. Blanas",
+                "timezone": "UTC",
+                "date": "2017-01-26T15:15:00+00:00",
+                "timestamp": 1485443700,
+                "periods": {
+                    "first": 1485443700,
+                    "second": 1485447300
+                },
+                "venue": {
+                    "id": 782,
+                    "name": "Dimotiko Stadio Perivolion",
+                    "city": "Perivolia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552603,
+                "referee": "E. Kiotzenis",
+                "timezone": "UTC",
+                "date": "2017-01-26T17:30:00+00:00",
+                "timestamp": 1485451800,
+                "periods": {
+                    "first": 1485451800,
+                    "second": 1485455400
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552607,
+                "referee": "A. Vatsios",
+                "timezone": "UTC",
+                "date": "2017-01-31T14:00:00+00:00",
+                "timestamp": 1485871200,
+                "periods": {
+                    "first": 1485871200,
+                    "second": 1485874800
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552605,
+                "referee": "I. Mourtzakis",
+                "timezone": "UTC",
+                "date": "2017-02-01T13:00:00+00:00",
+                "timestamp": 1485954000,
+                "periods": {
+                    "first": 1485954000,
+                    "second": 1485957600
+                },
+                "venue": {
+                    "id": 782,
+                    "name": "Dimotiko Stadio Perivolion",
+                    "city": "Perivolia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2096,
+                    "name": "Kissamikos",
+                    "logo": "https://media.api-sports.io/football/teams/2096.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552615,
+                "referee": "I. Delfakis",
+                "timezone": "UTC",
+                "date": "2017-02-01T15:15:00+00:00",
+                "timestamp": 1485962100,
+                "periods": {
+                    "first": 1485962100,
+                    "second": 1485965700
+                },
+                "venue": {
+                    "id": 781,
+                    "name": "Stadio Zosimades",
+                    "city": "Ioannina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552611,
+                "referee": "N. Poulimas",
+                "timezone": "UTC",
+                "date": "2017-02-01T15:15:00+00:00",
+                "timestamp": 1485962100,
+                "periods": {
+                    "first": 1485962100,
+                    "second": 1485965700
+                },
+                "venue": {
+                    "id": 7804,
+                    "name": "Stadio Peristeriou",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 956,
+                    "name": "Lamia",
+                    "logo": "https://media.api-sports.io/football/teams/956.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552609,
+                "referee": "G. Giannoulakis",
+                "timezone": "UTC",
+                "date": "2017-02-01T17:30:00+00:00",
+                "timestamp": 1485970200,
+                "periods": {
+                    "first": 1485970200,
+                    "second": 1485973800
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Olympiako Stadio Spyros Louis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 6,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 6,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552613,
+                "referee": "S. Selimos",
+                "timezone": "UTC",
+                "date": "2017-02-02T17:30:00+00:00",
+                "timestamp": 1486056600,
+                "periods": {
+                    "first": 1486056600,
+                    "second": 1486060200
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552592,
+                "referee": "D. Styliaras",
+                "timezone": "UTC",
+                "date": "2017-02-08T15:15:00+00:00",
+                "timestamp": 1486566900,
+                "periods": {
+                    "first": 1486566900,
+                    "second": 1486570500
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Stadio Apóstolos Nikolaidis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552594,
+                "referee": "A. Papapetrou",
+                "timezone": "UTC",
+                "date": "2017-02-08T17:30:00+00:00",
+                "timestamp": 1486575000,
+                "periods": {
+                    "first": 1486575000,
+                    "second": 1486578600
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552596,
+                "referee": "G. Blanas",
+                "timezone": "UTC",
+                "date": "2017-02-09T15:15:00+00:00",
+                "timestamp": 1486653300,
+                "periods": {
+                    "first": 1486653300,
+                    "second": 1486656900
+                },
+                "venue": {
+                    "id": 782,
+                    "name": "Dimotiko Stadio Perivolion",
+                    "city": "Perivolia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552598,
+                "referee": "D. Karantonis",
+                "timezone": "UTC",
+                "date": "2017-02-09T17:30:00+00:00",
+                "timestamp": 1486661400,
+                "periods": {
+                    "first": 1486661400,
+                    "second": 1486665000
+                },
+                "venue": {
+                    "id": 784,
+                    "name": "Xanthi FC Arena",
+                    "city": "Pigadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552593,
+                "referee": "I. Neofitiadis",
+                "timezone": "UTC",
+                "date": "2017-03-01T15:15:00+00:00",
+                "timestamp": 1488381300,
+                "periods": {
+                    "first": 1488381300,
+                    "second": 1488384900
+                },
+                "venue": {
+                    "id": 766,
+                    "name": "Stadio Theodoros Kolokotronis",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552597,
+                "referee": "A. Sidiropoulos",
+                "timezone": "UTC",
+                "date": "2017-03-01T17:30:00+00:00",
+                "timestamp": 1488389400,
+                "periods": {
+                    "first": 1488389400,
+                    "second": 1488393000
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Olympiako Stadio Spyros Louis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552599,
+                "referee": "G. Foukakis",
+                "timezone": "UTC",
+                "date": "2017-03-02T15:15:00+00:00",
+                "timestamp": 1488467700,
+                "periods": {
+                    "first": 1488467700,
+                    "second": 1488471300
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552595,
+                "referee": "A. Aretopoulos",
+                "timezone": "UTC",
+                "date": "2017-03-02T17:30:00+00:00",
+                "timestamp": 1488475800,
+                "periods": {
+                    "first": 1488475800,
+                    "second": 1488479400
+                },
+                "venue": {
+                    "id": 7804,
+                    "name": "Stadio Peristeriou",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552588,
+                "referee": "A. Sidiropoulos",
+                "timezone": "UTC",
+                "date": "2017-04-12T16:00:00+00:00",
+                "timestamp": 1492012800,
+                "periods": {
+                    "first": 1492012800,
+                    "second": 1492016400
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Stadio Apóstolos Nikolaidis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552590,
+                "referee": "A. Papapetrou",
+                "timezone": "UTC",
+                "date": "2017-04-13T16:30:00+00:00",
+                "timestamp": 1492101000,
+                "periods": {
+                    "first": 1492101000,
+                    "second": 1492104600
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552591,
+                "referee": "A. Sidiropoulos",
+                "timezone": "UTC",
+                "date": "2017-04-26T16:00:00+00:00",
+                "timestamp": 1493222400,
+                "periods": {
+                    "first": 1493222400,
+                    "second": 1493226000
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Olympiako Stadio Spyros Louis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552589,
+                "referee": "G. Kyzas",
+                "timezone": "UTC",
+                "date": "2017-04-27T16:00:00+00:00",
+                "timestamp": 1493308800,
+                "periods": {
+                    "first": 1493308800,
+                    "second": 1493312400
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552587,
+                "referee": "G. Kominis",
+                "timezone": "UTC",
+                "date": "2017-05-06T18:00:00+00:00",
+                "timestamp": 1494093600,
+                "periods": {
+                    "first": 1494093600,
+                    "second": 1494097200
+                },
+                "venue": {
+                    "id": 1918,
+                    "name": "Panthessaliko Stadio",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2016,
+                "round": "Final",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

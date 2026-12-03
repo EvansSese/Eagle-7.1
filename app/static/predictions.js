@@ -168,8 +168,17 @@ function evaluatePrediction(fixture, prediction) {
   if (status !== "FT") return { state: "unavailable" };
   const home = fixture.home_goals;
   const away = fixture.away_goals;
-  const outcome = prediction?.classification?.outcomes?.[0]?.code;
-  const chance = prediction?.classification?.double_chance?.[0]?.code;
+  const market = (fixture.market_predictions || []).find((item) => item.target === "result");
+  const outcome = market ? market.prediction : prediction?.classification?.outcomes?.[0]?.code;
+  let chance = prediction?.classification?.double_chance?.[0]?.code;
+  if (market) {
+    const probabilities = market.probabilities || {};
+    const choices = ["1X", "X2", "12"];
+    chance = choices.every((code) => typeof probabilities[code] === "number" &&
+      Number.isFinite(probabilities[code]) && probabilities[code] >= 0 && probabilities[code] <= 1)
+      ? choices.reduce((best, code) => probabilities[code] > probabilities[best] ? code : best)
+      : null;
+  }
   if (!Number.isInteger(home) || !Number.isInteger(away) || home < 0 || away < 0) {
     return { state: "unavailable" };
   }
@@ -273,7 +282,7 @@ function renderPredictionFixtures(data) {
       const eligible = evaluated.filter((evaluation) => typeof evaluation[field] === "boolean");
       const correct = eligible.filter((evaluation) => evaluation[field]).length;
       const badge = createElement("span", "prediction-round-accuracy", `${label}-(${correct}/${eligible.length})`);
-      badge.title = `Correct ${description} predictions / eligible full-time fixtures in this round`;
+      badge.title = `Correct ${description} predictions / eligible full-time fixtures in this round. Saved predictions may have been generated after kickoff.`;
       badge.setAttribute("aria-label", `${correct} correct ${description} predictions out of ${eligible.length} eligible full-time fixtures`);
       return badge;
     };
@@ -524,11 +533,12 @@ function renderPredictionDetails(data) {
     predictionDetails.append(score);
   }
 
-  const evaluation = evaluatePrediction(fixture, prediction);
+  const evaluation = evaluatePrediction({ ...fixture, market_predictions: markets }, prediction);
   const result = createElement("section", "prediction-analysis-card prediction-evaluation");
-  result.append(createElement("h3", "", "Legacy prediction result"));
-  if (!prediction) {
-    result.append(createElement("p", "", "No legacy ensemble prediction available."));
+  const resultMarket = markets.find((item) => item.target === "result");
+  result.append(createElement("h3", "", resultMarket ? "Saved market prediction result" : "Legacy prediction result"));
+  if (!prediction && !resultMarket) {
+    result.append(createElement("p", "", "No 3-way prediction available."));
   } else if (evaluation.state === "not-played") {
     result.append(createElement("p", "", "Not yet played"));
   } else if (evaluation.state === "unavailable") {
@@ -541,6 +551,9 @@ function renderPredictionDetails(data) {
       const state = correct === null ? "unavailable" : correct ? "correct" : "incorrect";
       const text = correct === null ? "Unavailable" : correct ? "Correct" : "Incorrect";
       result.append(createElement("p", `prediction-result-${state}`, `${label}: ${text}`));
+    }
+    if (resultMarket) {
+      result.append(createElement("p", "", "Saved predictions may have been generated after kickoff."));
     }
   }
   predictionDetails.append(result);

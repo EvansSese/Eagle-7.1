@@ -331,7 +331,7 @@ class FixturePredictionTests(unittest.TestCase):
             with duckdb.connect(str(dataset)) as con:
                 con.execute('UPDATE "1-dataset-metadata" SET preparation_id = ?', ["v2"])
             stale = server.get_prediction_fixture_details(1, 2024, 1, self.root / "catalog.ddb")
-            self.assertEqual(stale["market_predictions"], [])
+            self.assertEqual(stale["market_predictions"][0]["prediction"], "H")
 
     def test_screen_inference_predicts_the_whole_season(self):
         country_database = self.root / "country.ddb"

@@ -1,0 +1,3095 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "season": "2026",
+        "league": "199"
+    },
+    "errors": [],
+    "results": 44,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 1610812,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-11T15:00:00+00:00",
+                "timestamp": 1786460400,
+                "periods": {
+                    "first": 1786460400,
+                    "second": 1786464000
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2091,
+                    "name": "Trikala",
+                    "logo": "https://media.api-sports.io/football/teams/2091.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1623379,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-17T14:00:00+00:00",
+                "timestamp": 1786975200,
+                "periods": {
+                    "first": 1786975200,
+                    "second": 1786978800
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1610818,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-17T15:00:00+00:00",
+                "timestamp": 1786978800,
+                "periods": {
+                    "first": 1786978800,
+                    "second": 1786982400
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2094,
+                    "name": "Anagennisi Karditsas",
+                    "logo": "https://media.api-sports.io/football/teams/2094.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1610816,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-17T18:00:00+00:00",
+                "timestamp": 1786989600,
+                "periods": {
+                    "first": 1786989600,
+                    "second": 1786993200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kaftanzoglio Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 17991,
+                    "name": "Iraklis 1908",
+                    "logo": "https://media.api-sports.io/football/teams/17991.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1610813,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-18T16:00:00+00:00",
+                "timestamp": 1787068800,
+                "periods": {
+                    "first": 1787068800,
+                    "second": 1787072400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Peristeri Stadium",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 26587,
+                    "name": "Pyrgos 1968",
+                    "logo": "https://media.api-sports.io/football/teams/26587.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1610819,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-18T18:00:00+00:00",
+                "timestamp": 1787076000,
+                "periods": {
+                    "first": 1787076000,
+                    "second": 1787079600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Levadia Stadium",
+                    "city": "Levadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1610820,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-19T14:00:00+00:00",
+                "timestamp": 1787148000,
+                "periods": {
+                    "first": 1787148000,
+                    "second": 1787151600
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 3,
+                    "away": 1
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1610822,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-19T14:00:00+00:00",
+                "timestamp": 1787148000,
+                "periods": {
+                    "first": 1787148000,
+                    "second": 1787151600
+                },
+                "venue": {
+                    "id": 4680,
+                    "name": "Dimotiko Stadio Zakynthos",
+                    "city": "Zakynthos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 6326,
+                    "name": "Zakynthos",
+                    "logo": "https://media.api-sports.io/football/teams/6326.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 6
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 6
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1610814,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-19T14:00:00+00:00",
+                "timestamp": 1787148000,
+                "periods": {
+                    "first": 1787148000,
+                    "second": 1787151600
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12367,
+                    "name": "Nestos Chrisoupolis",
+                    "logo": "https://media.api-sports.io/football/teams/12367.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2102,
+                    "name": "Apollon Pontou",
+                    "logo": "https://media.api-sports.io/football/teams/2102.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1610817,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-19T14:15:00+00:00",
+                "timestamp": 1787148900,
+                "periods": {
+                    "first": 1787148900,
+                    "second": 1787152500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kalamata Metropolitan Stadium",
+                    "city": "Kalamata"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5046,
+                    "name": "Kalamata",
+                    "logo": "https://media.api-sports.io/football/teams/5046.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1610821,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-19T16:00:00+00:00",
+                "timestamp": 1787155200,
+                "periods": {
+                    "first": 1787155200,
+                    "second": 1787158800
+                },
+                "venue": {
+                    "id": 2734,
+                    "name": "Dimotiko Stadio Serron",
+                    "city": "Serres"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 10
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2090,
+                    "name": "Panthrakikos",
+                    "logo": "https://media.api-sports.io/football/teams/2090.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1610815,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-24T14:30:00+00:00",
+                "timestamp": 1787581800,
+                "periods": {
+                    "first": 1787581800,
+                    "second": 1787585400
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Qualifying Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 22244,
+                    "name": "Ellas Syros",
+                    "logo": "https://media.api-sports.io/football/teams/22244.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12403,
+                    "name": "Marko",
+                    "logo": "https://media.api-sports.io/football/teams/12403.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635494,
+                "referee": "M. Matsoukas",
+                "timezone": "UTC",
+                "date": "2026-09-01T15:00:00+00:00",
+                "timestamp": 1788274800,
+                "periods": {
+                    "first": 1788274800,
+                    "second": 1788278400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Panthessaliko Stadium",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 5046,
+                    "name": "Kalamata",
+                    "logo": "https://media.api-sports.io/football/teams/5046.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635489,
+                "referee": "K. Eleftherios",
+                "timezone": "UTC",
+                "date": "2026-09-02T14:00:00+00:00",
+                "timestamp": 1788357600,
+                "periods": {
+                    "first": 1788357600,
+                    "second": 1788361200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Municipal Stadium of Chrysoupoli",
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12367,
+                    "name": "Nestos Chrisoupolis",
+                    "logo": "https://media.api-sports.io/football/teams/12367.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635490,
+                "referee": "V. Fitsas",
+                "timezone": "UTC",
+                "date": "2026-09-02T14:30:00+00:00",
+                "timestamp": 1788359400,
+                "periods": {
+                    "first": 1788359400,
+                    "second": 1788363000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Markopoulo Municipal Stadium",
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12403,
+                    "name": "Marko",
+                    "logo": "https://media.api-sports.io/football/teams/12403.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635488,
+                "referee": "A. Katsikogiannis",
+                "timezone": "UTC",
+                "date": "2026-09-02T17:00:00+00:00",
+                "timestamp": 1788368400,
+                "periods": {
+                    "first": 1788368400,
+                    "second": 1788372000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "AEL FC Arena",
+                    "city": "Larissa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635492,
+                "referee": "S. Tsimenteridis",
+                "timezone": "UTC",
+                "date": "2026-09-02T17:00:00+00:00",
+                "timestamp": 1788368400,
+                "periods": {
+                    "first": 1788368400,
+                    "second": 1788372000
+                },
+                "venue": {
+                    "id": 2734,
+                    "name": "Dimotiko Stadio Serron",
+                    "city": "Serres"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635493,
+                "referee": "F. Polychronis",
+                "timezone": "UTC",
+                "date": "2026-09-02T19:15:00+00:00",
+                "timestamp": 1788376500,
+                "periods": {
+                    "first": 1788376500,
+                    "second": 1788380100
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Toumba Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635491,
+                "referee": "K. Tsetsilas",
+                "timezone": "UTC",
+                "date": "2026-09-03T18:00:00+00:00",
+                "timestamp": 1788458400,
+                "periods": {
+                    "first": 1788458400,
+                    "second": 1788462000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Olympic Stadium of Athens",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 1",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635498,
+                "referee": "C. Vergetis",
+                "timezone": "UTC",
+                "date": "2026-09-08T18:45:00+00:00",
+                "timestamp": 1788893100,
+                "periods": {
+                    "first": 1788893100,
+                    "second": 1788896700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Georgios Karaiskakis Stadium",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635497,
+                "referee": "K. Tsetsilas",
+                "timezone": "UTC",
+                "date": "2026-09-09T14:00:00+00:00",
+                "timestamp": 1788962400,
+                "periods": {
+                    "first": 1788962400,
+                    "second": 1788966000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pankritio Stadium",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 12367,
+                    "name": "Nestos Chrisoupolis",
+                    "logo": "https://media.api-sports.io/football/teams/12367.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1638573,
+                "referee": "A. Tzilos",
+                "timezone": "UTC",
+                "date": "2026-09-10T14:45:00+00:00",
+                "timestamp": 1789051500,
+                "periods": {
+                    "first": 1789051500,
+                    "second": 1789055100
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Theodoros Kolokotronis Stadium",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1638574,
+                "referee": "F. Daoulas",
+                "timezone": "UTC",
+                "date": "2026-09-16T12:00:00+00:00",
+                "timestamp": 1789560000,
+                "periods": {
+                    "first": 1789560000,
+                    "second": 1789563600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pantelis Magoulas Stadium",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635499,
+                "referee": "A. Katsikogiannis",
+                "timezone": "UTC",
+                "date": "2026-09-16T13:45:00+00:00",
+                "timestamp": 1789566300,
+                "periods": {
+                    "first": 1789566300,
+                    "second": 1789569900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kleanthis Vikelidis Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 12403,
+                    "name": "Marko",
+                    "logo": "https://media.api-sports.io/football/teams/12403.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635502,
+                "referee": "A. Tzilos",
+                "timezone": "UTC",
+                "date": "2026-09-16T14:45:00+00:00",
+                "timestamp": 1789569900,
+                "periods": {
+                    "first": 1789569900,
+                    "second": 1789573500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Apostolos Nikolaidis Stadium",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635500,
+                "referee": "K. Tsetsilas",
+                "timezone": "UTC",
+                "date": "2026-09-16T17:00:00+00:00",
+                "timestamp": 1789578000,
+                "periods": {
+                    "first": 1789578000,
+                    "second": 1789581600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Peristeri Stadium",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635501,
+                "referee": "M. Gioumatzidis",
+                "timezone": "UTC",
+                "date": "2026-09-17T13:30:00+00:00",
+                "timestamp": 1789651800,
+                "periods": {
+                    "first": 1789651800,
+                    "second": 1789655400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kalamata Metropolitan Stadium",
+                    "city": "Kalamata"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5046,
+                    "name": "Kalamata",
+                    "logo": "https://media.api-sports.io/football/teams/5046.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635495,
+                "referee": "S. Zampalas",
+                "timezone": "UTC",
+                "date": "2026-09-17T14:45:00+00:00",
+                "timestamp": 1789656300,
+                "periods": {
+                    "first": 1789656300,
+                    "second": 1789659900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Allwyn Arena",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 2
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 8,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 6,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 8,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635509,
+                "referee": "M. Gioumatzidis",
+                "timezone": "UTC",
+                "date": "2026-10-27T14:00:00+00:00",
+                "timestamp": 1793109600,
+                "periods": {
+                    "first": 1793109600,
+                    "second": 1793113200
+                },
+                "venue": {
+                    "id": 2734,
+                    "name": "Dimotiko Stadio Serron",
+                    "city": "Serres"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1638575,
+                "referee": "K. Eleftherios",
+                "timezone": "UTC",
+                "date": "2026-10-27T15:30:00+00:00",
+                "timestamp": 1793115000,
+                "periods": {
+                    "first": 1793115000,
+                    "second": 1793118600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Theodoros Kolokotronis Stadium",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635505,
+                "referee": "P. Koukoulas",
+                "timezone": "UTC",
+                "date": "2026-10-28T13:00:00+00:00",
+                "timestamp": 1793192400,
+                "periods": {
+                    "first": 1793192400,
+                    "second": 1793196000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Chrysoupoli Municipal Stadium",
+                    "city": "Chrysoupoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12367,
+                    "name": "Nestos Chrisoupolis",
+                    "logo": "https://media.api-sports.io/football/teams/12367.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 5046,
+                    "name": "Kalamata",
+                    "logo": "https://media.api-sports.io/football/teams/5046.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635507,
+                "referee": "K. Katikos",
+                "timezone": "UTC",
+                "date": "2026-10-28T13:00:00+00:00",
+                "timestamp": 1793192400,
+                "periods": {
+                    "first": 1793192400,
+                    "second": 1793196000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Markopoulo Municipal Stadium",
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12403,
+                    "name": "Marko",
+                    "logo": "https://media.api-sports.io/football/teams/12403.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635508,
+                "referee": "A. Tsakalidis",
+                "timezone": "UTC",
+                "date": "2026-10-28T15:30:00+00:00",
+                "timestamp": 1793201400,
+                "periods": {
+                    "first": 1793201400,
+                    "second": 1793205000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Olympic Stadium of Athens",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635504,
+                "referee": "F. Polychronis",
+                "timezone": "UTC",
+                "date": "2026-10-28T17:30:00+00:00",
+                "timestamp": 1793208600,
+                "periods": {
+                    "first": 1793208600,
+                    "second": 1793212200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "AEL FC Arena",
+                    "city": "Larissa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635510,
+                "referee": "A. Evangelou",
+                "timezone": "UTC",
+                "date": "2026-10-28T18:30:00+00:00",
+                "timestamp": 1793212200,
+                "periods": {
+                    "first": 1793212200,
+                    "second": 1793215800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Toumba Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635511,
+                "referee": "G. Kokkinos",
+                "timezone": "UTC",
+                "date": "2026-10-29T16:00:00+00:00",
+                "timestamp": 1793289600,
+                "periods": {
+                    "first": 1793289600,
+                    "second": 1793293200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Panthessaliko Stadium",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635519,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-02T17:00:00+00:00",
+                "timestamp": 1796230800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Georgios Karaiskakis Stadium",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1638576,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-02T17:00:00+00:00",
+                "timestamp": 1796230800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Allwyn Arena",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 575,
+                    "name": "AEK Athens FC",
+                    "logo": "https://media.api-sports.io/football/teams/575.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635513,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-02T17:00:00+00:00",
+                "timestamp": 1796230800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kleanthis Vikelidis Stadium",
+                    "city": "Thessaloniki"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 2099,
+                    "name": "Panserraikos",
+                    "logo": "https://media.api-sports.io/football/teams/2099.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635518,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-02T17:00:00+00:00",
+                "timestamp": 1796230800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pankritio Stadium",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 2110,
+                    "name": "Volos NFC",
+                    "logo": "https://media.api-sports.io/football/teams/2110.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635515,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-02T17:00:00+00:00",
+                "timestamp": 1796230800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kalamata Metropolitan Stadium",
+                    "city": "Kalamata"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5046,
+                    "name": "Kalamata",
+                    "logo": "https://media.api-sports.io/football/teams/5046.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635516,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-02T17:00:00+00:00",
+                "timestamp": 1796230800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Dimotiko Gipedo Neapolis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5050,
+                    "name": "Kifisia",
+                    "logo": "https://media.api-sports.io/football/teams/5050.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 953,
+                    "name": "Larisa",
+                    "logo": "https://media.api-sports.io/football/teams/953.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635517,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-02T17:00:00+00:00",
+                "timestamp": 1796230800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12403,
+                    "name": "Marko",
+                    "logo": "https://media.api-sports.io/football/teams/12403.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1635514,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-02T17:00:00+00:00",
+                "timestamp": 1796230800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Peristeri Stadium",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2026,
+                "round": "Greek Cup - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12367,
+                    "name": "Nestos Chrisoupolis",
+                    "logo": "https://media.api-sports.io/football/teams/12367.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

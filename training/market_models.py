@@ -30,6 +30,7 @@ from sklearn.model_selection import BaseCrossValidator
 
 from core.database import connect_existing_database
 from core.fixture_dates import fixture_dates_utc
+from core.fixture_teams import fixture_team_names
 from training.deep_learning.train_sequence_models import _build_sequences, _read_fixture_tables
 from training.market_targets import build_market_targets
 
@@ -268,7 +269,9 @@ def sequence_splits(country_database, league_id, frames):
             raise ValueError("A prepared fixture is missing from raw sequence history")
         matched = raw.loc[ids]
         for column in ("home_team", "away_team", "home_goals", "away_goals", "date"):
-            if not np.array_equal(matched[column].to_numpy(), frame[column].to_numpy()):
+            expected = (fixture_team_names(frame[column])
+                        if column in ("home_team", "away_team") else frame[column])
+            if expected.isna().any() or not np.array_equal(matched[column].to_numpy(), expected.to_numpy()):
                 raise ValueError(f"Raw and prepared fixtures differ in {column}; re-prepare datasets")
         positions = raw.index.get_indexer(ids)
         result.append({name: values[positions] for name, values in sequences.items()})
@@ -389,8 +392,9 @@ def _load_prediction_data(database, country_database, league_id):
     raw = rows.set_index("fixture_id")
     matched = raw.loc[frame["fixture_id"].tolist()]
     for column in ("home_team", "away_team", "date"):
-        expected = fixture_dates_utc(frame[column]) if column == "date" else frame[column]
-        if not np.array_equal(matched[column].to_numpy(), expected.to_numpy()):
+        expected = (fixture_dates_utc(frame[column]) if column == "date"
+                    else fixture_team_names(frame[column]))
+        if expected.isna().any() or not np.array_equal(matched[column].to_numpy(), expected.to_numpy()):
             raise ValueError(f"Raw and prediction fixtures differ in {column}; re-prepare datasets")
     positions = raw.index.get_indexer(frame["fixture_id"])
     return add_team_differences(frame), {name: values[positions] for name, values in sequences.items()}
@@ -654,6 +658,81 @@ def train_market_models(league_id, dataset_database, country_database, model_roo
             progress_callback(completed, total, f"Published {target} model and predictions.")
         tf.keras.backend.clear_session()
     return {"run_id": run_id, "models": selected, "message": f"Saved {len(selected)} selected market models."}
+
+
+def predict_market_models(league_id, dataset_database, country_database,
+                          progress_callback=None, *, target_names=TARGETS, market_callback=None):
+    """Refresh current-season predictions from the latest saved model of each target.
+
+    Models are trained on completed seasons only, so they stay valid when datasets are
+    reprocessed and re-prepared; only the prediction rows are replaced.
+    """
+    import tensorflow as tf
+
+    target_names = tuple(target_names)
+    if not target_names or set(target_names) - set(TARGETS):
+        raise ValueError("target_names must be a non-empty selection of supported targets")
+    runs_table = _quote(f"{int(league_id)}-market-model-runs")
+    prediction_table = _quote(f"{int(league_id)}-market-predictions")
+    with connect_existing_database(dataset_database) as connection:
+        if not connection.execute(
+            "SELECT count(*) FROM information_schema.tables WHERE table_name = ?",
+            [f"{int(league_id)}-market-model-runs"],
+        ).fetchone()[0]:
+            raise ValueError("No market models have been trained for this league")
+        records = connection.execute(
+            f"SELECT target, run_id, artifact_path FROM {runs_table} "
+            "QUALIFY row_number() OVER (PARTITION BY target ORDER BY created_at DESC, run_id DESC) = 1"
+        ).fetchall()
+    available = {target: (run_id, Path(path)) for target, run_id, path in records
+                 if target in target_names and Path(path).is_file()}
+    if not available:
+        raise ValueError("No trained market model artifacts were found; train market models first")
+    upcoming, upcoming_sequences = _load_prediction_data(dataset_database, country_database, league_id)
+    published = []
+    for index, target in enumerate((t for t in target_names if t in available), 1):
+        run_id, path = available[target]
+        artifact = load_market_artifact(path)
+        metadata = artifact["metadata"]
+        classes = np.array(metadata["classes"]) if target in CLASSIFICATION_TARGETS else None
+        if metadata["feature_bundle"] == "team_history":
+            values = _network_predict(artifact["model"], upcoming_sequences)
+        else:
+            missing = [name for name in metadata["features"] if name not in upcoming.columns]
+            if missing:
+                raise ValueError(
+                    f"The {target} model needs features missing from the prepared dataset "
+                    f"({', '.join(missing[:5])}); retrain market models"
+                )
+            x = feature_frame(upcoming, metadata["features"])
+            if artifact["preprocessor"] is not None:
+                x = artifact["preprocessor"].transform(x).astype(np.float32)
+            if artifact["neural"]:
+                values = _network_predict(artifact["model"], x)
+            elif classes is not None:
+                values = artifact["model"].predict_proba(x)
+            else:
+                values = artifact["model"].predict(x)
+        rows = _prediction_rows(run_id, target, upcoming["fixture_id"], values, classes)
+        with PUBLICATION_LOCK, duckdb.connect(str(dataset_database)) as connection:
+            connection.execute("BEGIN")
+            try:
+                connection.execute(f"DELETE FROM {prediction_table} WHERE run_id = ? AND target = ?", [run_id, target])
+                connection.executemany(
+                    f"INSERT INTO {prediction_table} VALUES (?, current_timestamp, ?, ?, ?, ?)", rows)
+                connection.execute("COMMIT")
+            except Exception:
+                connection.execute("ROLLBACK")
+                raise
+        published.append({"target": target, "algorithm": metadata["algorithm"],
+                          "feature_bundle": metadata["feature_bundle"]})
+        if market_callback:
+            market_callback(published[-1], len(rows))
+        if progress_callback:
+            progress_callback(index, len(available), f"Predicted {target} with the saved model.")
+        tf.keras.backend.clear_session()
+    return {"models": published,
+            "message": f"Updated current-season predictions from {len(published)} saved market models."}
 
 
 def main():

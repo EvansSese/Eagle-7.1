@@ -24,8 +24,8 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Jan Breydel Stadium",
-                    "city": "Bruges"
+                    "name": "Jan Breydel Stadion",
+                    "city": "Brugge"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -84,7 +84,7 @@
         {
             "fixture": {
                 "id": 1558583,
-                "referee": "Jasper Vergoote, Belgium",
+                "referee": "J. Vergoote",
                 "timezone": "UTC",
                 "date": "2026-08-08T16:15:00+00:00",
                 "timestamp": 1786205700,
@@ -94,7 +94,7 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Maurice Dufrasne",
+                    "name": "Maurice Dufrasnestadion",
                     "city": "Liege"
                 },
                 "status": {
@@ -154,7 +154,7 @@
         {
             "fixture": {
                 "id": 1558585,
-                "referee": "Bert Put, Belgium",
+                "referee": "B. Put",
                 "timezone": "UTC",
                 "date": "2026-08-08T18:45:00+00:00",
                 "timestamp": 1786214700,
@@ -224,7 +224,7 @@
         {
             "fixture": {
                 "id": 1558584,
-                "referee": "Anthony Letellier, Belgium",
+                "referee": "A. Letellier",
                 "timezone": "UTC",
                 "date": "2026-08-08T18:45:00+00:00",
                 "timestamp": 1786214700,
@@ -234,8 +234,8 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Stayen",
-                    "city": "Sint- Truiden"
+                    "name": "Daio Wasabi Stayen",
+                    "city": "Sint-Truiden"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -294,7 +294,7 @@
         {
             "fixture": {
                 "id": 1558586,
-                "referee": "Eric Lambrechts, Belgium",
+                "referee": "E. Lambrechts",
                 "timezone": "UTC",
                 "date": "2026-08-09T11:30:00+00:00",
                 "timestamp": 1786275000,
@@ -364,7 +364,7 @@
         {
             "fixture": {
                 "id": 1558587,
-                "referee": "Kevin van Damme, Belgium",
+                "referee": "K. van Damme",
                 "timezone": "UTC",
                 "date": "2026-08-09T14:00:00+00:00",
                 "timestamp": 1786284000,
@@ -434,7 +434,7 @@
         {
             "fixture": {
                 "id": 1558582,
-                "referee": "Michiel Allaerts, Belgium",
+                "referee": "M. Allaerts",
                 "timezone": "UTC",
                 "date": "2026-08-09T14:00:00+00:00",
                 "timestamp": 1786284000,
@@ -504,7 +504,7 @@
         {
             "fixture": {
                 "id": 1558588,
-                "referee": "Lawrence Visser, Belgium",
+                "referee": "L. Visser",
                 "timezone": "UTC",
                 "date": "2026-08-09T16:30:00+00:00",
                 "timestamp": 1786293000,
@@ -515,7 +515,7 @@
                 "venue": {
                     "id": null,
                     "name": "Lotto Park",
-                    "city": "Brussels"
+                    "city": "Anderlecht"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -574,7 +574,7 @@
         {
             "fixture": {
                 "id": 1558589,
-                "referee": "Wesli De Cremer, Belgium",
+                "referee": "W. De Cremer",
                 "timezone": "UTC",
                 "date": "2026-08-09T17:15:00+00:00",
                 "timestamp": 1786295700,
@@ -644,7 +644,7 @@
         {
             "fixture": {
                 "id": 1558590,
-                "referee": "Jan Boterberg, Belgium",
+                "referee": "J. Boterberg",
                 "timezone": "UTC",
                 "date": "2026-08-14T18:45:00+00:00",
                 "timestamp": 1786733100,
@@ -654,8 +654,8 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Jan Breydel Stadium",
-                    "city": "Bruges"
+                    "name": "Jan Breydel Stadion",
+                    "city": "Brugge"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -784,7 +784,7 @@
         {
             "fixture": {
                 "id": 1558592,
-                "referee": "Nicolas Laforge, Belgium",
+                "referee": "N. Laforge",
                 "timezone": "UTC",
                 "date": "2026-08-15T16:15:00+00:00",
                 "timestamp": 1786810500,
@@ -854,7 +854,7 @@
         {
             "fixture": {
                 "id": 1558594,
-                "referee": "Jasper Vergoote, Belgium",
+                "referee": "J. Vergoote",
                 "timezone": "UTC",
                 "date": "2026-08-15T18:45:00+00:00",
                 "timestamp": 1786819500,
@@ -864,7 +864,7 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "The King Power AT Den Dreef Stadium",
+                    "name": "Den Dreef",
                     "city": "Heverlee"
                 },
                 "status": {
@@ -924,7 +924,7 @@
         {
             "fixture": {
                 "id": 1558593,
-                "referee": "Lawrence Visser, Belgium",
+                "referee": "L. Visser",
                 "timezone": "UTC",
                 "date": "2026-08-15T18:45:00+00:00",
                 "timestamp": 1786819500,
@@ -994,7 +994,7 @@
         {
             "fixture": {
                 "id": 1558595,
-                "referee": "Nathan Verboomen, Belgium",
+                "referee": "N. Verboomen",
                 "timezone": "UTC",
                 "date": "2026-08-16T11:30:00+00:00",
                 "timestamp": 1786879800,
@@ -1064,7 +1064,7 @@
         {
             "fixture": {
                 "id": 1558596,
-                "referee": "Bert Put, Belgium",
+                "referee": "B. Put",
                 "timezone": "UTC",
                 "date": "2026-08-16T14:00:00+00:00",
                 "timestamp": 1786888800,
@@ -1134,7 +1134,7 @@
         {
             "fixture": {
                 "id": 1558597,
-                "referee": "Bram Van Driessche, Belgium",
+                "referee": "B. Van Driessche",
                 "timezone": "UTC",
                 "date": "2026-08-16T16:30:00+00:00",
                 "timestamp": 1786897800,
@@ -1144,7 +1144,7 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Veoliastadion Achter De Kazerne",
+                    "name": "Achter de Kazerne",
                     "city": "Mechelen"
                 },
                 "status": {
@@ -1204,7 +1204,7 @@
         {
             "fixture": {
                 "id": 1558598,
-                "referee": "Kevin van Damme, Belgium",
+                "referee": "K. van Damme",
                 "timezone": "UTC",
                 "date": "2026-08-16T17:15:00+00:00",
                 "timestamp": 1786900500,
@@ -1274,7 +1274,7 @@
         {
             "fixture": {
                 "id": 1558599,
-                "referee": "Nathan Verboomen, Belgium",
+                "referee": "N. Verboomen",
                 "timezone": "UTC",
                 "date": "2026-08-21T18:45:00+00:00",
                 "timestamp": 1787337900,
@@ -1284,7 +1284,7 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Maurice Dufrasne",
+                    "name": "Maurice Dufrasnestadion",
                     "city": "Liege"
                 },
                 "status": {
@@ -1344,7 +1344,7 @@
         {
             "fixture": {
                 "id": 1558600,
-                "referee": "Michiel Allaerts, Belgium",
+                "referee": "M. Allaerts",
                 "timezone": "UTC",
                 "date": "2026-08-22T14:00:00+00:00",
                 "timestamp": 1787407200,
@@ -1414,7 +1414,7 @@
         {
             "fixture": {
                 "id": 1558601,
-                "referee": "Jan Boterberg, Belgium",
+                "referee": "J. Boterberg",
                 "timezone": "UTC",
                 "date": "2026-08-22T16:15:00+00:00",
                 "timestamp": 1787415300,
@@ -1484,7 +1484,7 @@
         {
             "fixture": {
                 "id": 1558602,
-                "referee": "Jasper Vergoote, Belgium",
+                "referee": "J. Vergoote",
                 "timezone": "UTC",
                 "date": "2026-08-22T18:45:00+00:00",
                 "timestamp": 1787424300,
@@ -1554,7 +1554,7 @@
         {
             "fixture": {
                 "id": 1558605,
-                "referee": "Bert Verbeke, Netherlands",
+                "referee": "B. Verbeke",
                 "timezone": "UTC",
                 "date": "2026-08-23T14:00:00+00:00",
                 "timestamp": 1787493600,
@@ -1571,7 +1571,7 @@
                     "long": "Match Finished",
                     "short": "FT",
                     "elapsed": 90,
-                    "extra": 2
+                    "extra": null
                 }
             },
             "league": {
@@ -1624,7 +1624,7 @@
         {
             "fixture": {
                 "id": 1558606,
-                "referee": "Nicolas Laforge, Belgium",
+                "referee": "N. Laforge",
                 "timezone": "UTC",
                 "date": "2026-08-23T16:30:00+00:00",
                 "timestamp": 1787502600,
@@ -1634,8 +1634,8 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Jan Breydel Stadium",
-                    "city": "Bruges"
+                    "name": "Jan Breydel Stadion",
+                    "city": "Brugge"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -1694,7 +1694,7 @@
         {
             "fixture": {
                 "id": 1558608,
-                "referee": "Bert Verbeke, Netherlands",
+                "referee": "B. Verbeke",
                 "timezone": "UTC",
                 "date": "2026-08-28T18:45:00+00:00",
                 "timestamp": 1787942700,
@@ -1764,7 +1764,7 @@
         {
             "fixture": {
                 "id": 1558609,
-                "referee": "Anthony Letellier, Belgium",
+                "referee": "A. Letellier",
                 "timezone": "UTC",
                 "date": "2026-08-29T14:00:00+00:00",
                 "timestamp": 1788012000,
@@ -1834,7 +1834,7 @@
         {
             "fixture": {
                 "id": 1558610,
-                "referee": "Wesli De Cremer, Belgium",
+                "referee": "W. De Cremer",
                 "timezone": "UTC",
                 "date": "2026-08-29T16:15:00+00:00",
                 "timestamp": 1788020100,
@@ -1904,7 +1904,7 @@
         {
             "fixture": {
                 "id": 1558612,
-                "referee": "Kevin van Damme, Belgium",
+                "referee": "K. van Damme",
                 "timezone": "UTC",
                 "date": "2026-08-29T18:45:00+00:00",
                 "timestamp": 1788029100,
@@ -1914,7 +1914,7 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "The King Power AT Den Dreef Stadium",
+                    "name": "Den Dreef",
                     "city": "Heverlee"
                 },
                 "status": {
@@ -1974,7 +1974,7 @@
         {
             "fixture": {
                 "id": 1558611,
-                "referee": "Massimiliano Ledda, Belgium",
+                "referee": "M. Ledda",
                 "timezone": "UTC",
                 "date": "2026-08-29T18:45:00+00:00",
                 "timestamp": 1788029100,
@@ -1984,8 +1984,8 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Jan Breydel Stadium",
-                    "city": "Bruges"
+                    "name": "Jan Breydel Stadion",
+                    "city": "Brugge"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -2044,7 +2044,7 @@
         {
             "fixture": {
                 "id": 1558613,
-                "referee": "Eric Lambrechts, Belgium",
+                "referee": "E. Lambrechts",
                 "timezone": "UTC",
                 "date": "2026-08-30T11:30:00+00:00",
                 "timestamp": 1788089400,
@@ -2114,7 +2114,7 @@
         {
             "fixture": {
                 "id": 1558614,
-                "referee": "Bram Van Driessche, Belgium",
+                "referee": "B. Van Driessche",
                 "timezone": "UTC",
                 "date": "2026-08-30T14:00:00+00:00",
                 "timestamp": 1788098400,
@@ -2184,7 +2184,7 @@
         {
             "fixture": {
                 "id": 1558615,
-                "referee": "Lawrence Visser, Belgium",
+                "referee": "L. Visser",
                 "timezone": "UTC",
                 "date": "2026-08-30T16:30:00+00:00",
                 "timestamp": 1788107400,
@@ -2324,7 +2324,7 @@
         {
             "fixture": {
                 "id": 1558607,
-                "referee": "Nathan Verboomen, Belgium",
+                "referee": "N. Verboomen",
                 "timezone": "UTC",
                 "date": "2026-09-02T18:30:00+00:00",
                 "timestamp": 1788373800,
@@ -2334,8 +2334,8 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Stayen",
-                    "city": "Sint- Truiden"
+                    "name": "Daio Wasabi Stayen",
+                    "city": "Sint-Truiden"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -2394,7 +2394,7 @@
         {
             "fixture": {
                 "id": 1558604,
-                "referee": "Bert Put, Belgium",
+                "referee": "B. Put",
                 "timezone": "UTC",
                 "date": "2026-09-03T18:30:00+00:00",
                 "timestamp": 1788460200,
@@ -2405,7 +2405,7 @@
                 "venue": {
                     "id": null,
                     "name": "Lotto Park",
-                    "city": "Brussels"
+                    "city": "Anderlecht"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -2464,7 +2464,7 @@
         {
             "fixture": {
                 "id": 1558603,
-                "referee": "Michiel Allaerts, Belgium",
+                "referee": "M. Allaerts",
                 "timezone": "UTC",
                 "date": "2026-09-03T18:30:00+00:00",
                 "timestamp": 1788460200,
@@ -2534,7 +2534,7 @@
         {
             "fixture": {
                 "id": 1558617,
-                "referee": null,
+                "referee": "Simon Bourdeaud'hui, Belgium",
                 "timezone": "UTC",
                 "date": "2026-09-04T18:45:00+00:00",
                 "timestamp": 1788547500,
@@ -2604,7 +2604,7 @@
         {
             "fixture": {
                 "id": 1558618,
-                "referee": "Nicolas Laforge, Belgium",
+                "referee": "N. Laforge",
                 "timezone": "UTC",
                 "date": "2026-09-05T14:00:00+00:00",
                 "timestamp": 1788616800,
@@ -2684,7 +2684,7 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Veoliastadion Achter De Kazerne",
+                    "name": "Achter de Kazerne",
                     "city": "Mechelen"
                 },
                 "status": {
@@ -2755,7 +2755,7 @@
                 "venue": {
                     "id": null,
                     "name": "Maurice Dufrasnestadion",
-                    "city": null
+                    "city": "Liege"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -2814,7 +2814,7 @@
         {
             "fixture": {
                 "id": 1558621,
-                "referee": "Bert Verbeke, Netherlands",
+                "referee": "B. Verbeke",
                 "timezone": "UTC",
                 "date": "2026-09-05T18:45:00+00:00",
                 "timestamp": 1788633900,
@@ -2824,8 +2824,8 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Stayen",
-                    "city": "Sint- Truiden"
+                    "name": "Daio Wasabi Stayen",
+                    "city": "Sint-Truiden"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -2884,7 +2884,7 @@
         {
             "fixture": {
                 "id": 1558622,
-                "referee": "Yusuke Araki, Japan",
+                "referee": "Y. Araki",
                 "timezone": "UTC",
                 "date": "2026-09-06T11:30:00+00:00",
                 "timestamp": 1788694200,
@@ -2894,8 +2894,8 @@
                 },
                 "venue": {
                     "id": null,
-                    "name": "Jan Breydel Stadium",
-                    "city": "Bruges"
+                    "name": "Jan Breydel Stadion",
+                    "city": "Brugge"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -2954,7 +2954,7 @@
         {
             "fixture": {
                 "id": 1558623,
-                "referee": "Jasper Vergoote, Belgium",
+                "referee": "J. Vergoote",
                 "timezone": "UTC",
                 "date": "2026-09-06T14:00:00+00:00",
                 "timestamp": 1788703200,
@@ -2964,7 +2964,7 @@
                 },
                 "venue": {
                     "id": 182,
-                    "name": "Guldensporenstadion",
+                    "name": "Guldensporen Stadion",
                     "city": "Kortrijk"
                 },
                 "status": {
@@ -3024,7 +3024,7 @@
         {
             "fixture": {
                 "id": 1558624,
-                "referee": "Jan Boterberg, Belgium",
+                "referee": "J. Boterberg",
                 "timezone": "UTC",
                 "date": "2026-09-06T16:30:00+00:00",
                 "timestamp": 1788712200,
@@ -3035,7 +3035,7 @@
                 "venue": {
                     "id": null,
                     "name": "Lotto Park",
-                    "city": "Brussels"
+                    "city": "Anderlecht"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -3094,7 +3094,7 @@
         {
             "fixture": {
                 "id": 1558625,
-                "referee": "Wim Smet, Belgium",
+                "referee": "W. Smet",
                 "timezone": "UTC",
                 "date": "2026-09-06T17:15:00+00:00",
                 "timestamp": 1788714900,
@@ -3104,7 +3104,7 @@
                 },
                 "venue": {
                     "id": 189,
-                    "name": "Freethielstadion",
+                    "name": "Freethiel Stadion",
                     "city": "Beveren"
                 },
                 "status": {
@@ -3164,7 +3164,7 @@
         {
             "fixture": {
                 "id": 1558626,
-                "referee": null,
+                "referee": "E. Lambrechts",
                 "timezone": "UTC",
                 "date": "2026-09-11T18:45:00+00:00",
                 "timestamp": 1789152300,
@@ -3234,7 +3234,7 @@
         {
             "fixture": {
                 "id": 1558627,
-                "referee": null,
+                "referee": "K. van Damme",
                 "timezone": "UTC",
                 "date": "2026-09-12T14:00:00+00:00",
                 "timestamp": 1789221600,
@@ -3243,14 +3243,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 189,
                     "name": "Freethiel Stadion",
                     "city": "Beveren"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3269,27 +3269,27 @@
                     "id": 738,
                     "name": "SK Beveren",
                     "logo": "https://media.api-sports.io/football/teams/738.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 735,
                     "name": "St. Truiden",
                     "logo": "https://media.api-sports.io/football/teams/735.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -3304,7 +3304,7 @@
         {
             "fixture": {
                 "id": 1558628,
-                "referee": null,
+                "referee": "B. Put",
                 "timezone": "UTC",
                 "date": "2026-09-12T16:15:00+00:00",
                 "timestamp": 1789229700,
@@ -3318,9 +3318,9 @@
                     "city": "Westerlo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3339,27 +3339,27 @@
                     "id": 261,
                     "name": "KVC Westerlo",
                     "logo": "https://media.api-sports.io/football/teams/261.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 733,
                     "name": "Standard Liege",
                     "logo": "https://media.api-sports.io/football/teams/733.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -3374,7 +3374,7 @@
         {
             "fixture": {
                 "id": 1558629,
-                "referee": null,
+                "referee": "B. Van Driessche",
                 "timezone": "UTC",
                 "date": "2026-09-12T18:45:00+00:00",
                 "timestamp": 1789238700,
@@ -3388,9 +3388,9 @@
                     "city": "Heverlee"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3419,17 +3419,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -3444,7 +3444,7 @@
         {
             "fixture": {
                 "id": 1558630,
-                "referee": null,
+                "referee": "Y. Araki",
                 "timezone": "UTC",
                 "date": "2026-09-12T18:45:00+00:00",
                 "timestamp": 1789238700,
@@ -3458,9 +3458,9 @@
                     "city": "Brussels"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3479,27 +3479,27 @@
                     "id": 1393,
                     "name": "Union St. Gilloise",
                     "logo": "https://media.api-sports.io/football/teams/1393.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 259,
                     "name": "Lommel United",
                     "logo": "https://media.api-sports.io/football/teams/259.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 5,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 5,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -3514,7 +3514,7 @@
         {
             "fixture": {
                 "id": 1558631,
-                "referee": null,
+                "referee": "N. Laforge",
                 "timezone": "UTC",
                 "date": "2026-09-13T11:30:00+00:00",
                 "timestamp": 1789299000,
@@ -3528,9 +3528,9 @@
                     "city": "Brugge"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3549,27 +3549,27 @@
                     "id": 569,
                     "name": "Club Brugge KV",
                     "logo": "https://media.api-sports.io/football/teams/569.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 740,
                     "name": "Antwerp",
                     "logo": "https://media.api-sports.io/football/teams/740.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -3584,7 +3584,7 @@
         {
             "fixture": {
                 "id": 1558632,
-                "referee": null,
+                "referee": "N. Verboomen",
                 "timezone": "UTC",
                 "date": "2026-09-13T14:00:00+00:00",
                 "timestamp": 1789308000,
@@ -3598,9 +3598,9 @@
                     "city": "Genk"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3629,17 +3629,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -3654,7 +3654,7 @@
         {
             "fixture": {
                 "id": 1558633,
-                "referee": null,
+                "referee": "B. Verbeke",
                 "timezone": "UTC",
                 "date": "2026-09-13T16:30:00+00:00",
                 "timestamp": 1789317000,
@@ -3668,9 +3668,9 @@
                     "city": "Waregem"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3689,27 +3689,27 @@
                     "id": 600,
                     "name": "Zulte Waregem",
                     "logo": "https://media.api-sports.io/football/teams/600.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 736,
                     "name": "Charleroi",
                     "logo": "https://media.api-sports.io/football/teams/736.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -3724,7 +3724,7 @@
         {
             "fixture": {
                 "id": 1558634,
-                "referee": null,
+                "referee": "L. Visser",
                 "timezone": "UTC",
                 "date": "2026-09-13T17:15:00+00:00",
                 "timestamp": 1789319700,
@@ -3735,12 +3735,12 @@
                 "venue": {
                     "id": null,
                     "name": "Easi Arena",
-                    "city": null
+                    "city": "La Louviere"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3759,27 +3759,27 @@
                     "id": 5902,
                     "name": "RAAL La Louvière",
                     "logo": "https://media.api-sports.io/football/teams/5902.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 734,
                     "name": "Kortrijk",
                     "logo": "https://media.api-sports.io/football/teams/734.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -3794,7 +3794,7 @@
         {
             "fixture": {
                 "id": 1558635,
-                "referee": null,
+                "referee": "Lothar D'hondt, Belgium",
                 "timezone": "UTC",
                 "date": "2026-09-18T18:45:00+00:00",
                 "timestamp": 1789757100,
@@ -3808,9 +3808,9 @@
                     "city": "Gent"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3829,27 +3829,27 @@
                     "id": 631,
                     "name": "Gent",
                     "logo": "https://media.api-sports.io/football/teams/631.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 733,
                     "name": "Standard Liege",
                     "logo": "https://media.api-sports.io/football/teams/733.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -3864,7 +3864,7 @@
         {
             "fixture": {
                 "id": 1558636,
-                "referee": null,
+                "referee": "J. Vergoote",
                 "timezone": "UTC",
                 "date": "2026-09-19T14:00:00+00:00",
                 "timestamp": 1789826400,
@@ -3873,14 +3873,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 186,
                     "name": "Den Dreef",
                     "city": "Heverlee"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3899,27 +3899,27 @@
                     "id": 260,
                     "name": "OH Leuven",
                     "logo": "https://media.api-sports.io/football/teams/260.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 5902,
                     "name": "RAAL La Louvière",
                     "logo": "https://media.api-sports.io/football/teams/5902.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -3934,7 +3934,7 @@
         {
             "fixture": {
                 "id": 1558637,
-                "referee": null,
+                "referee": "A. Letellier",
                 "timezone": "UTC",
                 "date": "2026-09-19T16:15:00+00:00",
                 "timestamp": 1789834500,
@@ -3948,9 +3948,9 @@
                     "city": "Charleroi"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -3969,27 +3969,27 @@
                     "id": 736,
                     "name": "Charleroi",
                     "logo": "https://media.api-sports.io/football/teams/736.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 741,
                     "name": "Cercle Brugge",
                     "logo": "https://media.api-sports.io/football/teams/741.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -4004,7 +4004,7 @@
         {
             "fixture": {
                 "id": 1558639,
-                "referee": null,
+                "referee": "W. De Cremer",
                 "timezone": "UTC",
                 "date": "2026-09-19T18:45:00+00:00",
                 "timestamp": 1789843500,
@@ -4013,14 +4013,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 20335,
                     "name": "Soevereinstadion",
                     "city": "Lommel"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -4049,17 +4049,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -4074,7 +4074,7 @@
         {
             "fixture": {
                 "id": 1558638,
-                "referee": null,
+                "referee": "Simon Bourdeaud'hui, Belgium",
                 "timezone": "UTC",
                 "date": "2026-09-19T18:45:00+00:00",
                 "timestamp": 1789843500,
@@ -4083,14 +4083,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 174,
                     "name": "Lotto Park",
                     "city": "Anderlecht"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -4109,27 +4109,27 @@
                     "id": 554,
                     "name": "Anderlecht",
                     "logo": "https://media.api-sports.io/football/teams/554.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 600,
                     "name": "Zulte Waregem",
                     "logo": "https://media.api-sports.io/football/teams/600.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -4144,7 +4144,7 @@
         {
             "fixture": {
                 "id": 1558640,
-                "referee": null,
+                "referee": "J. Boterberg",
                 "timezone": "UTC",
                 "date": "2026-09-20T11:30:00+00:00",
                 "timestamp": 1789903800,
@@ -4153,14 +4153,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 175,
                     "name": "Bosuilstadion",
-                    "city": null
+                    "city": "Deurne"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -4179,27 +4179,27 @@
                     "id": 740,
                     "name": "Antwerp",
                     "logo": "https://media.api-sports.io/football/teams/740.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 1393,
                     "name": "Union St. Gilloise",
                     "logo": "https://media.api-sports.io/football/teams/1393.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -4214,7 +4214,7 @@
         {
             "fixture": {
                 "id": 1558641,
-                "referee": null,
+                "referee": "M. Ledda",
                 "timezone": "UTC",
                 "date": "2026-09-20T14:00:00+00:00",
                 "timestamp": 1789912800,
@@ -4223,14 +4223,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 19611,
                     "name": "Daio Wasabi Stayen",
                     "city": "Sint-Truiden"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -4249,27 +4249,27 @@
                     "id": 735,
                     "name": "St. Truiden",
                     "logo": "https://media.api-sports.io/football/teams/735.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 261,
                     "name": "KVC Westerlo",
                     "logo": "https://media.api-sports.io/football/teams/261.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -4284,7 +4284,7 @@
         {
             "fixture": {
                 "id": 1558642,
-                "referee": null,
+                "referee": "L. Visser",
                 "timezone": "UTC",
                 "date": "2026-09-20T16:30:00+00:00",
                 "timestamp": 1789921800,
@@ -4293,14 +4293,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 176,
                     "name": "Jan Breydel Stadion",
                     "city": "Brugge"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -4319,27 +4319,27 @@
                     "id": 569,
                     "name": "Club Brugge KV",
                     "logo": "https://media.api-sports.io/football/teams/569.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 742,
                     "name": "Genk",
                     "logo": "https://media.api-sports.io/football/teams/742.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -4354,7 +4354,7 @@
         {
             "fixture": {
                 "id": 1558643,
-                "referee": null,
+                "referee": "Y. Araki",
                 "timezone": "UTC",
                 "date": "2026-09-20T17:15:00+00:00",
                 "timestamp": 1789924500,
@@ -4363,14 +4363,14 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 182,
                     "name": "Guldensporen Stadion",
                     "city": "Kortrijk"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -4389,27 +4389,27 @@
                     "id": 734,
                     "name": "Kortrijk",
                     "logo": "https://media.api-sports.io/football/teams/734.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 738,
                     "name": "SK Beveren",
                     "logo": "https://media.api-sports.io/football/teams/738.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -4424,24 +4424,24 @@
         {
             "fixture": {
                 "id": 1558644,
-                "referee": null,
+                "referee": "M. Allaerts",
                 "timezone": "UTC",
                 "date": "2026-10-09T18:45:00+00:00",
                 "timestamp": 1791571500,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791571500,
+                    "second": 1791575100
                 },
                 "venue": {
-                    "id": null,
+                    "id": 189,
                     "name": "Freethiel Stadion",
                     "city": "Beveren"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
                 }
             },
             "league": {
@@ -4459,27 +4459,27 @@
                     "id": 738,
                     "name": "SK Beveren",
                     "logo": "https://media.api-sports.io/football/teams/738.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 259,
                     "name": "Lommel United",
                     "logo": "https://media.api-sports.io/football/teams/259.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -4494,13 +4494,13 @@
         {
             "fixture": {
                 "id": 1558645,
-                "referee": null,
+                "referee": "K. van Damme",
                 "timezone": "UTC",
                 "date": "2026-10-10T14:00:00+00:00",
                 "timestamp": 1791640800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791640800,
+                    "second": 1791644400
                 },
                 "venue": {
                     "id": null,
@@ -4508,10 +4508,10 @@
                     "city": "Brugge"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
                 }
             },
             "league": {
@@ -4529,27 +4529,27 @@
                     "id": 741,
                     "name": "Cercle Brugge",
                     "logo": "https://media.api-sports.io/football/teams/741.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 554,
                     "name": "Anderlecht",
                     "logo": "https://media.api-sports.io/football/teams/554.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -4564,23 +4564,23 @@
         {
             "fixture": {
                 "id": 1558648,
-                "referee": null,
+                "referee": "Lothar D'hondt, Belgium",
                 "timezone": "UTC",
                 "date": "2026-10-10T16:15:00+00:00",
                 "timestamp": 1791648900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791648900,
+                    "second": 1791652500
                 },
                 "venue": {
-                    "id": null,
+                    "id": 10514,
                     "name": "Easi Arena",
-                    "city": null
+                    "city": "La Louviere"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -4599,27 +4599,27 @@
                     "id": 5902,
                     "name": "RAAL La Louvière",
                     "logo": "https://media.api-sports.io/football/teams/5902.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 569,
                     "name": "Club Brugge KV",
                     "logo": "https://media.api-sports.io/football/teams/569.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -4634,13 +4634,13 @@
         {
             "fixture": {
                 "id": 1558651,
-                "referee": null,
+                "referee": "N. Laforge",
                 "timezone": "UTC",
                 "date": "2026-10-10T18:45:00+00:00",
                 "timestamp": 1791657900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791657900,
+                    "second": 1791661500
                 },
                 "venue": {
                     "id": 11891,
@@ -4648,10 +4648,10 @@
                     "city": "Waregem"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
                 }
             },
             "league": {
@@ -4669,27 +4669,27 @@
                     "id": 600,
                     "name": "Zulte Waregem",
                     "logo": "https://media.api-sports.io/football/teams/600.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 631,
                     "name": "Gent",
                     "logo": "https://media.api-sports.io/football/teams/631.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -4704,13 +4704,13 @@
         {
             "fixture": {
                 "id": 1558646,
-                "referee": null,
+                "referee": "W. Smet",
                 "timezone": "UTC",
                 "date": "2026-10-10T18:45:00+00:00",
                 "timestamp": 1791657900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791657900,
+                    "second": 1791661500
                 },
                 "venue": {
                     "id": 12455,
@@ -4718,10 +4718,10 @@
                     "city": "Genk"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 2
                 }
             },
             "league": {
@@ -4739,27 +4739,27 @@
                     "id": 742,
                     "name": "Genk",
                     "logo": "https://media.api-sports.io/football/teams/742.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 734,
                     "name": "Kortrijk",
                     "logo": "https://media.api-sports.io/football/teams/734.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -4774,24 +4774,24 @@
         {
             "fixture": {
                 "id": 1558650,
-                "referee": null,
+                "referee": "Simon Bourdeaud'hui, Belgium",
                 "timezone": "UTC",
                 "date": "2026-10-11T11:30:00+00:00",
                 "timestamp": 1791718200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791718200,
+                    "second": 1791721800
                 },
                 "venue": {
                     "id": null,
                     "name": "Maurice Dufrasnestadion",
-                    "city": null
+                    "city": "Liege"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
                 }
             },
             "league": {
@@ -4809,27 +4809,27 @@
                     "id": 733,
                     "name": "Standard Liege",
                     "logo": "https://media.api-sports.io/football/teams/733.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 736,
                     "name": "Charleroi",
                     "logo": "https://media.api-sports.io/football/teams/736.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -4844,13 +4844,13 @@
         {
             "fixture": {
                 "id": 1558649,
-                "referee": null,
+                "referee": "N. Verboomen",
                 "timezone": "UTC",
                 "date": "2026-10-11T14:00:00+00:00",
                 "timestamp": 1791727200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791727200,
+                    "second": 1791730800
                 },
                 "venue": {
                     "id": 194,
@@ -4858,9 +4858,9 @@
                     "city": "Brussels"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -4889,17 +4889,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -4914,13 +4914,13 @@
         {
             "fixture": {
                 "id": 1558652,
-                "referee": null,
+                "referee": "B. Van Driessche",
                 "timezone": "UTC",
                 "date": "2026-10-11T16:30:00+00:00",
                 "timestamp": 1791736200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791736200,
+                    "second": 1791739800
                 },
                 "venue": {
                     "id": 195,
@@ -4928,10 +4928,10 @@
                     "city": "Westerlo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
                 }
             },
             "league": {
@@ -4949,27 +4949,27 @@
                     "id": 261,
                     "name": "KVC Westerlo",
                     "logo": "https://media.api-sports.io/football/teams/261.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 740,
                     "name": "Antwerp",
                     "logo": "https://media.api-sports.io/football/teams/740.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 5,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 5,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -4984,13 +4984,13 @@
         {
             "fixture": {
                 "id": 1558647,
-                "referee": null,
+                "referee": "B. Verbeke",
                 "timezone": "UTC",
                 "date": "2026-10-11T17:15:00+00:00",
                 "timestamp": 1791738900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1791738900,
+                    "second": 1791742500
                 },
                 "venue": {
                     "id": null,
@@ -4998,10 +4998,10 @@
                     "city": "Mechelen"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
                 }
             },
             "league": {
@@ -5019,97 +5019,27 @@
                     "id": 266,
                     "name": "KV Mechelen",
                     "logo": "https://media.api-sports.io/football/teams/266.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 735,
                     "name": "St. Truiden",
                     "logo": "https://media.api-sports.io/football/teams/735.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1558657,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-10-23T18:45:00+00:00",
-                "timestamp": 1792781100,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": "Guldensporen Stadion",
-                    "city": "Kortrijk"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 144,
-                "name": "Jupiler Pro League",
-                "country": "Belgium",
-                "logo": "https://media.api-sports.io/football/leagues/144.png",
-                "flag": "https://media.api-sports.io/flags/be.svg",
-                "season": 2026,
-                "round": "Regular Season - 9",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 734,
-                    "name": "Kortrijk",
-                    "logo": "https://media.api-sports.io/football/teams/734.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 266,
-                    "name": "KV Mechelen",
-                    "logo": "https://media.api-sports.io/football/teams/266.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -5124,24 +5054,24 @@
         {
             "fixture": {
                 "id": 1558653,
-                "referee": null,
+                "referee": "W. Smet",
                 "timezone": "UTC",
                 "date": "2026-10-24T14:00:00+00:00",
                 "timestamp": 1792850400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792850400,
+                    "second": 1792854000
                 },
                 "venue": {
-                    "id": null,
+                    "id": 175,
                     "name": "Bosuilstadion",
-                    "city": null
+                    "city": "Deurne"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
                 }
             },
             "league": {
@@ -5159,27 +5089,27 @@
                     "id": 740,
                     "name": "Antwerp",
                     "logo": "https://media.api-sports.io/football/teams/740.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 736,
                     "name": "Charleroi",
                     "logo": "https://media.api-sports.io/football/teams/736.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -5194,13 +5124,13 @@
         {
             "fixture": {
                 "id": 1558658,
-                "referee": null,
+                "referee": "J. Boterberg",
                 "timezone": "UTC",
                 "date": "2026-10-24T16:15:00+00:00",
                 "timestamp": 1792858500,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792858500,
+                    "second": 1792862100
                 },
                 "venue": {
                     "id": null,
@@ -5208,10 +5138,10 @@
                     "city": "Heverlee"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
                 }
             },
             "league": {
@@ -5239,17 +5169,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -5264,13 +5194,13 @@
         {
             "fixture": {
                 "id": 1558661,
-                "referee": null,
+                "referee": "A. Letellier",
                 "timezone": "UTC",
                 "date": "2026-10-24T18:45:00+00:00",
                 "timestamp": 1792867500,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792867500,
+                    "second": 1792871100
                 },
                 "venue": {
                     "id": 195,
@@ -5278,10 +5208,10 @@
                     "city": "Westerlo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 14
                 }
             },
             "league": {
@@ -5309,17 +5239,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -5334,24 +5264,24 @@
         {
             "fixture": {
                 "id": 1558659,
-                "referee": null,
+                "referee": "M. Ledda",
                 "timezone": "UTC",
                 "date": "2026-10-24T18:45:00+00:00",
                 "timestamp": 1792867500,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792867500,
+                    "second": 1792871100
                 },
                 "venue": {
-                    "id": null,
+                    "id": 10514,
                     "name": "Easi Arena",
-                    "city": null
+                    "city": "La Louviere"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
                 }
             },
             "league": {
@@ -5369,27 +5299,27 @@
                     "id": 5902,
                     "name": "RAAL La Louvière",
                     "logo": "https://media.api-sports.io/football/teams/5902.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 600,
                     "name": "Zulte Waregem",
                     "logo": "https://media.api-sports.io/football/teams/600.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -5404,13 +5334,13 @@
         {
             "fixture": {
                 "id": 1558655,
-                "referee": null,
+                "referee": "J. Vergoote",
                 "timezone": "UTC",
                 "date": "2026-10-25T12:30:00+00:00",
                 "timestamp": 1792931400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792931400,
+                    "second": 1792935000
                 },
                 "venue": {
                     "id": 12455,
@@ -5418,10 +5348,10 @@
                     "city": "Genk"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
                 }
             },
             "league": {
@@ -5439,27 +5369,27 @@
                     "id": 742,
                     "name": "Genk",
                     "logo": "https://media.api-sports.io/football/teams/742.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 733,
                     "name": "Standard Liege",
                     "logo": "https://media.api-sports.io/football/teams/733.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -5474,13 +5404,13 @@
         {
             "fixture": {
                 "id": 1558654,
-                "referee": null,
+                "referee": "N. Verboomen",
                 "timezone": "UTC",
                 "date": "2026-10-25T15:00:00+00:00",
                 "timestamp": 1792940400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792940400,
+                    "second": 1792944000
                 },
                 "venue": {
                     "id": null,
@@ -5488,10 +5418,10 @@
                     "city": "Brugge"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
                 }
             },
             "league": {
@@ -5509,27 +5439,27 @@
                     "id": 569,
                     "name": "Club Brugge KV",
                     "logo": "https://media.api-sports.io/football/teams/569.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 735,
                     "name": "St. Truiden",
                     "logo": "https://media.api-sports.io/football/teams/735.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -5544,13 +5474,13 @@
         {
             "fixture": {
                 "id": 1558656,
-                "referee": null,
+                "referee": "E. Lambrechts",
                 "timezone": "UTC",
                 "date": "2026-10-25T17:30:00+00:00",
                 "timestamp": 1792949400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792949400,
+                    "second": 1792953000
                 },
                 "venue": {
                     "id": 20727,
@@ -5558,10 +5488,10 @@
                     "city": "Gent"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
                 }
             },
             "league": {
@@ -5579,27 +5509,27 @@
                     "id": 631,
                     "name": "Gent",
                     "logo": "https://media.api-sports.io/football/teams/631.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 554,
                     "name": "Anderlecht",
                     "logo": "https://media.api-sports.io/football/teams/554.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -5614,13 +5544,13 @@
         {
             "fixture": {
                 "id": 1558660,
-                "referee": null,
+                "referee": "W. De Cremer",
                 "timezone": "UTC",
                 "date": "2026-10-25T18:15:00+00:00",
                 "timestamp": 1792952100,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1792952100,
+                    "second": 1792955700
                 },
                 "venue": {
                     "id": 194,
@@ -5628,10 +5558,10 @@
                     "city": "Brussels"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
                 }
             },
             "league": {
@@ -5649,27 +5579,27 @@
                     "id": 1393,
                     "name": "Union St. Gilloise",
                     "logo": "https://media.api-sports.io/football/teams/1393.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 741,
                     "name": "Cercle Brugge",
                     "logo": "https://media.api-sports.io/football/teams/741.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 5,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 5,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -5684,13 +5614,13 @@
         {
             "fixture": {
                 "id": 1558670,
-                "referee": null,
+                "referee": "L. Visser",
                 "timezone": "UTC",
                 "date": "2026-10-30T19:45:00+00:00",
                 "timestamp": 1793389500,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793389500,
+                    "second": 1793393100
                 },
                 "venue": {
                     "id": 11891,
@@ -5698,10 +5628,10 @@
                     "city": "Waregem"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
                 }
             },
             "league": {
@@ -5719,27 +5649,27 @@
                     "id": 600,
                     "name": "Zulte Waregem",
                     "logo": "https://media.api-sports.io/football/teams/600.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 569,
                     "name": "Club Brugge KV",
                     "logo": "https://media.api-sports.io/football/teams/569.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 4
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 4
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 4
                 },
                 "extratime": {
                     "home": null,
@@ -5754,13 +5684,13 @@
         {
             "fixture": {
                 "id": 1558666,
-                "referee": null,
+                "referee": "Lothar D'hondt, Belgium",
                 "timezone": "UTC",
                 "date": "2026-10-31T15:00:00+00:00",
                 "timestamp": 1793458800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793458800,
+                    "second": 1793462400
                 },
                 "venue": {
                     "id": null,
@@ -5768,10 +5698,10 @@
                     "city": "Mechelen"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
                 }
             },
             "league": {
@@ -5789,27 +5719,27 @@
                     "id": 266,
                     "name": "KV Mechelen",
                     "logo": "https://media.api-sports.io/football/teams/266.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 742,
                     "name": "Genk",
                     "logo": "https://media.api-sports.io/football/teams/742.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -5824,24 +5754,24 @@
         {
             "fixture": {
                 "id": 1558668,
-                "referee": null,
+                "referee": "B. Van Driessche",
                 "timezone": "UTC",
                 "date": "2026-10-31T17:15:00+00:00",
                 "timestamp": 1793466900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793466900,
+                    "second": 1793470500
                 },
                 "venue": {
                     "id": null,
                     "name": "Maurice Dufrasnestadion",
-                    "city": null
+                    "city": "Liege"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
                 }
             },
             "league": {
@@ -5869,17 +5799,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -5894,13 +5824,13 @@
         {
             "fixture": {
                 "id": 1558662,
-                "referee": null,
+                "referee": "N. Laforge",
                 "timezone": "UTC",
                 "date": "2026-10-31T19:45:00+00:00",
                 "timestamp": 1793475900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793475900,
+                    "second": 1793479500
                 },
                 "venue": {
                     "id": null,
@@ -5908,10 +5838,10 @@
                     "city": "Anderlecht"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
                 }
             },
             "league": {
@@ -5929,27 +5859,27 @@
                     "id": 554,
                     "name": "Anderlecht",
                     "logo": "https://media.api-sports.io/football/teams/554.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 261,
                     "name": "KVC Westerlo",
                     "logo": "https://media.api-sports.io/football/teams/261.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -5964,24 +5894,24 @@
         {
             "fixture": {
                 "id": 1558663,
-                "referee": null,
+                "referee": "B. Put",
                 "timezone": "UTC",
                 "date": "2026-10-31T19:45:00+00:00",
                 "timestamp": 1793475900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793475900,
+                    "second": 1793479500
                 },
                 "venue": {
-                    "id": null,
+                    "id": 189,
                     "name": "Freethiel Stadion",
                     "city": "Beveren"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
                 }
             },
             "league": {
@@ -5999,27 +5929,27 @@
                     "id": 738,
                     "name": "SK Beveren",
                     "logo": "https://media.api-sports.io/football/teams/738.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 1393,
                     "name": "Union St. Gilloise",
                     "logo": "https://media.api-sports.io/football/teams/1393.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -6034,13 +5964,13 @@
         {
             "fixture": {
                 "id": 1558664,
-                "referee": null,
+                "referee": "Simon Bourdeaud'hui, Belgium",
                 "timezone": "UTC",
                 "date": "2026-11-01T12:30:00+00:00",
                 "timestamp": 1793536200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793536200,
+                    "second": 1793539800
                 },
                 "venue": {
                     "id": null,
@@ -6048,10 +5978,10 @@
                     "city": "Brugge"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
                 }
             },
             "league": {
@@ -6069,27 +5999,27 @@
                     "id": 741,
                     "name": "Cercle Brugge",
                     "logo": "https://media.api-sports.io/football/teams/741.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 740,
                     "name": "Antwerp",
                     "logo": "https://media.api-sports.io/football/teams/740.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -6104,13 +6034,13 @@
         {
             "fixture": {
                 "id": 1558669,
-                "referee": null,
+                "referee": "M. Allaerts",
                 "timezone": "UTC",
                 "date": "2026-11-01T15:00:00+00:00",
                 "timestamp": 1793545200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793545200,
+                    "second": 1793548800
                 },
                 "venue": {
                     "id": null,
@@ -6118,10 +6048,10 @@
                     "city": "Sint-Truiden"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
                 }
             },
             "league": {
@@ -6139,27 +6069,27 @@
                     "id": 735,
                     "name": "St. Truiden",
                     "logo": "https://media.api-sports.io/football/teams/735.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 260,
                     "name": "OH Leuven",
                     "logo": "https://media.api-sports.io/football/teams/260.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -6174,13 +6104,13 @@
         {
             "fixture": {
                 "id": 1558667,
-                "referee": null,
+                "referee": "K. van Damme",
                 "timezone": "UTC",
                 "date": "2026-11-01T17:30:00+00:00",
                 "timestamp": 1793554200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793554200,
+                    "second": 1793557800
                 },
                 "venue": {
                     "id": null,
@@ -6188,10 +6118,10 @@
                     "city": "Lommel"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
                 }
             },
             "league": {
@@ -6209,27 +6139,27 @@
                     "id": 259,
                     "name": "Lommel United",
                     "logo": "https://media.api-sports.io/football/teams/259.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 631,
                     "name": "Gent",
                     "logo": "https://media.api-sports.io/football/teams/631.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -6244,13 +6174,13 @@
         {
             "fixture": {
                 "id": 1558665,
-                "referee": null,
+                "referee": "E. Lambrechts",
                 "timezone": "UTC",
                 "date": "2026-11-01T18:15:00+00:00",
                 "timestamp": 1793556900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793556900,
+                    "second": 1793560500
                 },
                 "venue": {
                     "id": 177,
@@ -6258,10 +6188,10 @@
                     "city": "Charleroi"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
                 }
             },
             "league": {
@@ -6279,27 +6209,97 @@
                     "id": 736,
                     "name": "Charleroi",
                     "logo": "https://media.api-sports.io/football/teams/736.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 5902,
                     "name": "RAAL La Louvière",
                     "logo": "https://media.api-sports.io/football/teams/5902.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 5,
+                "away": 2
             },
             "score": {
                 "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 2
+                },
+                "extratime": {
                     "home": null,
                     "away": null
                 },
-                "fulltime": {
+                "penalty": {
                     "home": null,
                     "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1558657,
+                "referee": "B. Verbeke",
+                "timezone": "UTC",
+                "date": "2026-11-04T19:30:00+00:00",
+                "timestamp": 1793820600,
+                "periods": {
+                    "first": 1793820600,
+                    "second": 1793824200
+                },
+                "venue": {
+                    "id": 182,
+                    "name": "Guldensporen Stadion",
+                    "city": "Kortrijk"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 144,
+                "name": "Jupiler Pro League",
+                "country": "Belgium",
+                "logo": "https://media.api-sports.io/football/leagues/144.png",
+                "flag": "https://media.api-sports.io/flags/be.svg",
+                "season": 2026,
+                "round": "Regular Season - 9",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 734,
+                    "name": "Kortrijk",
+                    "logo": "https://media.api-sports.io/football/teams/734.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 266,
+                    "name": "KV Mechelen",
+                    "logo": "https://media.api-sports.io/football/teams/266.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -6314,24 +6314,24 @@
         {
             "fixture": {
                 "id": 1558677,
-                "referee": null,
+                "referee": "M. Ledda",
                 "timezone": "UTC",
                 "date": "2026-11-06T19:45:00+00:00",
                 "timestamp": 1793994300,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1793994300,
+                    "second": 1793997900
                 },
                 "venue": {
                     "id": null,
                     "name": "Maurice Dufrasnestadion",
-                    "city": null
+                    "city": "Liege"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
                 }
             },
             "league": {
@@ -6349,27 +6349,27 @@
                     "id": 733,
                     "name": "Standard Liege",
                     "logo": "https://media.api-sports.io/football/teams/733.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 738,
                     "name": "SK Beveren",
                     "logo": "https://media.api-sports.io/football/teams/738.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -6384,13 +6384,13 @@
         {
             "fixture": {
                 "id": 1558679,
-                "referee": null,
+                "referee": "W. De Cremer",
                 "timezone": "UTC",
                 "date": "2026-11-07T15:00:00+00:00",
                 "timestamp": 1794063600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794063600,
+                    "second": 1794067200
                 },
                 "venue": {
                     "id": 195,
@@ -6398,9 +6398,9 @@
                     "city": "Westerlo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -6419,27 +6419,27 @@
                     "id": 261,
                     "name": "KVC Westerlo",
                     "logo": "https://media.api-sports.io/football/teams/261.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 736,
                     "name": "Charleroi",
                     "logo": "https://media.api-sports.io/football/teams/736.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 5
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 5
                 },
                 "extratime": {
                     "home": null,
@@ -6454,13 +6454,13 @@
         {
             "fixture": {
                 "id": 1558674,
-                "referee": null,
+                "referee": "L. Visser",
                 "timezone": "UTC",
                 "date": "2026-11-07T17:15:00+00:00",
                 "timestamp": 1794071700,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794071700,
+                    "second": 1794075300
                 },
                 "venue": {
                     "id": null,
@@ -6468,9 +6468,9 @@
                     "city": "Heverlee"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -6489,27 +6489,27 @@
                     "id": 260,
                     "name": "OH Leuven",
                     "logo": "https://media.api-sports.io/football/teams/260.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 266,
                     "name": "KV Mechelen",
                     "logo": "https://media.api-sports.io/football/teams/266.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -6524,24 +6524,24 @@
         {
             "fixture": {
                 "id": 1558671,
-                "referee": null,
+                "referee": "N. Verboomen",
                 "timezone": "UTC",
                 "date": "2026-11-07T19:45:00+00:00",
                 "timestamp": 1794080700,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794080700,
+                    "second": 1794084300
                 },
                 "venue": {
-                    "id": null,
+                    "id": 175,
                     "name": "Bosuilstadion",
-                    "city": null
+                    "city": "Deurne"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
                 }
             },
             "league": {
@@ -6569,17 +6569,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -6594,24 +6594,24 @@
         {
             "fixture": {
                 "id": 1558675,
-                "referee": null,
+                "referee": "W. Smet",
                 "timezone": "UTC",
                 "date": "2026-11-07T19:45:00+00:00",
                 "timestamp": 1794080700,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794080700,
+                    "second": 1794084300
                 },
                 "venue": {
-                    "id": null,
+                    "id": 10514,
                     "name": "Easi Arena",
-                    "city": null
+                    "city": "La Louviere"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
                 }
             },
             "league": {
@@ -6629,27 +6629,27 @@
                     "id": 5902,
                     "name": "RAAL La Louvière",
                     "logo": "https://media.api-sports.io/football/teams/5902.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 741,
                     "name": "Cercle Brugge",
                     "logo": "https://media.api-sports.io/football/teams/741.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -6664,13 +6664,13 @@
         {
             "fixture": {
                 "id": 1558672,
-                "referee": null,
+                "referee": "J. Vergoote",
                 "timezone": "UTC",
                 "date": "2026-11-08T12:30:00+00:00",
                 "timestamp": 1794141000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794141000,
+                    "second": 1794144600
                 },
                 "venue": {
                     "id": null,
@@ -6678,10 +6678,10 @@
                     "city": "Brugge"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
                 }
             },
             "league": {
@@ -6709,17 +6709,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -6734,13 +6734,13 @@
         {
             "fixture": {
                 "id": 1558673,
-                "referee": null,
+                "referee": "J. Boterberg",
                 "timezone": "UTC",
                 "date": "2026-11-08T15:00:00+00:00",
                 "timestamp": 1794150000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794150000,
+                    "second": 1794153600
                 },
                 "venue": {
                     "id": 20727,
@@ -6748,10 +6748,10 @@
                     "city": "Gent"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
                 }
             },
             "league": {
@@ -6769,27 +6769,27 @@
                     "id": 631,
                     "name": "Gent",
                     "logo": "https://media.api-sports.io/football/teams/631.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 734,
                     "name": "Kortrijk",
                     "logo": "https://media.api-sports.io/football/teams/734.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -6804,13 +6804,13 @@
         {
             "fixture": {
                 "id": 1558676,
-                "referee": null,
+                "referee": "B. Van Driessche",
                 "timezone": "UTC",
                 "date": "2026-11-08T17:30:00+00:00",
                 "timestamp": 1794159000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794159000,
+                    "second": 1794162600
                 },
                 "venue": {
                     "id": 194,
@@ -6818,10 +6818,10 @@
                     "city": "Brussels"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
                 }
             },
             "league": {
@@ -6839,27 +6839,27 @@
                     "id": 1393,
                     "name": "Union St. Gilloise",
                     "logo": "https://media.api-sports.io/football/teams/1393.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 742,
                     "name": "Genk",
                     "logo": "https://media.api-sports.io/football/teams/742.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -6874,13 +6874,13 @@
         {
             "fixture": {
                 "id": 1558678,
-                "referee": null,
+                "referee": "A. Letellier",
                 "timezone": "UTC",
                 "date": "2026-11-08T18:15:00+00:00",
                 "timestamp": 1794161700,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794161700,
+                    "second": 1794165300
                 },
                 "venue": {
                     "id": null,
@@ -6888,10 +6888,10 @@
                     "city": "Sint-Truiden"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
                 }
             },
             "league": {
@@ -6909,27 +6909,27 @@
                     "id": 735,
                     "name": "St. Truiden",
                     "logo": "https://media.api-sports.io/football/teams/735.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 600,
                     "name": "Zulte Waregem",
                     "logo": "https://media.api-sports.io/football/teams/600.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 4,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 4,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -6944,13 +6944,13 @@
         {
             "fixture": {
                 "id": 1558682,
-                "referee": null,
+                "referee": "B. Verbeke",
                 "timezone": "UTC",
                 "date": "2026-11-20T19:45:00+00:00",
                 "timestamp": 1795203900,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795203900,
+                    "second": 1795207500
                 },
                 "venue": {
                     "id": null,
@@ -6958,10 +6958,10 @@
                     "city": "Brugge"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
                 }
             },
             "league": {
@@ -6979,27 +6979,27 @@
                     "id": 741,
                     "name": "Cercle Brugge",
                     "logo": "https://media.api-sports.io/football/teams/741.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 261,
                     "name": "KVC Westerlo",
                     "logo": "https://media.api-sports.io/football/teams/261.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7014,13 +7014,13 @@
         {
             "fixture": {
                 "id": 1558683,
-                "referee": null,
+                "referee": "B. Put",
                 "timezone": "UTC",
                 "date": "2026-11-21T15:00:00+00:00",
                 "timestamp": 1795273200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795273200,
+                    "second": 1795276800
                 },
                 "venue": {
                     "id": 177,
@@ -7028,10 +7028,10 @@
                     "city": "Charleroi"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
                 }
             },
             "league": {
@@ -7059,17 +7059,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -7084,13 +7084,13 @@
         {
             "fixture": {
                 "id": 1558684,
-                "referee": null,
+                "referee": "M. Allaerts",
                 "timezone": "UTC",
                 "date": "2026-11-21T17:15:00+00:00",
                 "timestamp": 1795281300,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795281300,
+                    "second": 1795284900
                 },
                 "venue": {
                     "id": 12455,
@@ -7098,10 +7098,10 @@
                     "city": "Genk"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
                 }
             },
             "league": {
@@ -7119,27 +7119,27 @@
                     "id": 742,
                     "name": "Genk",
                     "logo": "https://media.api-sports.io/football/teams/742.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 5902,
                     "name": "RAAL La Louvière",
                     "logo": "https://media.api-sports.io/football/teams/5902.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7154,13 +7154,13 @@
         {
             "fixture": {
                 "id": 1558686,
-                "referee": null,
+                "referee": "E. Lambrechts",
                 "timezone": "UTC",
                 "date": "2026-11-21T19:45:00+00:00",
                 "timestamp": 1795290300,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795290300,
+                    "second": 1795293900
                 },
                 "venue": {
                     "id": null,
@@ -7168,10 +7168,10 @@
                     "city": "Mechelen"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 1
                 }
             },
             "league": {
@@ -7189,27 +7189,27 @@
                     "id": 266,
                     "name": "KV Mechelen",
                     "logo": "https://media.api-sports.io/football/teams/266.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 569,
                     "name": "Club Brugge KV",
                     "logo": "https://media.api-sports.io/football/teams/569.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 5
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 5
                 },
                 "extratime": {
                     "home": null,
@@ -7224,13 +7224,13 @@
         {
             "fixture": {
                 "id": 1558688,
-                "referee": null,
+                "referee": "N. Laforge",
                 "timezone": "UTC",
                 "date": "2026-11-21T19:45:00+00:00",
                 "timestamp": 1795290300,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795290300,
+                    "second": 1795293900
                 },
                 "venue": {
                     "id": 11891,
@@ -7238,10 +7238,10 @@
                     "city": "Waregem"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
                 }
             },
             "league": {
@@ -7269,17 +7269,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -7294,24 +7294,24 @@
         {
             "fixture": {
                 "id": 1558681,
-                "referee": null,
+                "referee": "L. Visser",
                 "timezone": "UTC",
                 "date": "2026-11-22T12:30:00+00:00",
                 "timestamp": 1795350600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795350600,
+                    "second": 1795354200
                 },
                 "venue": {
-                    "id": null,
+                    "id": 189,
                     "name": "Freethiel Stadion",
                     "city": "Beveren"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
                 }
             },
             "league": {
@@ -7329,27 +7329,27 @@
                     "id": 738,
                     "name": "SK Beveren",
                     "logo": "https://media.api-sports.io/football/teams/738.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 631,
                     "name": "Gent",
                     "logo": "https://media.api-sports.io/football/teams/631.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7364,24 +7364,24 @@
         {
             "fixture": {
                 "id": 1558685,
-                "referee": null,
+                "referee": "K. van Damme",
                 "timezone": "UTC",
                 "date": "2026-11-22T15:00:00+00:00",
                 "timestamp": 1795359600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795359600,
+                    "second": 1795363200
                 },
                 "venue": {
-                    "id": null,
+                    "id": 182,
                     "name": "Guldensporen Stadion",
                     "city": "Kortrijk"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
                 }
             },
             "league": {
@@ -7399,27 +7399,27 @@
                     "id": 734,
                     "name": "Kortrijk",
                     "logo": "https://media.api-sports.io/football/teams/734.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 1393,
                     "name": "Union St. Gilloise",
                     "logo": "https://media.api-sports.io/football/teams/1393.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -7434,13 +7434,13 @@
         {
             "fixture": {
                 "id": 1558680,
-                "referee": null,
+                "referee": "Simon Bourdeaud'hui, Belgium",
                 "timezone": "UTC",
                 "date": "2026-11-22T17:30:00+00:00",
                 "timestamp": 1795368600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795368600,
+                    "second": 1795372200
                 },
                 "venue": {
                     "id": null,
@@ -7448,10 +7448,10 @@
                     "city": "Anderlecht"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
                 }
             },
             "league": {
@@ -7469,27 +7469,27 @@
                     "id": 554,
                     "name": "Anderlecht",
                     "logo": "https://media.api-sports.io/football/teams/554.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 260,
                     "name": "OH Leuven",
                     "logo": "https://media.api-sports.io/football/teams/260.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -7504,13 +7504,13 @@
         {
             "fixture": {
                 "id": 1558687,
-                "referee": null,
+                "referee": "Lothar D'hondt, Belgium",
                 "timezone": "UTC",
                 "date": "2026-11-22T18:15:00+00:00",
                 "timestamp": 1795371300,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795371300,
+                    "second": 1795374900
                 },
                 "venue": {
                     "id": null,
@@ -7518,10 +7518,10 @@
                     "city": "Lommel"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
                 }
             },
             "league": {
@@ -7539,27 +7539,27 @@
                     "id": 259,
                     "name": "Lommel United",
                     "logo": "https://media.api-sports.io/football/teams/259.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 733,
                     "name": "Standard Liege",
                     "logo": "https://media.api-sports.io/football/teams/733.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -7574,7 +7574,7 @@
         {
             "fixture": {
                 "id": 1558692,
-                "referee": null,
+                "referee": "Letellier Anthony",
                 "timezone": "UTC",
                 "date": "2026-11-27T19:45:00+00:00",
                 "timestamp": 1795808700,
@@ -7583,9 +7583,9 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Den Dreef",
-                    "city": "Heverlee"
+                    "id": 186,
+                    "name": "Den Dreef Stadium",
+                    "city": "Heverley"
                 },
                 "status": {
                     "long": "Not Started",
@@ -7644,7 +7644,7 @@
         {
             "fixture": {
                 "id": 1558697,
-                "referee": null,
+                "referee": "Wesli De Cremer",
                 "timezone": "UTC",
                 "date": "2026-11-28T15:00:00+00:00",
                 "timestamp": 1795878000,
@@ -7655,7 +7655,7 @@
                 "venue": {
                     "id": 195,
                     "name": "Het Kuipje",
-                    "city": "Westerlo"
+                    "city": "Westeros"
                 },
                 "status": {
                     "long": "Not Started",
@@ -7714,7 +7714,7 @@
         {
             "fixture": {
                 "id": 1558690,
-                "referee": null,
+                "referee": "Massimiliano Ledda",
                 "timezone": "UTC",
                 "date": "2026-11-28T17:15:00+00:00",
                 "timestamp": 1795886100,
@@ -7723,9 +7723,9 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Jan Breydel Stadion",
-                    "city": "Brugge"
+                    "id": 176,
+                    "name": "Jan Breydel Stadium",
+                    "city": "Bruges"
                 },
                 "status": {
                     "long": "Not Started",
@@ -7784,7 +7784,7 @@
         {
             "fixture": {
                 "id": 1558693,
-                "referee": null,
+                "referee": "Wim Smet",
                 "timezone": "UTC",
                 "date": "2026-11-28T19:45:00+00:00",
                 "timestamp": 1795895100,
@@ -7793,8 +7793,8 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Soevereinstadion",
+                    "id": 20335,
+                    "name": "Soeverein Stadion",
                     "city": "Lommel"
                 },
                 "status": {
@@ -7854,7 +7854,7 @@
         {
             "fixture": {
                 "id": 1558691,
-                "referee": null,
+                "referee": "Jasper Vergoote",
                 "timezone": "UTC",
                 "date": "2026-11-28T19:45:00+00:00",
                 "timestamp": 1795895100,
@@ -7924,7 +7924,7 @@
         {
             "fixture": {
                 "id": 1558696,
-                "referee": null,
+                "referee": "Jan Boterberg",
                 "timezone": "UTC",
                 "date": "2026-11-29T12:30:00+00:00",
                 "timestamp": 1795955400,
@@ -7933,9 +7933,9 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Daio Wasabi Stayen",
-                    "city": "Sint-Truiden"
+                    "id": 19611,
+                    "name": "Stayen",
+                    "city": "Saint Redon"
                 },
                 "status": {
                     "long": "Not Started",
@@ -7994,7 +7994,7 @@
         {
             "fixture": {
                 "id": 1558689,
-                "referee": null,
+                "referee": "Lawrence Visser",
                 "timezone": "UTC",
                 "date": "2026-11-29T15:00:00+00:00",
                 "timestamp": 1795964400,
@@ -8003,9 +8003,9 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
+                    "id": 175,
                     "name": "Bosuilstadion",
-                    "city": null
+                    "city": "Antwerp"
                 },
                 "status": {
                     "long": "Not Started",
@@ -8064,7 +8064,7 @@
         {
             "fixture": {
                 "id": 1558695,
-                "referee": null,
+                "referee": "Bram Van Driessche",
                 "timezone": "UTC",
                 "date": "2026-11-29T17:30:00+00:00",
                 "timestamp": 1795973400,
@@ -8073,9 +8073,9 @@
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Maurice Dufrasnestadion",
-                    "city": null
+                    "id": 192,
+                    "name": "Stade Maurice Dufrasne",
+                    "city": "Liege"
                 },
                 "status": {
                     "long": "Not Started",
@@ -8134,7 +8134,7 @@
         {
             "fixture": {
                 "id": 1558694,
-                "referee": null,
+                "referee": "Nicolas Laforge",
                 "timezone": "UTC",
                 "date": "2026-11-29T18:15:00+00:00",
                 "timestamp": 1795976100,
@@ -8145,7 +8145,7 @@
                 "venue": {
                     "id": 194,
                     "name": "Stade Joseph Marien",
-                    "city": "Brussels"
+                    "city": "Saint Gil"
                 },
                 "status": {
                     "long": "Not Started",

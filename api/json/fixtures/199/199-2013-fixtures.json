@@ -1,0 +1,5195 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "season": "2013",
+        "league": "199"
+    },
+    "errors": [],
+    "results": 74,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 552911,
+                "referee": "F. Fotiadis",
+                "timezone": "UTC",
+                "date": "2013-09-14T13:30:00+00:00",
+                "timestamp": 1379165400,
+                "periods": {
+                    "first": 1379165400,
+                    "second": 1379169000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Volou",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2102,
+                    "name": "Apollon Pontou",
+                    "logo": "https://media.api-sports.io/football/teams/2102.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 6326,
+                    "name": "Zakynthos",
+                    "logo": "https://media.api-sports.io/football/teams/6326.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552910,
+                "referee": "N. Papageorgiou",
+                "timezone": "UTC",
+                "date": "2013-09-14T13:30:00+00:00",
+                "timestamp": 1379165400,
+                "periods": {
+                    "first": 1379165400,
+                    "second": 1379169000
+                },
+                "venue": {
+                    "id": 8612,
+                    "name": "Dimotiko Stadio Psachna",
+                    "city": "Psachna"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13913,
+                    "name": "Iraklis Psachna",
+                    "logo": "https://media.api-sports.io/football/teams/13913.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2097,
+                    "name": "Panegialios",
+                    "logo": "https://media.api-sports.io/football/teams/2097.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552912,
+                "referee": "F. Fotiadis",
+                "timezone": "UTC",
+                "date": "2013-09-14T16:00:00+00:00",
+                "timestamp": 1379174400,
+                "periods": {
+                    "first": 1379174400,
+                    "second": 1379178000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Volou",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 7519,
+                    "name": "Olympiakos Volos",
+                    "logo": "https://media.api-sports.io/football/teams/7519.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2106,
+                    "name": "Panachaiki FC",
+                    "logo": "https://media.api-sports.io/football/teams/2106.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552919,
+                "referee": "K. Kariofillis",
+                "timezone": "UTC",
+                "date": "2013-09-15T13:00:00+00:00",
+                "timestamp": 1379250000,
+                "periods": {
+                    "first": 1379250000,
+                    "second": 1379253600
+                },
+                "venue": {
+                    "id": 2731,
+                    "name": "Stadio Karditsas",
+                    "city": "Karditsa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2094,
+                    "name": "Anagennisi Karditsas",
+                    "logo": "https://media.api-sports.io/football/teams/2094.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 5049,
+                    "name": "Kavala",
+                    "logo": "https://media.api-sports.io/football/teams/5049.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552917,
+                "referee": "A. Aggelakis",
+                "timezone": "UTC",
+                "date": "2013-09-15T13:00:00+00:00",
+                "timestamp": 1379250000,
+                "periods": {
+                    "first": 1379250000,
+                    "second": 1379253600
+                },
+                "venue": {
+                    "id": 3816,
+                    "name": "Stadio Giannitsou",
+                    "city": "Giannitsa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5043,
+                    "name": "Giannitsa",
+                    "logo": "https://media.api-sports.io/football/teams/5043.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2100,
+                    "name": "Aiginiakos",
+                    "logo": "https://media.api-sports.io/football/teams/2100.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552920,
+                "referee": "T. Tzilos",
+                "timezone": "UTC",
+                "date": "2013-09-15T13:00:00+00:00",
+                "timestamp": 1379250000,
+                "periods": {
+                    "first": 1379250000,
+                    "second": 1379253600
+                },
+                "venue": {
+                    "id": 7907,
+                    "name": "Stadio Katerinis",
+                    "city": "Katerini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12384,
+                    "name": "Pierikos",
+                    "logo": "https://media.api-sports.io/football/teams/12384.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 13917,
+                    "name": "Vataniakos",
+                    "logo": "https://media.api-sports.io/football/teams/13917.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552918,
+                "referee": "A. Katsikogiannis",
+                "timezone": "UTC",
+                "date": "2013-09-15T13:00:00+00:00",
+                "timestamp": 1379250000,
+                "periods": {
+                    "first": 1379250000,
+                    "second": 1379253600
+                },
+                "venue": {
+                    "id": 2734,
+                    "name": "Dimotiko Stadio Serron",
+                    "city": "Serres"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13911,
+                    "name": "Ethnikos Gazoros",
+                    "logo": "https://media.api-sports.io/football/teams/13911.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552913,
+                "referee": "A. Evangelou",
+                "timezone": "UTC",
+                "date": "2013-09-15T13:00:00+00:00",
+                "timestamp": 1379250000,
+                "periods": {
+                    "first": 1379250000,
+                    "second": 1379253600
+                },
+                "venue": {
+                    "id": 3810,
+                    "name": "Dimotiko Stadio Itea",
+                    "city": "Itea"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13912,
+                    "name": "Fokikos",
+                    "logo": "https://media.api-sports.io/football/teams/13912.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2086,
+                    "name": "Acharnaikos",
+                    "logo": "https://media.api-sports.io/football/teams/2086.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552916,
+                "referee": "E. Gratsanis",
+                "timezone": "UTC",
+                "date": "2013-09-15T13:00:00+00:00",
+                "timestamp": 1379250000,
+                "periods": {
+                    "first": 1379250000,
+                    "second": 1379253600
+                },
+                "venue": {
+                    "id": 772,
+                    "name": "Stadio Alkazar",
+                    "city": "Larissa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13914,
+                    "name": "Tyrnavos",
+                    "logo": "https://media.api-sports.io/football/teams/13914.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2109,
+                    "name": "Iraklis",
+                    "logo": "https://media.api-sports.io/football/teams/2109.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "penalty": {
+                    "home": 3,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552915,
+                "referee": "S. Kosikidis",
+                "timezone": "UTC",
+                "date": "2013-09-15T13:00:00+00:00",
+                "timestamp": 1379250000,
+                "periods": {
+                    "first": 1379250000,
+                    "second": 1379253600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Gipedo Elefsinas Giorgos Roumeliotis",
+                    "city": "Elefsina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13915,
+                    "name": "Asteras Magoula",
+                    "logo": "https://media.api-sports.io/football/teams/13915.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 5038,
+                    "name": "Episkopi",
+                    "logo": "https://media.api-sports.io/football/teams/5038.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552914,
+                "referee": "C. Andronikidis",
+                "timezone": "UTC",
+                "date": "2013-09-15T13:00:00+00:00",
+                "timestamp": 1379250000,
+                "periods": {
+                    "first": 1379250000,
+                    "second": 1379253600
+                },
+                "venue": {
+                    "id": 8617,
+                    "name": "Gipedo Megaron",
+                    "city": "Megara"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13918,
+                    "name": "Vyzas",
+                    "logo": "https://media.api-sports.io/football/teams/13918.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2088,
+                    "name": "Chania",
+                    "logo": "https://media.api-sports.io/football/teams/2088.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552921,
+                "referee": "I. Mourtzakis",
+                "timezone": "UTC",
+                "date": "2013-09-15T15:30:00+00:00",
+                "timestamp": 1379259000,
+                "periods": {
+                    "first": 1379259000,
+                    "second": 1379262600
+                },
+                "venue": {
+                    "id": 20340,
+                    "name": "Stadio Kaisarianis Michalis Kritikopoulos",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13916,
+                    "name": "Glyfadas",
+                    "logo": "https://media.api-sports.io/football/teams/13916.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552923,
+                "referee": "V. Panagiotopoulos",
+                "timezone": "UTC",
+                "date": "2013-09-18T13:00:00+00:00",
+                "timestamp": 1379509200,
+                "periods": {
+                    "first": 1379509200,
+                    "second": 1379512800
+                },
+                "venue": {
+                    "id": 776,
+                    "name": "Stadio Kerkyras",
+                    "city": "Corfu"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2111,
+                    "name": "AOK Kerkyra",
+                    "logo": "https://media.api-sports.io/football/teams/2111.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2104,
+                    "name": "Doxa Dramas",
+                    "logo": "https://media.api-sports.io/football/teams/2104.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "penalty": {
+                    "home": 6,
+                    "away": 5
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552922,
+                "referee": "A. Vatsios",
+                "timezone": "UTC",
+                "date": "2013-09-18T13:00:00+00:00",
+                "timestamp": 1379509200,
+                "periods": {
+                    "first": 1379509200,
+                    "second": 1379512800
+                },
+                "venue": {
+                    "id": 7925,
+                    "name": "Dimotiko Stadio Pyrgou",
+                    "city": "Pyrgos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12414,
+                    "name": "Paniliakos",
+                    "logo": "https://media.api-sports.io/football/teams/12414.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12399,
+                    "name": "Fostiras",
+                    "logo": "https://media.api-sports.io/football/teams/12399.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552879,
+                "referee": "F. Fotiadis",
+                "timezone": "UTC",
+                "date": "2013-09-25T12:30:00+00:00",
+                "timestamp": 1380112200,
+                "periods": {
+                    "first": 1380112200,
+                    "second": 1380115800
+                },
+                "venue": {
+                    "id": 781,
+                    "name": "Stadio Zosimades",
+                    "city": "Ioannina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 2100,
+                    "name": "Aiginiakos",
+                    "logo": "https://media.api-sports.io/football/teams/2100.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552881,
+                "referee": "I. Papadopoulos",
+                "timezone": "UTC",
+                "date": "2013-09-25T12:30:00+00:00",
+                "timestamp": 1380112200,
+                "periods": {
+                    "first": 1380112200,
+                    "second": 1380115800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Pantelis Magoulas",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2090,
+                    "name": "Panthrakikos",
+                    "logo": "https://media.api-sports.io/football/teams/2090.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552885,
+                "referee": "C. Kalogeropoulos",
+                "timezone": "UTC",
+                "date": "2013-09-25T12:30:00+00:00",
+                "timestamp": 1380112200,
+                "periods": {
+                    "first": 1380112200,
+                    "second": 1380115800
+                },
+                "venue": {
+                    "id": 8612,
+                    "name": "Dimotiko Stadio Psachna",
+                    "city": "Psachna"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13913,
+                    "name": "Iraklis Psachna",
+                    "logo": "https://media.api-sports.io/football/teams/13913.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 961,
+                    "name": "Veria",
+                    "logo": "https://media.api-sports.io/football/teams/961.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552883,
+                "referee": "I. Kabaxis",
+                "timezone": "UTC",
+                "date": "2013-09-25T12:30:00+00:00",
+                "timestamp": 1380112200,
+                "periods": {
+                    "first": 1380112200,
+                    "second": 1380115800
+                },
+                "venue": {
+                    "id": 8614,
+                    "name": "Dimotiko Stadio Magoulas",
+                    "city": "Magoula"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13915,
+                    "name": "Asteras Magoula",
+                    "logo": "https://media.api-sports.io/football/teams/13915.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552887,
+                "referee": "A. Vatsios",
+                "timezone": "UTC",
+                "date": "2013-09-25T15:00:00+00:00",
+                "timestamp": 1380121200,
+                "periods": {
+                    "first": 1380121200,
+                    "second": 1380124800
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 13912,
+                    "name": "Fokikos",
+                    "logo": "https://media.api-sports.io/football/teams/13912.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552889,
+                "referee": "A. Evangelou",
+                "timezone": "UTC",
+                "date": "2013-09-25T15:00:00+00:00",
+                "timestamp": 1380121200,
+                "periods": {
+                    "first": 1380121200,
+                    "second": 1380124800
+                },
+                "venue": {
+                    "id": 766,
+                    "name": "Stadio Theodoros Kolokotronis",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 2088,
+                    "name": "Chania",
+                    "logo": "https://media.api-sports.io/football/teams/2088.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552892,
+                "referee": "G. Liahoudis",
+                "timezone": "UTC",
+                "date": "2013-09-25T17:30:00+00:00",
+                "timestamp": 1380130200,
+                "periods": {
+                    "first": 1380130200,
+                    "second": 1380133800
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Stadio Apóstolos Nikolaidis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2105,
+                    "name": "Ergotelis",
+                    "logo": "https://media.api-sports.io/football/teams/2105.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552898,
+                "referee": "N. Anousos",
+                "timezone": "UTC",
+                "date": "2013-09-26T12:30:00+00:00",
+                "timestamp": 1380198600,
+                "periods": {
+                    "first": 1380198600,
+                    "second": 1380202200
+                },
+                "venue": {
+                    "id": 2732,
+                    "name": "Stadio Kallitheas Grigóris Lamprákis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552900,
+                "referee": "S. Mantalos",
+                "timezone": "UTC",
+                "date": "2013-09-26T12:30:00+00:00",
+                "timestamp": 1380198600,
+                "periods": {
+                    "first": 1380198600,
+                    "second": 1380202200
+                },
+                "venue": {
+                    "id": 769,
+                    "name": "Kaftanzoglio Stadio",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2109,
+                    "name": "Iraklis",
+                    "logo": "https://media.api-sports.io/football/teams/2109.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552896,
+                "referee": "G. Ditsos",
+                "timezone": "UTC",
+                "date": "2013-09-26T12:30:00+00:00",
+                "timestamp": 1380198600,
+                "periods": {
+                    "first": 1380198600,
+                    "second": 1380202200
+                },
+                "venue": {
+                    "id": 19091,
+                    "name": "Gipedo EPS Kerkyras",
+                    "city": "Corfu"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2111,
+                    "name": "AOK Kerkyra",
+                    "logo": "https://media.api-sports.io/football/teams/2111.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552894,
+                "referee": "A. Katsikogiannis",
+                "timezone": "UTC",
+                "date": "2013-09-26T12:30:00+00:00",
+                "timestamp": 1380198600,
+                "periods": {
+                    "first": 1380198600,
+                    "second": 1380202200
+                },
+                "venue": {
+                    "id": 7907,
+                    "name": "Stadio Katerinis",
+                    "city": "Katerini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12384,
+                    "name": "Pierikos",
+                    "logo": "https://media.api-sports.io/football/teams/12384.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2087,
+                    "name": "AEL Kallonis",
+                    "logo": "https://media.api-sports.io/football/teams/2087.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552902,
+                "referee": "A. Aretopoulos",
+                "timezone": "UTC",
+                "date": "2013-09-26T15:00:00+00:00",
+                "timestamp": 1380207600,
+                "periods": {
+                    "first": 1380207600,
+                    "second": 1380211200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Volou",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 7519,
+                    "name": "Olympiakos Volos",
+                    "logo": "https://media.api-sports.io/football/teams/7519.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552904,
+                "referee": "S. Selimos",
+                "timezone": "UTC",
+                "date": "2013-09-26T15:00:00+00:00",
+                "timestamp": 1380207600,
+                "periods": {
+                    "first": 1380207600,
+                    "second": 1380211200
+                },
+                "venue": {
+                    "id": 7917,
+                    "name": "Stadio Spyros Yalabidis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12399,
+                    "name": "Fostiras",
+                    "logo": "https://media.api-sports.io/football/teams/12399.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552908,
+                "referee": "I. Topouzis",
+                "timezone": "UTC",
+                "date": "2013-09-26T17:30:00+00:00",
+                "timestamp": 1380216600,
+                "periods": {
+                    "first": 1380216600,
+                    "second": 1380220200
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2094,
+                    "name": "Anagennisi Karditsas",
+                    "logo": "https://media.api-sports.io/football/teams/2094.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552906,
+                "referee": "K. Ioannidis",
+                "timezone": "UTC",
+                "date": "2013-09-26T17:30:00+00:00",
+                "timestamp": 1380216600,
+                "periods": {
+                    "first": 1380216600,
+                    "second": 1380220200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Maleme",
+                    "city": "Maleme"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552880,
+                "referee": "I. Papadopoulos",
+                "timezone": "UTC",
+                "date": "2013-10-30T13:00:00+00:00",
+                "timestamp": 1383138000,
+                "periods": {
+                    "first": 1383138000,
+                    "second": 1383141600
+                },
+                "venue": {
+                    "id": 1775,
+                    "name": "Dimotiko Gipedo Aiginiou",
+                    "city": "Aiginio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2100,
+                    "name": "Aiginiakos",
+                    "logo": "https://media.api-sports.io/football/teams/2100.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 950,
+                    "name": "PAS Giannina",
+                    "logo": "https://media.api-sports.io/football/teams/950.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552884,
+                "referee": "M. Labropoulos",
+                "timezone": "UTC",
+                "date": "2013-10-30T13:30:00+00:00",
+                "timestamp": 1383139800,
+                "periods": {
+                    "first": 1383139800,
+                    "second": 1383143400
+                },
+                "venue": {
+                    "id": 773,
+                    "name": "Stadio Levadias",
+                    "city": "Levadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 957,
+                    "name": "Levadiakos",
+                    "logo": "https://media.api-sports.io/football/teams/957.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 13915,
+                    "name": "Asteras Magoula",
+                    "logo": "https://media.api-sports.io/football/teams/13915.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552882,
+                "referee": "G. Kizas",
+                "timezone": "UTC",
+                "date": "2013-10-30T13:30:00+00:00",
+                "timestamp": 1383139800,
+                "periods": {
+                    "first": 1383139800,
+                    "second": 1383143400
+                },
+                "venue": {
+                    "id": 2735,
+                    "name": "OPAP-Dimotiko Gipedo Komotinis",
+                    "city": "Komotini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2090,
+                    "name": "Panthrakikos",
+                    "logo": "https://media.api-sports.io/football/teams/2090.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "penalty": {
+                    "home": 1,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552891,
+                "referee": "K. Balatsoukas",
+                "timezone": "UTC",
+                "date": "2013-10-30T13:30:00+00:00",
+                "timestamp": 1383139800,
+                "periods": {
+                    "first": 1383139800,
+                    "second": 1383143400
+                },
+                "venue": {
+                    "id": 762,
+                    "name": "Stadio Kalamarias",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2102,
+                    "name": "Apollon Pontou",
+                    "logo": "https://media.api-sports.io/football/teams/2102.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552907,
+                "referee": "D. Stiliaras",
+                "timezone": "UTC",
+                "date": "2013-10-30T16:00:00+00:00",
+                "timestamp": 1383148800,
+                "periods": {
+                    "first": 1383148800,
+                    "second": 1383152400
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Georgios Kamaras",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 958,
+                    "name": "Platanias",
+                    "logo": "https://media.api-sports.io/football/teams/958.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552893,
+                "referee": "G. Kominis",
+                "timezone": "UTC",
+                "date": "2013-10-30T16:00:00+00:00",
+                "timestamp": 1383148800,
+                "periods": {
+                    "first": 1383148800,
+                    "second": 1383152400
+                },
+                "venue": {
+                    "id": 768,
+                    "name": "Pankritio Stadio",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2105,
+                    "name": "Ergotelis",
+                    "logo": "https://media.api-sports.io/football/teams/2105.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552909,
+                "referee": "A. Katsikogiannis",
+                "timezone": "UTC",
+                "date": "2013-10-30T18:30:00+00:00",
+                "timestamp": 1383157800,
+                "periods": {
+                    "first": 1383157800,
+                    "second": 1383161400
+                },
+                "venue": {
+                    "id": 2731,
+                    "name": "Stadio Karditsas",
+                    "city": "Karditsa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2094,
+                    "name": "Anagennisi Karditsas",
+                    "logo": "https://media.api-sports.io/football/teams/2094.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552888,
+                "referee": "A. Papapetrou",
+                "timezone": "UTC",
+                "date": "2013-10-30T18:30:00+00:00",
+                "timestamp": 1383157800,
+                "periods": {
+                    "first": 1383157800,
+                    "second": 1383161400
+                },
+                "venue": {
+                    "id": 8611,
+                    "name": "Dimotiko Stadio Amfissas",
+                    "city": "Amfissa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13912,
+                    "name": "Fokikos",
+                    "logo": "https://media.api-sports.io/football/teams/13912.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 4
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552895,
+                "referee": "A. Pappas",
+                "timezone": "UTC",
+                "date": "2013-10-31T12:30:00+00:00",
+                "timestamp": 1383222600,
+                "periods": {
+                    "first": 1383222600,
+                    "second": 1383226200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Kostas Kenteris",
+                    "city": "Kalloni"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2087,
+                    "name": "AEL Kallonis",
+                    "logo": "https://media.api-sports.io/football/teams/2087.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12384,
+                    "name": "Pierikos",
+                    "logo": "https://media.api-sports.io/football/teams/12384.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552897,
+                "referee": "S. Selimos",
+                "timezone": "UTC",
+                "date": "2013-10-31T13:30:00+00:00",
+                "timestamp": 1383226200,
+                "periods": {
+                    "first": 1383226200,
+                    "second": 1383229800
+                },
+                "venue": {
+                    "id": 778,
+                    "name": "Stadio Panetolikou",
+                    "city": "Agrinio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2111,
+                    "name": "AOK Kerkyra",
+                    "logo": "https://media.api-sports.io/football/teams/2111.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552886,
+                "referee": "A. Aretopoulos",
+                "timezone": "UTC",
+                "date": "2013-10-31T13:30:00+00:00",
+                "timestamp": 1383226200,
+                "periods": {
+                    "first": 1383226200,
+                    "second": 1383229800
+                },
+                "venue": {
+                    "id": 2729,
+                    "name": "Stadio Verias",
+                    "city": "Veria"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 961,
+                    "name": "Veria",
+                    "logo": "https://media.api-sports.io/football/teams/961.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 13913,
+                    "name": "Iraklis Psachna",
+                    "logo": "https://media.api-sports.io/football/teams/13913.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552890,
+                "referee": "P. Zachariadis",
+                "timezone": "UTC",
+                "date": "2013-10-31T13:30:00+00:00",
+                "timestamp": 1383226200,
+                "periods": {
+                    "first": 1383226200,
+                    "second": 1383229800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Chanion",
+                    "city": "Chania"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2088,
+                    "name": "Chania",
+                    "logo": "https://media.api-sports.io/football/teams/2088.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552901,
+                "referee": "I. Delfakis",
+                "timezone": "UTC",
+                "date": "2013-10-31T16:00:00+00:00",
+                "timestamp": 1383235200,
+                "periods": {
+                    "first": 1383235200,
+                    "second": 1383238800
+                },
+                "venue": {
+                    "id": 784,
+                    "name": "Xanthi FC Arena",
+                    "city": "Pigadia"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 959,
+                    "name": "Xanthi FC",
+                    "logo": "https://media.api-sports.io/football/teams/959.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 2109,
+                    "name": "Iraklis",
+                    "logo": "https://media.api-sports.io/football/teams/2109.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552899,
+                "referee": "G. Giannoulakis",
+                "timezone": "UTC",
+                "date": "2013-10-31T16:00:00+00:00",
+                "timestamp": 1383235200,
+                "periods": {
+                    "first": 1383235200,
+                    "second": 1383238800
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 2095,
+                    "name": "Kallithea",
+                    "logo": "https://media.api-sports.io/football/teams/2095.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552903,
+                "referee": "A. Sidiropoulos",
+                "timezone": "UTC",
+                "date": "2013-10-31T18:30:00+00:00",
+                "timestamp": 1383244200,
+                "periods": {
+                    "first": 1383244200,
+                    "second": 1383247800
+                },
+                "venue": {
+                    "id": 765,
+                    "name": "Stadio Harilaou Kleánthis Vikelídis",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1123,
+                    "name": "Aris Thessalonikis",
+                    "logo": "https://media.api-sports.io/football/teams/1123.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 7519,
+                    "name": "Olympiakos Volos",
+                    "logo": "https://media.api-sports.io/football/teams/7519.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552905,
+                "referee": "A. Dimitropoulos",
+                "timezone": "UTC",
+                "date": "2013-10-31T18:30:00+00:00",
+                "timestamp": 1383244200,
+                "periods": {
+                    "first": 1383244200,
+                    "second": 1383247800
+                },
+                "venue": {
+                    "id": 7804,
+                    "name": "Stadio Peristeriou",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 12399,
+                    "name": "Fostiras",
+                    "logo": "https://media.api-sports.io/football/teams/12399.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 7,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 5,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 7,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552863,
+                "referee": "A. Giachos",
+                "timezone": "UTC",
+                "date": "2013-12-04T15:30:00+00:00",
+                "timestamp": 1386171000,
+                "periods": {
+                    "first": 1386171000,
+                    "second": 1386174600
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 2087,
+                    "name": "AEL Kallonis",
+                    "logo": "https://media.api-sports.io/football/teams/2087.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552865,
+                "referee": "A. Aretopoulos",
+                "timezone": "UTC",
+                "date": "2013-12-04T18:00:00+00:00",
+                "timestamp": 1386180000,
+                "periods": {
+                    "first": 1386180000,
+                    "second": 1386183600
+                },
+                "venue": {
+                    "id": 778,
+                    "name": "Stadio Panetolikou",
+                    "city": "Agrinio"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552867,
+                "referee": "G. Daskalopoulos",
+                "timezone": "UTC",
+                "date": "2013-12-05T15:30:00+00:00",
+                "timestamp": 1386257400,
+                "periods": {
+                    "first": 1386257400,
+                    "second": 1386261000
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Georgios Kamaras",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552869,
+                "referee": "I. Delfakis",
+                "timezone": "UTC",
+                "date": "2013-12-05T18:00:00+00:00",
+                "timestamp": 1386266400,
+                "periods": {
+                    "first": 1386266400,
+                    "second": 1386270000
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Stadio Apóstolos Nikolaidis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 13913,
+                    "name": "Iraklis Psachna",
+                    "logo": "https://media.api-sports.io/football/teams/13913.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552871,
+                "referee": "P. Zachariadis",
+                "timezone": "UTC",
+                "date": "2014-01-08T15:30:00+00:00",
+                "timestamp": 1389195000,
+                "periods": {
+                    "first": 1389195000,
+                    "second": 1389198600
+                },
+                "venue": {
+                    "id": 7907,
+                    "name": "Stadio Katerinis",
+                    "city": "Katerini"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2100,
+                    "name": "Aiginiakos",
+                    "logo": "https://media.api-sports.io/football/teams/2100.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552873,
+                "referee": "S. Mantalos",
+                "timezone": "UTC",
+                "date": "2014-01-08T18:00:00+00:00",
+                "timestamp": 1389204000,
+                "periods": {
+                    "first": 1389204000,
+                    "second": 1389207600
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552875,
+                "referee": "G. Daskalopoulos",
+                "timezone": "UTC",
+                "date": "2014-01-09T15:30:00+00:00",
+                "timestamp": 1389281400,
+                "periods": {
+                    "first": 1389281400,
+                    "second": 1389285000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Volou",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 7519,
+                    "name": "Olympiakos Volos",
+                    "logo": "https://media.api-sports.io/football/teams/7519.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 13915,
+                    "name": "Asteras Magoula",
+                    "logo": "https://media.api-sports.io/football/teams/13915.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552877,
+                "referee": "A. Koutsiaftis",
+                "timezone": "UTC",
+                "date": "2014-01-09T18:00:00+00:00",
+                "timestamp": 1389290400,
+                "periods": {
+                    "first": 1389290400,
+                    "second": 1389294000
+                },
+                "venue": {
+                    "id": 769,
+                    "name": "Kaftanzoglio Stadio",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2109,
+                    "name": "Iraklis",
+                    "logo": "https://media.api-sports.io/football/teams/2109.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552870,
+                "referee": "A. Dimitropoulos",
+                "timezone": "UTC",
+                "date": "2014-01-15T15:00:00+00:00",
+                "timestamp": 1389798000,
+                "periods": {
+                    "first": 1389798000,
+                    "second": 1389801600
+                },
+                "venue": {
+                    "id": 8612,
+                    "name": "Dimotiko Stadio Psachna",
+                    "city": "Psachna"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13913,
+                    "name": "Iraklis Psachna",
+                    "logo": "https://media.api-sports.io/football/teams/13913.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552866,
+                "referee": "A. Giachos",
+                "timezone": "UTC",
+                "date": "2014-01-15T18:00:00+00:00",
+                "timestamp": 1389808800,
+                "periods": {
+                    "first": 1389808800,
+                    "second": 1389812400
+                },
+                "venue": {
+                    "id": 7804,
+                    "name": "Stadio Peristeriou",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 949,
+                    "name": "Panetolikos",
+                    "logo": "https://media.api-sports.io/football/teams/949.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552864,
+                "referee": "S. Tritsonis",
+                "timezone": "UTC",
+                "date": "2014-01-16T15:00:00+00:00",
+                "timestamp": 1389884400,
+                "periods": {
+                    "first": 1389884400,
+                    "second": 1389888000
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Olympiako Stadio Spyros Louis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 2087,
+                    "name": "AEL Kallonis",
+                    "logo": "https://media.api-sports.io/football/teams/2087.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552868,
+                "referee": "A. Amparkiolis",
+                "timezone": "UTC",
+                "date": "2014-01-16T18:00:00+00:00",
+                "timestamp": 1389895200,
+                "periods": {
+                    "first": 1389895200,
+                    "second": 1389898800
+                },
+                "venue": {
+                    "id": 1918,
+                    "name": "Panthessaliko Stadio",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 5056,
+                    "name": "Niki Volos",
+                    "logo": "https://media.api-sports.io/football/teams/5056.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552878,
+                "referee": "A. Amparkiolis",
+                "timezone": "UTC",
+                "date": "2014-01-22T15:00:00+00:00",
+                "timestamp": 1390402800,
+                "periods": {
+                    "first": 1390402800,
+                    "second": 1390406400
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2109,
+                    "name": "Iraklis",
+                    "logo": "https://media.api-sports.io/football/teams/2109.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552874,
+                "referee": "A. Sidiropoulos",
+                "timezone": "UTC",
+                "date": "2014-01-22T18:00:00+00:00",
+                "timestamp": 1390413600,
+                "periods": {
+                    "first": 1390413600,
+                    "second": 1390417200
+                },
+                "venue": {
+                    "id": 766,
+                    "name": "Stadio Theodoros Kolokotronis",
+                    "city": "Tripoli"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 955,
+                    "name": "Asteras Tripolis",
+                    "logo": "https://media.api-sports.io/football/teams/955.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552876,
+                "referee": "I. Delfakis",
+                "timezone": "UTC",
+                "date": "2014-01-23T15:00:00+00:00",
+                "timestamp": 1390489200,
+                "periods": {
+                    "first": 1390489200,
+                    "second": 1390492800
+                },
+                "venue": {
+                    "id": 2736,
+                    "name": "Dimotiko Athlitiko Kentro Elefsinas",
+                    "city": "Elefsina"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 13915,
+                    "name": "Asteras Magoula",
+                    "logo": "https://media.api-sports.io/football/teams/13915.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 7519,
+                    "name": "Olympiakos Volos",
+                    "logo": "https://media.api-sports.io/football/teams/7519.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552872,
+                "referee": "M. Voskakis",
+                "timezone": "UTC",
+                "date": "2014-01-23T18:00:00+00:00",
+                "timestamp": 1390500000,
+                "periods": {
+                    "first": 1390500000,
+                    "second": 1390503600
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Néas Smírnis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 2100,
+                    "name": "Aiginiakos",
+                    "logo": "https://media.api-sports.io/football/teams/2100.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552855,
+                "referee": "D. Thanos",
+                "timezone": "UTC",
+                "date": "2014-01-29T14:00:00+00:00",
+                "timestamp": 1391004000,
+                "periods": {
+                    "first": 1391004000,
+                    "second": 1391007600
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552857,
+                "referee": "M. Koukoulakis",
+                "timezone": "UTC",
+                "date": "2014-01-29T16:00:00+00:00",
+                "timestamp": 1391011200,
+                "periods": {
+                    "first": 1391011200,
+                    "second": 1391014800
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Stadio Apóstolos Nikolaidis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 7519,
+                    "name": "Olympiakos Volos",
+                    "logo": "https://media.api-sports.io/football/teams/7519.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552859,
+                "referee": "A. Pappas",
+                "timezone": "UTC",
+                "date": "2014-01-29T18:00:00+00:00",
+                "timestamp": 1391018400,
+                "periods": {
+                    "first": 1391018400,
+                    "second": 1391022000
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552861,
+                "referee": "G. Daskalopoulos",
+                "timezone": "UTC",
+                "date": "2014-01-30T18:00:00+00:00",
+                "timestamp": 1391104800,
+                "periods": {
+                    "first": 1391104800,
+                    "second": 1391108400
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552858,
+                "referee": "S. Mandakis",
+                "timezone": "UTC",
+                "date": "2014-02-12T15:00:00+00:00",
+                "timestamp": 1392217200,
+                "periods": {
+                    "first": 1392217200,
+                    "second": 1392220800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadio Volou",
+                    "city": "Volos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 7519,
+                    "name": "Olympiakos Volos",
+                    "logo": "https://media.api-sports.io/football/teams/7519.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552860,
+                "referee": "S. Mantalos",
+                "timezone": "UTC",
+                "date": "2014-02-12T18:00:00+00:00",
+                "timestamp": 1392228000,
+                "periods": {
+                    "first": 1392228000,
+                    "second": 1392231600
+                },
+                "venue": {
+                    "id": 7804,
+                    "name": "Stadio Peristeriou",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 12260,
+                    "name": "Atromitos",
+                    "logo": "https://media.api-sports.io/football/teams/12260.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552856,
+                "referee": "I. Kabaxis",
+                "timezone": "UTC",
+                "date": "2014-02-13T15:00:00+00:00",
+                "timestamp": 1392303600,
+                "periods": {
+                    "first": 1392303600,
+                    "second": 1392307200
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Néas Smírnis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 622,
+                    "name": "Panionios",
+                    "logo": "https://media.api-sports.io/football/teams/622.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552862,
+                "referee": "G. Ditsos",
+                "timezone": "UTC",
+                "date": "2014-02-13T18:00:00+00:00",
+                "timestamp": 1392314400,
+                "periods": {
+                    "first": 1392314400,
+                    "second": 1392318000
+                },
+                "venue": {
+                    "id": 9782,
+                    "name": "Stadio Georgios Kamaras",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 951,
+                    "name": "Apollon Smirnis",
+                    "logo": "https://media.api-sports.io/football/teams/951.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552851,
+                "referee": "A. Pappas",
+                "timezone": "UTC",
+                "date": "2014-03-19T17:00:00+00:00",
+                "timestamp": 1395248400,
+                "periods": {
+                    "first": 1395248400,
+                    "second": 1395252000
+                },
+                "venue": {
+                    "id": 774,
+                    "name": "Stadio Thódoros Vardinoyánnis",
+                    "city": "Heraklion"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552853,
+                "referee": "C. Kalogeropoulos",
+                "timezone": "UTC",
+                "date": "2014-04-02T16:00:00+00:00",
+                "timestamp": 1396454400,
+                "periods": {
+                    "first": 1396454400,
+                    "second": 1396458000
+                },
+                "venue": {
+                    "id": 775,
+                    "name": "Stadio Georgios Karaiskáki",
+                    "city": "Piraeus"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552852,
+                "referee": "A. Sidiropoulos",
+                "timezone": "UTC",
+                "date": "2014-04-16T14:00:00+00:00",
+                "timestamp": 1397656800,
+                "periods": {
+                    "first": 1397656800,
+                    "second": 1397660400
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Stadio Apóstolos Nikolaidis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1124,
+                    "name": "OFI",
+                    "logo": "https://media.api-sports.io/football/teams/1124.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552854,
+                "referee": "S. Mantalos",
+                "timezone": "UTC",
+                "date": "2014-04-16T18:00:00+00:00",
+                "timestamp": 1397671200,
+                "periods": {
+                    "first": 1397671200,
+                    "second": 1397674800
+                },
+                "venue": {
+                    "id": 780,
+                    "name": "Stadio Toumbas",
+                    "city": "Thessaloníki"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 553,
+                    "name": "Olympiakos Piraeus",
+                    "logo": "https://media.api-sports.io/football/teams/553.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 552850,
+                "referee": "A. Kakos",
+                "timezone": "UTC",
+                "date": "2014-04-26T17:00:00+00:00",
+                "timestamp": 1398531600,
+                "periods": {
+                    "first": 1398531600,
+                    "second": 1398535200
+                },
+                "venue": {
+                    "id": 761,
+                    "name": "Olympiako Stadio Spyros Louis",
+                    "city": "Athens"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 199,
+                "name": "Cup",
+                "country": "Greece",
+                "logo": "https://media.api-sports.io/football/leagues/199.png",
+                "flag": "https://media.api-sports.io/flags/gr.svg",
+                "season": 2013,
+                "round": "Final",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 619,
+                    "name": "PAOK",
+                    "logo": "https://media.api-sports.io/football/teams/619.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 617,
+                    "name": "Panathinaikos",
+                    "logo": "https://media.api-sports.io/football/teams/617.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

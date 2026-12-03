@@ -9534,7 +9534,7 @@
         {
             "fixture": {
                 "id": 1570009,
-                "referee": "Gorka Etayo Herrera",
+                "referee": "G. Etayo",
                 "timezone": "UTC",
                 "date": "2026-11-08T15:15:00+00:00",
                 "timestamp": 1794150900,
@@ -9544,7 +9544,7 @@
                 },
                 "venue": {
                     "id": 1478,
-                    "name": "Estadi Montilivi",
+                    "name": "Estadio Municipal de Montilivi",
                     "city": "Girona"
                 },
                 "status": {
@@ -9604,7 +9604,7 @@
         {
             "fixture": {
                 "id": 1570008,
-                "referee": "Daniel Palencia Caballero",
+                "referee": "D. Palencia",
                 "timezone": "UTC",
                 "date": "2026-11-08T17:30:00+00:00",
                 "timestamp": 1794159000,
@@ -9674,18 +9674,18 @@
         {
             "fixture": {
                 "id": 1570011,
-                "referee": "Eder Mallo Fernandez",
+                "referee": "E. Mallo",
                 "timezone": "UTC",
                 "date": "2026-11-09T19:30:00+00:00",
                 "timestamp": 1794252600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794252600,
+                    "second": 1794256200
                 },
                 "venue": {
                     "id": 1481,
-                    "name": "Gran Canaria",
-                    "city": "Las Palmas de Gran Canaria"
+                    "name": "Estadio de Gran Canaria",
+                    "city": "Las Palmas"
                 },
                 "status": {
                     "long": "Match Finished",
@@ -9744,17 +9744,17 @@
         {
             "fixture": {
                 "id": 1570013,
-                "referee": "Damaso Arcediano Monescillo",
+                "referee": "D. Arcediano",
                 "timezone": "UTC",
                 "date": "2026-11-09T19:30:00+00:00",
                 "timestamp": 1794252600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794252600,
+                    "second": 1794256200
                 },
                 "venue": {
                     "id": 6686,
-                    "name": "Nova Creu Alta",
+                    "name": "Estadi de la Nova Creu Alta",
                     "city": "Sabadell"
                 },
                 "status": {
@@ -9814,17 +9814,17 @@
         {
             "fixture": {
                 "id": 1570019,
-                "referee": "Gonzalo Romero Freixas",
+                "referee": "G. Romero",
                 "timezone": "UTC",
                 "date": "2026-11-13T19:30:00+00:00",
                 "timestamp": 1794598200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794598200,
+                    "second": 1794601800
                 },
                 "venue": {
                     "id": 1464,
-                    "name": "Municipal de Butarque",
+                    "name": "Estadio Municipal de Butarque",
                     "city": "Leganes"
                 },
                 "status": {
@@ -9883,24 +9883,24 @@
         },
         {
             "fixture": {
-                "id": 1570006,
-                "referee": null,
+                "id": 1570024,
+                "referee": "S. Lax",
                 "timezone": "UTC",
-                "date": "2026-11-06T19:30:00+00:00",
-                "timestamp": 1793993400,
+                "date": "2026-11-14T13:00:00+00:00",
+                "timestamp": 1794661200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794661200,
+                    "second": 1794664800
                 },
                 "venue": {
-                    "id": 3968,
-                    "name": "Estadio Municipal Castalia",
-                    "city": "Castellon"
+                    "id": 1492,
+                    "name": "Estadio José Zorrilla",
+                    "city": "Valladolid"
                 },
                 "status": {
-                    "long": "Match Postponed",
-                    "short": "PST",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -9911,175 +9911,35 @@
                 "logo": "https://media.api-sports.io/football/leagues/141.png",
                 "flag": "https://media.api-sports.io/flags/es.svg",
                 "season": 2026,
-                "round": "Regular Season - 13",
+                "round": "Regular Season - 14",
                 "standings": true
             },
             "teams": {
                 "home": {
+                    "id": 720,
+                    "name": "Valladolid",
+                    "logo": "https://media.api-sports.io/football/teams/720.png",
+                    "winner": false
+                },
+                "away": {
                     "id": 5254,
                     "name": "Castellón",
                     "logo": "https://media.api-sports.io/football/teams/5254.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 545,
-                    "name": "Eibar",
-                    "logo": "https://media.api-sports.io/football/teams/545.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570010,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-11-07T20:00:00+00:00",
-                "timestamp": 1794081600,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": 1479,
-                    "name": "Nuevo Los Cármenes",
-                    "city": "Granada"
-                },
-                "status": {
-                    "long": "Match Postponed",
-                    "short": "PST",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 13",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 715,
-                    "name": "Granada CF",
-                    "logo": "https://media.api-sports.io/football/teams/715.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 719,
-                    "name": "Tenerife",
-                    "logo": "https://media.api-sports.io/football/teams/719.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570003,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-11-08T13:00:00+00:00",
-                "timestamp": 1794142800,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": 2618,
-                    "name": "Estadi de la FAF",
-                    "city": "Andorra"
-                },
-                "status": {
-                    "long": "Match Postponed",
-                    "short": "PST",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 13",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 8157,
-                    "name": "FC Andorra",
-                    "logo": "https://media.api-sports.io/football/teams/8157.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 798,
-                    "name": "Mallorca",
-                    "logo": "https://media.api-sports.io/football/teams/798.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -10094,23 +9954,23 @@
         {
             "fixture": {
                 "id": 1570022,
-                "referee": "Marta Huerta de Aza",
+                "referee": "M. H. De Aza",
                 "timezone": "UTC",
                 "date": "2026-11-14T15:15:00+00:00",
                 "timestamp": 1794669300,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794669300,
+                    "second": 1794672900
                 },
                 "venue": {
                     "id": null,
-                    "name": "Estadio Ciudad Deportiva Zubieta",
+                    "name": "Estadio Zubieta",
                     "city": "San Sebastian"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10139,17 +9999,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -10164,13 +10024,13 @@
         {
             "fixture": {
                 "id": 1570015,
-                "referee": "Andres Fuentes Molina",
+                "referee": "A. Fuentes",
                 "timezone": "UTC",
                 "date": "2026-11-14T17:30:00+00:00",
                 "timestamp": 1794677400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794677400,
+                    "second": 1794681000
                 },
                 "venue": {
                     "id": 19216,
@@ -10178,9 +10038,9 @@
                     "city": "Almeria"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10199,27 +10059,27 @@
                     "id": 723,
                     "name": "Almeria",
                     "logo": "https://media.api-sports.io/football/teams/723.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 8157,
                     "name": "FC Andorra",
                     "logo": "https://media.api-sports.io/football/teams/8157.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -10234,23 +10094,23 @@
         {
             "fixture": {
                 "id": 1570020,
-                "referee": "Rafael Sanchez Lopez",
+                "referee": "R. Sanchez",
                 "timezone": "UTC",
                 "date": "2026-11-14T17:30:00+00:00",
                 "timestamp": 1794677400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794677400,
+                    "second": 1794681000
                 },
                 "venue": {
                     "id": 19940,
                     "name": "Estadi Mallorca Son Moix",
-                    "city": "Parma"
+                    "city": "Palma de Mallorca"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10279,17 +10139,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -10304,23 +10164,23 @@
         {
             "fixture": {
                 "id": 1570021,
-                "referee": "Saul Ais Reig",
+                "referee": "S. Ais",
                 "timezone": "UTC",
                 "date": "2026-11-14T20:00:00+00:00",
                 "timestamp": 1794686400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794686400,
+                    "second": 1794690000
                 },
                 "venue": {
                     "id": 1490,
-                    "name": "Nuevo Carlos Tartiere",
+                    "name": "Estadio Nuevo Carlos Tartiere",
                     "city": "Oviedo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10339,27 +10199,27 @@
                     "id": 718,
                     "name": "Oviedo",
                     "logo": "https://media.api-sports.io/football/teams/718.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 547,
                     "name": "Girona",
                     "logo": "https://media.api-sports.io/football/teams/547.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -10374,13 +10234,13 @@
         {
             "fixture": {
                 "id": 1570023,
-                "referee": null,
+                "referee": "I. Galech",
                 "timezone": "UTC",
                 "date": "2026-11-15T13:00:00+00:00",
                 "timestamp": 1794747600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794747600,
+                    "second": 1794751200
                 },
                 "venue": {
                     "id": 22053,
@@ -10388,9 +10248,9 @@
                     "city": "Santa Cruz de Tenerife"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10409,27 +10269,27 @@
                     "id": 719,
                     "name": "Tenerife",
                     "logo": "https://media.api-sports.io/football/teams/719.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 10139,
                     "name": "AD Ceuta FC",
                     "logo": "https://media.api-sports.io/football/teams/10139.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -10444,13 +10304,13 @@
         {
             "fixture": {
                 "id": 1570018,
-                "referee": null,
+                "referee": "D. Miranda",
                 "timezone": "UTC",
                 "date": "2026-11-15T15:15:00+00:00",
                 "timestamp": 1794755700,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794755700,
+                    "second": 1794759300
                 },
                 "venue": {
                     "id": 1479,
@@ -10458,9 +10318,9 @@
                     "city": "Granada"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10479,27 +10339,27 @@
                     "id": 715,
                     "name": "Granada CF",
                     "logo": "https://media.api-sports.io/football/teams/715.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 534,
                     "name": "Las Palmas",
                     "logo": "https://media.api-sports.io/football/teams/534.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -10514,23 +10374,23 @@
         {
             "fixture": {
                 "id": 1570016,
-                "referee": null,
+                "referee": "M. Perez",
                 "timezone": "UTC",
                 "date": "2026-11-15T17:30:00+00:00",
                 "timestamp": 1794763800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794763800,
+                    "second": 1794767400
                 },
                 "venue": {
                     "id": 1472,
-                    "name": "Ipurua Municipal Stadium",
+                    "name": "Estadio Municipal de Ipurua",
                     "city": "Eibar"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10559,17 +10419,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -10584,23 +10444,23 @@
         {
             "fixture": {
                 "id": 1570017,
-                "referee": null,
+                "referee": "A. Ojaos",
                 "timezone": "UTC",
                 "date": "2026-11-15T17:30:00+00:00",
                 "timestamp": 1794763800,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794763800,
+                    "second": 1794767400
                 },
                 "venue": {
                     "id": 6783,
-                    "name": "Nuevo Pepico Amat",
-                    "city": "Alicante"
+                    "name": "Estadio Nuevo Pepico Amat",
+                    "city": "Elda"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10619,27 +10479,27 @@
                     "id": 9692,
                     "name": "Eldense",
                     "logo": "https://media.api-sports.io/football/teams/9692.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 9593,
                     "name": "Sabadell",
                     "logo": "https://media.api-sports.io/football/teams/9593.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -10654,23 +10514,23 @@
         {
             "fixture": {
                 "id": 1570014,
-                "referee": null,
+                "referee": "E. Mallo",
                 "timezone": "UTC",
                 "date": "2026-11-16T19:30:00+00:00",
                 "timestamp": 1794857400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1794857400,
+                    "second": 1794861000
                 },
                 "venue": {
                     "id": 1458,
-                    "name": "Carlos Belmonte",
+                    "name": "Estadio Carlos Belmonte",
                     "city": "Albacete"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10689,27 +10549,27 @@
                     "id": 722,
                     "name": "Albacete",
                     "logo": "https://media.api-sports.io/football/teams/722.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 9571,
                     "name": "Celta de Vigo II",
                     "logo": "https://media.api-sports.io/football/teams/9571.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -10724,23 +10584,23 @@
         {
             "fixture": {
                 "id": 1570025,
-                "referee": null,
+                "referee": "J. Guzman",
                 "timezone": "UTC",
                 "date": "2026-11-20T19:30:00+00:00",
                 "timestamp": 1795203000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795203000,
+                    "second": 1795206600
                 },
                 "venue": {
-                    "id": null,
+                    "id": 2618,
                     "name": "Estadi de la FAF",
                     "city": "Encamp"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10759,27 +10619,27 @@
                     "id": 8157,
                     "name": "FC Andorra",
                     "logo": "https://media.api-sports.io/football/teams/8157.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 537,
                     "name": "Leganes",
                     "logo": "https://media.api-sports.io/football/teams/537.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -10794,13 +10654,13 @@
         {
             "fixture": {
                 "id": 1570034,
-                "referee": null,
+                "referee": "R. Sanchez",
                 "timezone": "UTC",
                 "date": "2026-11-21T13:00:00+00:00",
                 "timestamp": 1795266000,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795266000,
+                    "second": 1795269600
                 },
                 "venue": {
                     "id": 6686,
@@ -10808,9 +10668,9 @@
                     "city": "Sabadell"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10839,17 +10699,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -10864,13 +10724,13 @@
         {
             "fixture": {
                 "id": 1570033,
-                "referee": null,
+                "referee": "S. Ais",
                 "timezone": "UTC",
                 "date": "2026-11-21T15:15:00+00:00",
                 "timestamp": 1795274100,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795274100,
+                    "second": 1795277700
                 },
                 "venue": {
                     "id": null,
@@ -10878,9 +10738,9 @@
                     "city": "San Sebastian"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10899,27 +10759,27 @@
                     "id": 9585,
                     "name": "Real Sociedad II",
                     "logo": "https://media.api-sports.io/football/teams/9585.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 724,
                     "name": "Cadiz",
                     "logo": "https://media.api-sports.io/football/teams/724.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -10934,23 +10794,23 @@
         {
             "fixture": {
                 "id": 1570027,
-                "referee": null,
+                "referee": "P. Morales",
                 "timezone": "UTC",
                 "date": "2026-11-21T17:30:00+00:00",
                 "timestamp": 1795282200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795282200,
+                    "second": 1795285800
                 },
                 "venue": {
-                    "id": null,
+                    "id": 3968,
                     "name": "Estadio Municipal de Castalia",
-                    "city": null
+                    "city": "Castellon"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -10969,27 +10829,27 @@
                     "id": 5254,
                     "name": "Castellón",
                     "logo": "https://media.api-sports.io/football/teams/5254.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 9692,
                     "name": "Eldense",
                     "logo": "https://media.api-sports.io/football/teams/9692.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -11004,23 +10864,23 @@
         {
             "fixture": {
                 "id": 1570035,
-                "referee": null,
+                "referee": "J. M. Gordillo",
                 "timezone": "UTC",
                 "date": "2026-11-21T20:00:00+00:00",
                 "timestamp": 1795291200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795291200,
+                    "second": 1795294800
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
+                    "id": 22053,
+                    "name": "Heliodoro Rodríguez López",
                     "city": "Santa Cruz de Tenerife"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11049,17 +10909,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -11074,23 +10934,23 @@
         {
             "fixture": {
                 "id": 1570030,
-                "referee": null,
+                "referee": "D. Palencia",
                 "timezone": "UTC",
                 "date": "2026-11-22T13:00:00+00:00",
                 "timestamp": 1795352400,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795352400,
+                    "second": 1795356000
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
+                    "id": 1469,
+                    "name": "Estadio Nuevo Arcángel",
                     "city": "Cordoba"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11109,27 +10969,27 @@
                     "id": 713,
                     "name": "Cordoba",
                     "logo": "https://media.api-sports.io/football/teams/713.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 718,
                     "name": "Oviedo",
                     "logo": "https://media.api-sports.io/football/teams/718.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 3,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 3,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -11144,23 +11004,23 @@
         {
             "fixture": {
                 "id": 1570031,
-                "referee": null,
+                "referee": "D. Arcediano",
                 "timezone": "UTC",
                 "date": "2026-11-22T15:15:00+00:00",
                 "timestamp": 1795360500,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795360500,
+                    "second": 1795364100
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
-                    "city": null
+                    "id": 1495,
+                    "name": "El Molinón-Enrique Castro Quini",
+                    "city": "Gijon"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11179,27 +11039,27 @@
                     "id": 731,
                     "name": "Sporting Gijon",
                     "logo": "https://media.api-sports.io/football/teams/731.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 534,
                     "name": "Las Palmas",
                     "logo": "https://media.api-sports.io/football/teams/534.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 0,
+                "away": 2
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 2
                 },
                 "extratime": {
                     "home": null,
@@ -11214,23 +11074,23 @@
         {
             "fixture": {
                 "id": 1570032,
-                "referee": null,
+                "referee": "A. Morilla",
                 "timezone": "UTC",
                 "date": "2026-11-22T17:30:00+00:00",
                 "timestamp": 1795368600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795368600,
+                    "second": 1795372200
                 },
                 "venue": {
-                    "id": null,
+                    "id": 1478,
                     "name": "Estadio Municipal de Montilivi",
                     "city": "Girona"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11249,27 +11109,27 @@
                     "id": 547,
                     "name": "Girona",
                     "logo": "https://media.api-sports.io/football/teams/547.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 545,
                     "name": "Eibar",
                     "logo": "https://media.api-sports.io/football/teams/545.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -11284,23 +11144,23 @@
         {
             "fixture": {
                 "id": 1570028,
-                "referee": null,
+                "referee": "J. Sanchez",
                 "timezone": "UTC",
                 "date": "2026-11-22T17:30:00+00:00",
                 "timestamp": 1795368600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795368600,
+                    "second": 1795372200
                 },
                 "venue": {
-                    "id": null,
-                    "name": "Municipal de Barreiro",
+                    "id": 22784,
+                    "name": "Municipal de Balaídos",
                     "city": "Vigo"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11329,17 +11189,17 @@
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 1
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 1
                 },
                 "extratime": {
                     "home": null,
@@ -11354,23 +11214,23 @@
         {
             "fixture": {
                 "id": 1570026,
-                "referee": null,
+                "referee": "M. H. De Aza",
                 "timezone": "UTC",
                 "date": "2026-11-22T20:00:00+00:00",
                 "timestamp": 1795377600,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795377600,
+                    "second": 1795381200
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
+                    "id": 6674,
+                    "name": "Municipal El Plantio",
                     "city": "Burgos"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11389,27 +11249,27 @@
                     "id": 9580,
                     "name": "Burgos",
                     "logo": "https://media.api-sports.io/football/teams/9580.png",
-                    "winner": null
+                    "winner": true
                 },
                 "away": {
                     "id": 722,
                     "name": "Albacete",
                     "logo": "https://media.api-sports.io/football/teams/722.png",
-                    "winner": null
+                    "winner": false
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 1,
+                "away": 0
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 0,
+                    "away": 0
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 1,
+                    "away": 0
                 },
                 "extratime": {
                     "home": null,
@@ -11424,13 +11284,13 @@
         {
             "fixture": {
                 "id": 1570029,
-                "referee": null,
+                "referee": "Eder Mallo Fernandez",
                 "timezone": "UTC",
                 "date": "2026-11-23T19:30:00+00:00",
                 "timestamp": 1795462200,
                 "periods": {
-                    "first": null,
-                    "second": null
+                    "first": 1795462200,
+                    "second": 1795465800
                 },
                 "venue": {
                     "id": 3969,
@@ -11438,9 +11298,9 @@
                     "city": "Ceuta"
                 },
                 "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
                     "extra": null
                 }
             },
@@ -11459,97 +11319,27 @@
                     "id": 10139,
                     "name": "AD Ceuta FC",
                     "logo": "https://media.api-sports.io/football/teams/10139.png",
-                    "winner": null
+                    "winner": false
                 },
                 "away": {
                     "id": 723,
                     "name": "Almeria",
                     "logo": "https://media.api-sports.io/football/teams/723.png",
-                    "winner": null
+                    "winner": true
                 }
             },
             "goals": {
-                "home": null,
-                "away": null
+                "home": 2,
+                "away": 3
             },
             "score": {
                 "halftime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 2
                 },
                 "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570042,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": "Estadio de Gran Canaria",
-                    "city": "Las Palmas"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 16",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 534,
-                    "name": "Las Palmas",
-                    "logo": "https://media.api-sports.io/football/teams/534.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 8157,
-                    "name": "FC Andorra",
-                    "logo": "https://media.api-sports.io/football/teams/8157.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
+                    "home": 2,
+                    "away": 3
                 },
                 "extratime": {
                     "home": null,
@@ -11564,17 +11354,17 @@
         {
             "fixture": {
                 "id": 1570043,
-                "referee": null,
+                "referee": "Jose Antonio Sanchez Villalobos",
                 "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
+                "date": "2026-11-27T19:30:00+00:00",
+                "timestamp": 1795807800,
                 "periods": {
                     "first": null,
                     "second": null
                 },
                 "venue": {
                     "id": 1464,
-                    "name": "Estadio Municipal de Butarque",
+                    "name": "Municipal de Butarque",
                     "city": "Leganes"
                 },
                 "status": {
@@ -11633,18 +11423,228 @@
         },
         {
             "fixture": {
+                "id": 1570042,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-11-28T13:00:00+00:00",
+                "timestamp": 1795870800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 1481,
+                    "name": "Gran Canaria",
+                    "city": "Las Palmas de Gran Canaria"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 534,
+                    "name": "Las Palmas",
+                    "logo": "https://media.api-sports.io/football/teams/534.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 8157,
+                    "name": "FC Andorra",
+                    "logo": "https://media.api-sports.io/football/teams/8157.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570036,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-11-28T15:15:00+00:00",
+                "timestamp": 1795878900,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 1458,
+                    "name": "Carlos Belmonte",
+                    "city": "Albacete"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 722,
+                    "name": "Albacete",
+                    "logo": "https://media.api-sports.io/football/teams/722.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 719,
+                    "name": "Tenerife",
+                    "logo": "https://media.api-sports.io/football/teams/719.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570040,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-11-28T15:15:00+00:00",
+                "timestamp": 1795878900,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 6783,
+                    "name": "Nuevo Pepico Amat",
+                    "city": "Alicante"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 9692,
+                    "name": "Eldense",
+                    "logo": "https://media.api-sports.io/football/teams/9692.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 547,
+                    "name": "Girona",
+                    "logo": "https://media.api-sports.io/football/teams/547.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
                 "id": 1570039,
                 "referee": null,
                 "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
+                "date": "2026-11-28T17:30:00+00:00",
+                "timestamp": 1795887000,
                 "periods": {
                     "first": null,
                     "second": null
                 },
                 "venue": {
                     "id": 1472,
-                    "name": "Estadio Municipal de Ipurua",
+                    "name": "Ipurua Municipal Stadium",
                     "city": "Eibar"
                 },
                 "status": {
@@ -11703,18 +11703,88 @@
         },
         {
             "fixture": {
-                "id": 1570041,
+                "id": 1570046,
                 "referee": null,
                 "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
+                "date": "2026-11-28T20:00:00+00:00",
+                "timestamp": 1795896000,
                 "periods": {
                     "first": null,
                     "second": null
                 },
                 "venue": {
-                    "id": null,
-                    "name": null,
+                    "id": 1492,
+                    "name": "Estadio José Zorrilla",
+                    "city": "Valladolid"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 720,
+                    "name": "Valladolid",
+                    "logo": "https://media.api-sports.io/football/teams/720.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 9585,
+                    "name": "Real Sociedad II",
+                    "logo": "https://media.api-sports.io/football/teams/9585.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570041,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-11-29T13:00:00+00:00",
+                "timestamp": 1795957200,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 1479,
+                    "name": "Nuevo Los Cármenes",
                     "city": "Granada"
                 },
                 "status": {
@@ -11773,11 +11843,221 @@
         },
         {
             "fixture": {
+                "id": 1570044,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-11-29T15:15:00+00:00",
+                "timestamp": 1795965300,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 19940,
+                    "name": "Estadi Mallorca Son Moix",
+                    "city": "Parma"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 798,
+                    "name": "Mallorca",
+                    "logo": "https://media.api-sports.io/football/teams/798.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 5254,
+                    "name": "Castellón",
+                    "logo": "https://media.api-sports.io/football/teams/5254.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570038,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-11-29T17:30:00+00:00",
+                "timestamp": 1795973400,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 11915,
+                    "name": "Nuevo Mirandilla",
+                    "city": "Cadiz"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 724,
+                    "name": "Cadiz",
+                    "logo": "https://media.api-sports.io/football/teams/724.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 713,
+                    "name": "Cordoba",
+                    "logo": "https://media.api-sports.io/football/teams/713.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570037,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-11-29T20:00:00+00:00",
+                "timestamp": 1795982400,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 19216,
+                    "name": "UD Almería Stadium",
+                    "city": "Almeria"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 723,
+                    "name": "Almeria",
+                    "logo": "https://media.api-sports.io/football/teams/723.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 731,
+                    "name": "Sporting Gijon",
+                    "logo": "https://media.api-sports.io/football/teams/731.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
                 "id": 1570045,
                 "referee": null,
                 "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
+                "date": "2026-11-30T19:30:00+00:00",
+                "timestamp": 1796067000,
                 "periods": {
                     "first": null,
                     "second": null
@@ -11843,998 +12123,18 @@
         },
         {
             "fixture": {
-                "id": 1570046,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": null,
-                    "city": "Valladolid"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 16",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 720,
-                    "name": "Valladolid",
-                    "logo": "https://media.api-sports.io/football/teams/720.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 9585,
-                    "name": "Real Sociedad II",
-                    "logo": "https://media.api-sports.io/football/teams/9585.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570036,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": 1458,
-                    "name": "Estadio Carlos Belmonte",
-                    "city": "Albacete"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 16",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 722,
-                    "name": "Albacete",
-                    "logo": "https://media.api-sports.io/football/teams/722.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 719,
-                    "name": "Tenerife",
-                    "logo": "https://media.api-sports.io/football/teams/719.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570037,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": null,
-                    "city": null
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 16",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 723,
-                    "name": "Almeria",
-                    "logo": "https://media.api-sports.io/football/teams/723.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 731,
-                    "name": "Sporting Gijon",
-                    "logo": "https://media.api-sports.io/football/teams/731.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570038,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": 11915,
-                    "name": "JP Financial Estadio",
-                    "city": "Cadiz"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 16",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 724,
-                    "name": "Cadiz",
-                    "logo": "https://media.api-sports.io/football/teams/724.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 713,
-                    "name": "Cordoba",
-                    "logo": "https://media.api-sports.io/football/teams/713.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570044,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": 19940,
-                    "name": "Estadi Mallorca Son Moix",
-                    "city": "Palma de Mallorca"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 16",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 798,
-                    "name": "Mallorca",
-                    "logo": "https://media.api-sports.io/football/teams/798.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 5254,
-                    "name": "Castellón",
-                    "logo": "https://media.api-sports.io/football/teams/5254.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570040,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-11-29T16:00:00+00:00",
-                "timestamp": 1795968000,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": "Estadio Nuevo Pepico Amat",
-                    "city": "Elda"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 16",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 9692,
-                    "name": "Eldense",
-                    "logo": "https://media.api-sports.io/football/teams/9692.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 547,
-                    "name": "Girona",
-                    "logo": "https://media.api-sports.io/football/teams/547.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570054,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": "Estadio Municipal de Montilivi",
-                    "city": "Girona"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 17",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 547,
-                    "name": "Girona",
-                    "logo": "https://media.api-sports.io/football/teams/547.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 720,
-                    "name": "Valladolid",
-                    "logo": "https://media.api-sports.io/football/teams/720.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570052,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": null,
-                    "city": "Cordoba"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 17",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 713,
-                    "name": "Cordoba",
-                    "logo": "https://media.api-sports.io/football/teams/713.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 534,
-                    "name": "Las Palmas",
-                    "logo": "https://media.api-sports.io/football/teams/534.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570057,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": null,
-                    "city": "Santa Cruz de Tenerife"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 17",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 719,
-                    "name": "Tenerife",
-                    "logo": "https://media.api-sports.io/football/teams/719.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 9692,
-                    "name": "Eldense",
-                    "logo": "https://media.api-sports.io/football/teams/9692.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570053,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": null,
-                    "city": null
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 17",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 731,
-                    "name": "Sporting Gijon",
-                    "logo": "https://media.api-sports.io/football/teams/731.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 715,
-                    "name": "Granada CF",
-                    "logo": "https://media.api-sports.io/football/teams/715.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570049,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": "Estadio Municipal de Castalia",
-                    "city": null
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 17",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 5254,
-                    "name": "Castellón",
-                    "logo": "https://media.api-sports.io/football/teams/5254.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 723,
-                    "name": "Almeria",
-                    "logo": "https://media.api-sports.io/football/teams/723.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570047,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": "Estadi de la FAF",
-                    "city": "Encamp"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 17",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 8157,
-                    "name": "FC Andorra",
-                    "logo": "https://media.api-sports.io/football/teams/8157.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 718,
-                    "name": "Oviedo",
-                    "logo": "https://media.api-sports.io/football/teams/718.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570050,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": "Municipal de Barreiro",
-                    "city": "Vigo"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 17",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 9571,
-                    "name": "Celta de Vigo II",
-                    "logo": "https://media.api-sports.io/football/teams/9571.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 798,
-                    "name": "Mallorca",
-                    "logo": "https://media.api-sports.io/football/teams/798.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570048,
-                "referee": null,
-                "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": null,
-                    "name": null,
-                    "city": "Burgos"
-                },
-                "status": {
-                    "long": "Not Started",
-                    "short": "NS",
-                    "elapsed": null,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 17",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 9580,
-                    "name": "Burgos",
-                    "logo": "https://media.api-sports.io/football/teams/9580.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 724,
-                    "name": "Cadiz",
-                    "logo": "https://media.api-sports.io/football/teams/724.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": null,
-                "away": null
-            },
-            "score": {
-                "halftime": {
-                    "home": null,
-                    "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
                 "id": 1570055,
                 "referee": null,
                 "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
+                "date": "2026-12-05T13:00:00+00:00",
+                "timestamp": 1796475600,
                 "periods": {
                     "first": null,
                     "second": null
                 },
                 "venue": {
                     "id": null,
-                    "name": "Anoeta",
+                    "name": "Estadio Zubieta",
                     "city": "San Sebastian"
                 },
                 "status": {
@@ -12896,8 +12196,8 @@
                 "id": 1570056,
                 "referee": null,
                 "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
+                "date": "2026-12-05T15:15:00+00:00",
+                "timestamp": 1796483700,
                 "periods": {
                     "first": null,
                     "second": null
@@ -12963,11 +12263,361 @@
         },
         {
             "fixture": {
+                "id": 1570047,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-05T17:30:00+00:00",
+                "timestamp": 1796491800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Estadi de la FAF",
+                    "city": "Encamp"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 8157,
+                    "name": "FC Andorra",
+                    "logo": "https://media.api-sports.io/football/teams/8157.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 718,
+                    "name": "Oviedo",
+                    "logo": "https://media.api-sports.io/football/teams/718.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570057,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-05T20:00:00+00:00",
+                "timestamp": 1796500800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": "Santa Cruz de Tenerife"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 719,
+                    "name": "Tenerife",
+                    "logo": "https://media.api-sports.io/football/teams/719.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 9692,
+                    "name": "Eldense",
+                    "logo": "https://media.api-sports.io/football/teams/9692.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570050,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-06T13:00:00+00:00",
+                "timestamp": 1796562000,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Municipal de Barreiro",
+                    "city": "Vigo"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 9571,
+                    "name": "Celta de Vigo II",
+                    "logo": "https://media.api-sports.io/football/teams/9571.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 798,
+                    "name": "Mallorca",
+                    "logo": "https://media.api-sports.io/football/teams/798.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570049,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-06T15:15:00+00:00",
+                "timestamp": 1796570100,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Estadio Municipal de Castalia",
+                    "city": null
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 5254,
+                    "name": "Castellón",
+                    "logo": "https://media.api-sports.io/football/teams/5254.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 723,
+                    "name": "Almeria",
+                    "logo": "https://media.api-sports.io/football/teams/723.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570053,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-06T17:30:00+00:00",
+                "timestamp": 1796578200,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 731,
+                    "name": "Sporting Gijon",
+                    "logo": "https://media.api-sports.io/football/teams/731.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 715,
+                    "name": "Granada CF",
+                    "logo": "https://media.api-sports.io/football/teams/715.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
                 "id": 1570051,
                 "referee": null,
                 "timezone": "UTC",
-                "date": "2026-12-06T16:00:00+00:00",
-                "timestamp": 1796572800,
+                "date": "2026-12-06T17:30:00+00:00",
+                "timestamp": 1796578200,
                 "periods": {
                     "first": null,
                     "second": null
@@ -13005,6 +12655,426 @@
                     "id": 722,
                     "name": "Albacete",
                     "logo": "https://media.api-sports.io/football/teams/722.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570054,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-06T20:00:00+00:00",
+                "timestamp": 1796587200,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Estadio Municipal de Montilivi",
+                    "city": "Girona"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 547,
+                    "name": "Girona",
+                    "logo": "https://media.api-sports.io/football/teams/547.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 720,
+                    "name": "Valladolid",
+                    "logo": "https://media.api-sports.io/football/teams/720.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570048,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-07T15:15:00+00:00",
+                "timestamp": 1796656500,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": "Burgos"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 9580,
+                    "name": "Burgos",
+                    "logo": "https://media.api-sports.io/football/teams/9580.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 724,
+                    "name": "Cadiz",
+                    "logo": "https://media.api-sports.io/football/teams/724.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570052,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-07T17:30:00+00:00",
+                "timestamp": 1796664600,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": "Cordoba"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 713,
+                    "name": "Cordoba",
+                    "logo": "https://media.api-sports.io/football/teams/713.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 534,
+                    "name": "Las Palmas",
+                    "logo": "https://media.api-sports.io/football/teams/534.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570010,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-09T20:00:00+00:00",
+                "timestamp": 1796846400,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 1479,
+                    "name": "Nuevo Los Cármenes",
+                    "city": "Granada"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 715,
+                    "name": "Granada CF",
+                    "logo": "https://media.api-sports.io/football/teams/715.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 719,
+                    "name": "Tenerife",
+                    "logo": "https://media.api-sports.io/football/teams/719.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570006,
+                "referee": "J. Guzman",
+                "timezone": "UTC",
+                "date": "2026-12-09T20:00:00+00:00",
+                "timestamp": 1796846400,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 3968,
+                    "name": "Estadio Municipal de Castalia",
+                    "city": "Castellon"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 5254,
+                    "name": "Castellón",
+                    "logo": "https://media.api-sports.io/football/teams/5254.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 545,
+                    "name": "Eibar",
+                    "logo": "https://media.api-sports.io/football/teams/545.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1570003,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-12-09T20:00:00+00:00",
+                "timestamp": 1796846400,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 2618,
+                    "name": "Estadi de la FAF",
+                    "city": "Encamp"
+                },
+                "status": {
+                    "long": "Not Started",
+                    "short": "NS",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 141,
+                "name": "Segunda División",
+                "country": "Spain",
+                "logo": "https://media.api-sports.io/football/leagues/141.png",
+                "flag": "https://media.api-sports.io/flags/es.svg",
+                "season": 2026,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 8157,
+                    "name": "FC Andorra",
+                    "logo": "https://media.api-sports.io/football/teams/8157.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 798,
+                    "name": "Mallorca",
+                    "logo": "https://media.api-sports.io/football/teams/798.png",
                     "winner": null
                 }
             },
@@ -32266,76 +32336,6 @@
                 "halftime": {
                     "home": null,
                     "away": null
-                },
-                "fulltime": {
-                    "home": null,
-                    "away": null
-                },
-                "extratime": {
-                    "home": null,
-                    "away": null
-                },
-                "penalty": {
-                    "home": null,
-                    "away": null
-                }
-            }
-        },
-        {
-            "fixture": {
-                "id": 1570024,
-                "referee": "Salvador Lax",
-                "timezone": "UTC",
-                "date": "2026-11-14T13:00:00+00:00",
-                "timestamp": 1794661200,
-                "periods": {
-                    "first": null,
-                    "second": null
-                },
-                "venue": {
-                    "id": 1492,
-                    "name": "Estadio José Zorrilla",
-                    "city": "Valladolid"
-                },
-                "status": {
-                    "long": "Second Half",
-                    "short": "2H",
-                    "elapsed": 61,
-                    "extra": null
-                }
-            },
-            "league": {
-                "id": 141,
-                "name": "Segunda División",
-                "country": "Spain",
-                "logo": "https://media.api-sports.io/football/leagues/141.png",
-                "flag": "https://media.api-sports.io/flags/es.svg",
-                "season": 2026,
-                "round": "Regular Season - 14",
-                "standings": true
-            },
-            "teams": {
-                "home": {
-                    "id": 720,
-                    "name": "Valladolid",
-                    "logo": "https://media.api-sports.io/football/teams/720.png",
-                    "winner": null
-                },
-                "away": {
-                    "id": 5254,
-                    "name": "Castellón",
-                    "logo": "https://media.api-sports.io/football/teams/5254.png",
-                    "winner": null
-                }
-            },
-            "goals": {
-                "home": 0,
-                "away": 0
-            },
-            "score": {
-                "halftime": {
-                    "home": 0,
-                    "away": 0
                 },
                 "fulltime": {
                     "home": null,

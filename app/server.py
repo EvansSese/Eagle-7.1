@@ -30,10 +30,11 @@ FETCH_JOBS_LOCK = threading.Lock()
 FAVORITES_LOCK = threading.RLock()
 MODEL_JOBS: dict[str, dict] = {}
 MODEL_LOCK = FETCH_LOCK
+MODEL_LAB_READINESS_LOCK = threading.Lock()
 MODEL_JOBS_LOCK = threading.Lock()
 MODEL_WORKFLOW_ACTIONS = (
     "fetch", "process", "prepare", "train-classifier", "train-regressor",
-    "train-neural", "train-market-models",
+    "train-neural", "train-market-models", "predict-market-models",
 )
 PREDICTION_CACHE: dict[tuple[int, int], tuple[tuple, dict[int, dict]]] = {}
 FAVORITES_TABLE = "eagle_favorite_fixtures"
@@ -1292,6 +1293,106 @@ def get_model_lab_status(
     }
 
 
+READINESS_COLUMNS = (
+    "season", "feature_tables_available", "feature_tables_total", "training_dataset",
+    "prediction_dataset", "market_models", "market_model_count", "classifier",
+    "regression", "neural",
+)
+
+
+def _readiness_table(league_id: int) -> str:
+    return f"{league_id}-readiness-summary"
+
+
+def _status_to_readiness_row(status: dict) -> list:
+    trained = status["trained"]
+    return [
+        status["season"], status["feature_tables"]["available"], status["feature_tables"]["total"],
+        status["datasets"]["training"], status["datasets"]["prediction"],
+        trained["market_models"], trained["market_model_count"],
+        trained["classifier"], trained["regression"], trained["neural"],
+    ]
+
+
+def _readiness_row_to_status(league_id: int, row: tuple) -> dict:
+    (season, available, total, training, prediction, market, market_count,
+     classifier, regression, neural) = row
+    return {
+        "league_id": league_id,
+        "season": season,
+        "feature_tables": {"available": available, "total": total},
+        "datasets": {"training": bool(training), "prediction": bool(prediction)},
+        "trained": {
+            "market_models": bool(market), "market_model_count": market_count,
+            "classifier": bool(classifier), "regression": bool(regression),
+            "neural": bool(neural),
+        },
+    }
+
+
+def write_league_readiness(
+    league_id: int,
+    database_path: Path = DEFAULT_DATABASE,
+) -> dict | None:
+    """Recompute the league readiness and store it in the country database."""
+    league = _read_league(league_id, database_path)
+    if league is None or not league["seasons"]:
+        return None
+    status = get_model_lab_status(league_id, max(league["seasons"]), database_path)
+    country_database = get_country_database_path(league["country_name"], database_path)
+    if not country_database.is_file():
+        return status
+    table = _readiness_table(league_id)
+    with MODEL_LAB_READINESS_LOCK:
+        with duckdb.connect(str(country_database)) as connection:
+            connection.execute(
+                f"""CREATE TABLE IF NOT EXISTS "{table}" (
+                    league_id INTEGER, season INTEGER, feature_tables_available INTEGER,
+                    feature_tables_total INTEGER, training_dataset BOOLEAN,
+                    prediction_dataset BOOLEAN, market_models BOOLEAN,
+                    market_model_count INTEGER, classifier BOOLEAN, regression BOOLEAN,
+                    neural BOOLEAN, updated_at TIMESTAMP)"""
+            )
+            connection.execute(f'DELETE FROM "{table}"')
+            connection.execute(
+                f'INSERT INTO "{table}" VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, now())',
+                [league_id, *_status_to_readiness_row(status)],
+            )
+    return status
+
+
+def get_league_readiness(
+    league_id: int,
+    database_path: Path = DEFAULT_DATABASE,
+) -> dict:
+    """Read the stored readiness summary, creating it first when missing or stale."""
+    league = _read_league(league_id, database_path)
+    if league is None:
+        raise ValueError("League not found")
+    if not league["seasons"]:
+        raise ValueError("No seasons are available for this league")
+    country_database = get_country_database_path(league["country_name"], database_path)
+    if country_database.is_file():
+        with connect_existing_database(country_database) as connection:
+            table = _readiness_table(league_id)
+            if _fixture_table(connection, table):
+                columns = ", ".join(READINESS_COLUMNS)
+                row = connection.execute(f'SELECT {columns} FROM "{table}" LIMIT 1').fetchone()
+                if row and row[0] == max(league["seasons"]) and row[2] == len(league["seasons"]) * 20:
+                    return _readiness_row_to_status(league_id, row)
+    return write_league_readiness(league_id, database_path)
+
+
+def refresh_league_readiness(
+    league_id: int,
+    database_path: Path = DEFAULT_DATABASE,
+) -> None:
+    try:
+        write_league_readiness(league_id, database_path)
+    except Exception as error:
+        print(f"Unable to update readiness summary for league {league_id}: {error}")
+
+
 def get_model_lab_metrics(
     league_id: int,
     database_path: Path = DEFAULT_DATABASE,
@@ -1517,14 +1618,10 @@ def get_model_lab_metrics(
 
 
 def _current_market_filter(connection, league_id: int) -> str | None:
-    models = f"{league_id}-market-model-runs"
-    metadata = f"{league_id}-dataset-metadata"
-    if not all(_fixture_table(connection, name) for name in (models, metadata)):
+    # Models are trained on completed seasons, so they remain valid after datasets are re-prepared.
+    if not _fixture_table(connection, f"{league_id}-market-model-runs"):
         return None
-    for table in (models, metadata):
-        if "preparation_id" not in {row[0] for row in connection.execute(f'DESCRIBE "{table}"').fetchall()}:
-            return None
-    return f' WHERE preparation_id = (SELECT preparation_id FROM "{metadata}") '
+    return " "
 
 
 def get_market_predictions(league_id: int, database_path: Path = DEFAULT_DATABASE) -> dict:
@@ -1636,7 +1733,7 @@ def _run_model_job(
                 for available_season in league["seasons"]
                 if process_all_seasons or available_season <= season
             ]
-            process_seasons_data(
+            summary = process_seasons_data(
                 league_id,
                 seasons_to_process,
                 leagues_db_path=database_path,
@@ -1645,17 +1742,17 @@ def _run_model_job(
                 progress_callback=lambda completed, total, message: (
                     _report_model_job_progress(job_id, completed, total, message)
                 ),
+                reprocess_all=bool(MODEL_JOBS[job_id].get("reprocess_all")),
             )
             result = {
                 "season": season,
-                "processed_seasons": seasons_to_process,
+                "processed_seasons": summary["processed_seasons"],
+                "skipped_seasons": summary["skipped_seasons"],
                 "message": (
-                    f"Processed all {len(seasons_to_process)} available seasons."
-                    if process_all_seasons
-                    else (
-                        f"Processed feature data for {len(seasons_to_process)} seasons "
-                        f"through {season}."
-                    )
+                    f"Processed {len(summary['processed_seasons'])} seasons; "
+                    f"skipped {len(summary['skipped_seasons'])} unchanged seasons."
+                    if summary["processed_seasons"] or summary["skipped_seasons"]
+                    else "Nothing to process."
                 ),
             }
         elif action == "prepare":
@@ -1688,6 +1785,24 @@ def _run_model_job(
                 ),
             )
             result["model_type"] = "market-models"
+        elif action == "predict-market-models":
+            from training.market_models import TARGETS, predict_market_models
+
+            if not dataset_database.is_file():
+                raise ValueError("Prepare the chronological datasets for this league first")
+            result = predict_market_models(
+                league_id, dataset_database, country_database,
+                target_names=MODEL_JOBS[job_id].get("market_targets") or TARGETS,
+                progress_callback=lambda completed, total, message: (
+                    _report_model_job_progress(job_id, completed, total, message)
+                ),
+                market_callback=lambda model, count: _update_model_job(
+                    job_id, market_ready=model["target"],
+                    market_revision=uuid.uuid4().hex,
+                    message=f'{model["target"]}: {count} predictions refreshed.',
+                ),
+            )
+            result["model_type"] = "market-predictions"
         elif action in {"train-classifier", "train-regressor"}:
             if not dataset_database.is_file():
                 raise ValueError("Prepare the all-season dataset for this league first")
@@ -1911,6 +2026,8 @@ def _run_model_job(
             }
         else:
             raise ValueError("Unsupported Model Lab action")
+        if action != "fetch":
+            refresh_league_readiness(league_id, database_path)
         _update_model_job(
             job_id,
             status="running" if batch else "completed",
@@ -1921,6 +2038,8 @@ def _run_model_job(
         return True
     except Exception as error:
         print(f"Model Lab job {job_id} failed: {error}")
+        if action != "fetch":
+            refresh_league_readiness(league_id, get_database_path())
         if batch:
             _update_model_job(job_id, message=str(error))
         else:
@@ -1938,45 +2057,79 @@ def _run_model_workflow_batch(
     league_seasons: list[tuple[int, int]] | None = None,
 ) -> None:
     league_seasons = league_seasons or [(league_id, season)]
+    multi_league = len(league_seasons) > 1
     total_steps = len(actions) * len(league_seasons)
-    for index, (action, current_league, current_season) in enumerate(
-        (action, league, current_season)
-        for action in actions for league, current_season in league_seasons
-    ):
-        with MODEL_JOBS_LOCK:
-            job = MODEL_JOBS[job_id]
-            job.update(
-                active_action=action,
-                active_league_id=current_league,
-                current_step=index + 1,
-                total_steps=total_steps,
-                progress=0,
-                completed=0,
-                total=0,
-                message="Preparing workflow...",
+    # With several leagues, a failing league is skipped for the remaining workflows
+    # and recorded so the others can continue; it can be rerun later.
+    skipped: dict[int, dict] = {}
+    succeeded_by_action: dict[str, int] = {}
+    step = 0
+    for action in actions:
+        for current_league, current_season in league_seasons:
+            step += 1
+            if current_league in skipped:
+                with MODEL_JOBS_LOCK:
+                    job = MODEL_JOBS[job_id]
+                    job.setdefault("league_workflow_states", {}).setdefault(current_league, {})[action] = "skipped"
+                    job.update(current_step=step, total_steps=total_steps)
+                continue
+            with MODEL_JOBS_LOCK:
+                job = MODEL_JOBS[job_id]
+                job.update(
+                    active_action=action,
+                    active_league_id=current_league,
+                    current_step=step,
+                    total_steps=total_steps,
+                    progress=0,
+                    completed=0,
+                    total=0,
+                    message="Preparing workflow...",
+                )
+                job["workflow_states"][action] = "running"
+                job.setdefault("league_workflow_states", {}).setdefault(current_league, {})[action] = "running"
+            succeeded = _run_model_job(
+                job_id, action, current_league, current_season,
+                process_all_seasons=process_all_seasons,
+                fetch_all_seasons=fetch_all_seasons,
+                batch=True,
             )
-            job["workflow_states"][action] = "running"
-            job.setdefault("league_workflow_states", {}).setdefault(current_league, {})[action] = "running"
-        succeeded = _run_model_job(
-            job_id, action, current_league, current_season,
-            process_all_seasons=process_all_seasons,
-            fetch_all_seasons=fetch_all_seasons,
-            batch=True,
-        )
+            with MODEL_JOBS_LOCK:
+                job = MODEL_JOBS[job_id]
+                if not succeeded:
+                    job["league_workflow_states"][current_league][action] = "failed"
+                    message = job["message"]
+                    if not multi_league:
+                        job["workflow_states"][action] = "failed"
+                        job["status"] = "failed"
+                        job["message"] = f"League {current_league}, {action}: {message}"
+                        return
+                    skipped[current_league] = {
+                        "league_id": current_league, "action": action, "message": message,
+                    }
+                    job["skipped_leagues"] = list(skipped.values())
+                    continue
+                succeeded_by_action[action] = succeeded_by_action.get(action, 0) + 1
+                job["league_workflow_states"][current_league][action] = "completed"
+                key = action if len(league_seasons) == 1 else f"{action}:{current_league}"
+                job["workflow_results"][key] = job["result"]
         with MODEL_JOBS_LOCK:
-            job = MODEL_JOBS[job_id]
-            if not succeeded:
-                job["workflow_states"][action] = "failed"
-                job["league_workflow_states"][current_league][action] = "failed"
-                job["status"] = "failed"
-                job["message"] = f"League {current_league}, {action}: {job['message']}"
-                return
-            if (index + 1) % len(league_seasons) == 0:
-                job["workflow_states"][action] = "completed"
-            job["league_workflow_states"][current_league][action] = "completed"
-            key = action if len(league_seasons) == 1 else f"{action}:{current_league}"
-            job["workflow_results"][key] = job["result"]
-    _update_model_job(job_id, status="completed", progress=100, message="Selected workflows completed.")
+            MODEL_JOBS[job_id]["workflow_states"][action] = (
+                "completed" if succeeded_by_action.get(action) else "failed"
+            )
+        if len(skipped) == len(league_seasons):
+            break
+    with MODEL_JOBS_LOCK:
+        job = MODEL_JOBS[job_id]
+        if skipped and len(skipped) == len(league_seasons):
+            job.update(status="failed", message=f"All {len(skipped)} leagues failed and were skipped.")
+        elif skipped:
+            job.update(
+                status="completed", progress=100,
+                message=f"Completed with {len(skipped)} skipped league(s): "
+                        + ", ".join(f"#{item}" for item in skipped) + ". Rerun them later.",
+            )
+        else:
+            job.update(status="completed", progress=100, message="Selected workflows completed.")
 
 
 class DashboardHandler(BaseHTTPRequestHandler):
@@ -2292,11 +2445,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
             league = _read_league(league_id, get_database_path())
             if not league or not league["seasons"]:
                 raise ValueError("No seasons are available for this league")
-            status = get_model_lab_status(
-                league_id,
-                max(league["seasons"]),
-                get_database_path(),
-            )
+            status = get_league_readiness(league_id, get_database_path())
         except ValueError as error:
             self._send_json({"error": str(error)}, status=400)
             return
@@ -2392,7 +2541,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 raise ValueError("Select one or more valid workflows")
             actions = [item for item in MODEL_WORKFLOW_ACTIONS if item in actions]
             market_targets = None
-            if "train-market-models" in actions:
+            if "train-market-models" in actions or "predict-market-models" in actions:
                 from training.market_models import TARGETS
 
                 selected_targets = payload.get("market_targets", list(TARGETS))
@@ -2418,6 +2567,9 @@ class DashboardHandler(BaseHTTPRequestHandler):
                     raise ValueError(f"No seasons are available for league {item}")
                 league_seasons.append((item, max(league["seasons"])))
             season = dict(league_seasons)[league_id]
+            reprocess_all = payload.get("reprocess_all", False)
+            if not isinstance(reprocess_all, bool):
+                raise ValueError("reprocess_all must be true or false")
             if len(league_ids) > 1:
                 action = "batch"
         except (ValueError, KeyError, TypeError, json.JSONDecodeError) as error:
@@ -2446,6 +2598,7 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 "season": season,
                 "actions": actions,
                 "market_targets": market_targets,
+                "reprocess_all": reprocess_all,
                 "workflow_states": {item: "queued" for item in actions},
                 "workflow_results": {},
                 "active_action": actions[0],
